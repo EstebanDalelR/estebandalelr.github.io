@@ -6,6 +6,10 @@ import TgaVisual from "./TgaVisual";
 import DscVisual from "./DscVisual";
 import SafetyVisual from "./SafetyVisual";
 import MechVisual from "./MechVisual";
+import SeminarVisual from "./SeminarVisual";
+import XrdVisual from "./XrdVisual";
+import IndexingVisual from "./IndexingVisual";
+import RietveldVisual from "./RietveldVisual";
 import OutroVisual from "./OutroVisual";
 
 /** Chapter id -> visual for the materials analysis for batteries course. */
@@ -17,5 +21,9 @@ export const visuals: Record<string, ComponentType<{ visual: string }>> = {
   dsc: DscVisual,
   safety: SafetyVisual,
   mech: MechVisual,
+  seminar: SeminarVisual,
+  xrd: XrdVisual,
+  indexing: IndexingVisual,
+  rietveld: RietveldVisual,
   outro: OutroVisual,
 };
