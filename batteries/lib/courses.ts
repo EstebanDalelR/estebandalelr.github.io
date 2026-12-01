@@ -49,7 +49,7 @@ export const COURSES: Course[] = [
     id: "polymers",
     route: "/batteries/polymers",
     label: "Polymer Technology",
-    blurb: "Organic chemistry refresher, tacticity, architectures, crosslinking, and Mn, Mw and dispersity.",
+    blurb: "All nine lectures and the 2021–2023 exams: polymerisation, Tg and crystallinity, rubber elasticity, mechanical properties, materials selection, additives and processing.",
     narration: polymers as Narration,
   },
   {
