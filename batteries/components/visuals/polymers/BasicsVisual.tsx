@@ -89,6 +89,22 @@ export default function BasicsVisual({ visual }: { visual: string }) {
         </Label>
       </Reveal>
 
+      <Reveal show={is("insulin")}>
+        <Title>Exam: is insulin a polymer?</Title>
+        <Label x={300} y={80} size={15}>
+          –[NH–CHR–CO]₅₁–   a polyamide of amino acids
+        </Label>
+        {Array.from({ length: 17 }, (_, i) => (
+          <circle key={i} cx={60 + i * 30} cy={120} r={11} fill={[C.lfp, C.electron, C.hot, C.lithium, C.anion][(i * 7) % 5]} stroke="#0b1220" strokeWidth={1.5} />
+        ))}
+        <Label x={300} y={155} size={12} color={C.dim}>
+          one exact sequence, every molecule identical
+        </Label>
+        <Card x={30} y={180} w={260} h={170} show={is("insulin")} delay={0.2} title="For: polymer" color={C.lithium} lines={["macromolecule", "built from repeating units", "(amino acids, amide links)"]} size={14} />
+        <Card x={310} y={180} w={260} h={170} show={is("insulin")} delay={0.4} title="Against" color={C.hot} lines={["exact length, M ≈ 5.8 kDa", "Đ = 1, one folded shape", "change one unit → loses function", "→ biomacromolecule"]} size={14} />
+        <Chip x={300} y={390} text="either verdict scores; the argument earns the points" w={400} />
+      </Reveal>
+
       <Reveal show={is("repeat")}>
         <Title>Monomer ≠ repeating unit</Title>
         <Bond x1={110} y1={130} x2={170} y2={130} order={2} color={C.electron} />

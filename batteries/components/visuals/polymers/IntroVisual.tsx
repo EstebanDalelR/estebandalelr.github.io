@@ -21,6 +21,7 @@ const EXAMPLES = [
 export default function IntroVisual({ visual }: { visual: string }) {
   const chain = visual === "chain";
   const road = visual === "roadmap";
+  const exam = visual === "exam";
   return (
     <Stage label="A polymer is a chain of repeating units">
       <Reveal show={chain}>
@@ -59,33 +60,41 @@ export default function IntroVisual({ visual }: { visual: string }) {
       </Reveal>
 
       <Reveal show={road}>
-        <Title>Two lectures, one story</Title>
-        <Card
-          x={40}
-          y={80}
-          w={245}
-          h={270}
-          show={road}
-          title="F1 Organic chemistry"
-          color={C.lfp}
-          lines={["structures & bonds", "nucleophile / electrophile", "substitution, carbonyls", "radical reactions", "stereochemistry", "tacticity"]}
-          size={14}
-        />
-        <Card
-          x={315}
-          y={80}
-          w={245}
-          h={270}
-          show={road}
-          delay={0.2}
-          title="F2 Polymer science"
-          color={C.lithium}
-          lines={["history: Staudinger", "monomer ≠ repeating unit", "architectures", "crosslinking & families", "Mn, Mw, dispersity", "measuring molar mass"]}
-          size={14}
-        />
-        <line x1={285} y1={215} x2={313} y2={215} stroke={C.ink} strokeWidth={2} markerEnd="url(#arrow)" />
+        <Title>Nine lectures, one story</Title>
+        {[
+          { t: "F1–F2", s: "organic chemistry, polymer basics, Mn, Mw", c: C.lfp },
+          { t: "F3–F4", s: "polymerisation: step, chain, living, ROP", c: C.lithium },
+          { t: "F5–F6", s: "morphology: Tg, crystals, solutions", c: C.electron },
+          { t: "F7", s: "mechanical properties, viscoelasticity", c: C.hot },
+          { t: "F8", s: "properties, applications, selection", c: C.anion },
+          { t: "F9", s: "additives and processing", c: C.copper },
+        ].map((p, i) => (
+          <motion.g key={p.t} initial={false} animate={{ opacity: road ? 1 : 0 }} transition={{ delay: road ? i * 0.12 : 0 }}>
+            <rect x={60} y={70 + i * 50} width={480} height={40} rx={10} fill="#111a2c" stroke={p.c} strokeOpacity={0.7} />
+            <Label x={110} y={95 + i * 50} size={15} weight={700} color={p.c}>
+              {p.t}
+            </Label>
+            <Label x={170} y={95 + i * 50} anchor="start" size={14}>
+              {p.s}
+            </Label>
+          </motion.g>
+        ))}
         <Label x={300} y={395} size={14} color={C.dim}>
-          the chemistry of the bead → the length and shape of the string
+          the chemistry of the bead → how it packs, carries load and is shaped
+        </Label>
+      </Reveal>
+      <Reveal show={exam}>
+        <Title>The exam: three parts, 50 % in each</Title>
+        {[
+          { t: "1 Polymer chemistry", c: C.lfp, l: ["step vs chain growth", "free radical steps", "high molar mass", "heat, ceiling T"] },
+          { t: "2 Polymer physics", c: C.electron, l: ["Tg vs structure", "log E vs T sketches", "DSC curves", "rubber elasticity"] },
+          { t: "3 Polymer technology", c: C.hot, l: ["thermoplastic / thermoset", "vulcanisation", "processing method", "sustainability"] },
+        ].map((p, i) => (
+          <Card key={p.t} x={25 + i * 190} y={80} w={170} h={200} title={p.t} color={p.c} lines={p.l} show={exam} delay={i * 0.2} size={13} />
+        ))}
+        <Chip x={300} y={325} text="every answer needs a molecular “why”" w={320} />
+        <Label x={300} y={375} size={14} color={C.dim}>
+          built from the 2023, 2022 and 2021 exams; 2023 weighs most
         </Label>
       </Reveal>
     </Stage>

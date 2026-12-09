@@ -19,6 +19,11 @@ const sumNM2 = DIST.reduce((a, [m, n]) => a + n * m * m, 0);
 const MN = sumNM / sumN;
 const MW = sumNM2 / sumNM;
 
+/* Melt viscosity vs M on log scales, kink at Mc (polyisobutylene, Z ≈ 10^4.5 in the exam figure). */
+const vBox = { x: 90, y: 80, w: 420, h: 230 };
+const vs = makeScale(vBox, [2, 6], [0, 9]);
+const MC = 4.5;
+
 /* Property vs chain length: rises then plateaus. */
 const pBox = { x: 90, y: 90, w: 430, h: 220 };
 const ps = makeScale(pBox, [0, 100], [0, 1.05]);
@@ -216,6 +221,25 @@ export default function MwVisual({ visual }: { visual: string }) {
         <Label x={300} y={380} size={13} color={C.dim}>
           K and a are tabulated for each polymer–solvent pair
         </Label>
+      </Reveal>
+
+      <Reveal show={is("melt")}>
+        <Title y={40}>Melt viscosity: the entanglement kink</Title>
+        <Axes box={vBox} xLabel="log M" yLabel="log η₀" />
+        <DrawPath d={vs.path([[2, 1], [MC, 1 + (MC - 2)]])} show={is("melt")} color={C.lfp} width={3.5} />
+        <DrawPath d={vs.path([[MC, 1 + (MC - 2)], [6, 1 + (MC - 2) + 3.4 * (6 - MC)]])} show={is("melt")} color={C.hot} width={3.5} delay={0.6} />
+        <line x1={vs.sx(MC)} x2={vs.sx(MC)} y1={vBox.y + vBox.h} y2={vs.sy(1 + (MC - 2))} stroke={C.electron} strokeDasharray="4 4" strokeWidth={1.5} />
+        <Label x={vs.sx(MC)} y={vBox.y + vBox.h + 18} size={13} weight={700} color={C.electron}>
+          Mc
+        </Label>
+        <Label x={vs.sx(3.1)} y={vs.sy(2.6)} size={14} weight={700} color={C.lfp}>
+          slope 1
+        </Label>
+        <Label x={vs.sx(5.0)} y={vs.sy(6.8)} anchor="end" size={14} weight={700} color={C.hot}>
+          slope 3.4
+        </Label>
+        <Card x={40} y={345} w={250} h={85} show={is("melt")} delay={0.8} title="Short chains" color={C.lfp} lines={["slide past each other", "η₀ ~ M"]} />
+        <Card x={310} y={345} w={250} h={85} show={is("melt")} delay={1} title="Long chains" color={C.hot} lines={["entangle like spaghetti", "η₀ ~ M³·⁴: hard to process"]} />
       </Reveal>
 
       <Reveal show={is("gpc")}>

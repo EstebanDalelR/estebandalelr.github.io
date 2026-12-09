@@ -1,7 +1,7 @@
 {
   "title": "Materials Analysis for Batteries — Explainer",
   "course": "1KB732 Materials Analysis for Batteries, Uppsala University",
-  "examSource": "Built from lectures F1 (course introduction) and F2 (thermal and thermomechanical analysis), 2026; no past exam mapped yet.",
+  "examSource": "Built from lectures F1 (course introduction), F2 (thermal and thermomechanical analysis) and the two diffraction lectures, with the thermal analysis seminar problems, 2026; no past exam mapped yet.",
   "chapters": [
     {
       "id": "intro",
@@ -208,6 +208,179 @@
       ]
     },
     {
+      "id": "seminar",
+      "title": "Thermal Analysis Seminar",
+      "exam": [
+        "Seminar: thermal and thermomechanical analysis"
+      ],
+      "steps": [
+        {
+          "id": "perchlorate",
+          "visual": "perchlorate",
+          "text": "Seminar problem: ammonium perchlorate is heated in TGA and DSC. The first DSC peak, near 240 degrees, is endothermic and comes with no mass loss at all. Nothing leaves the sample, so it cannot be decomposition: it is a solid state phase transition, from the orthorhombic to the cubic crystal structure. Only at higher temperature does the mass drop, as the salt decomposes into gases without ever melting. A copper chromium oxide nanocatalyst moves the decomposition to a lower temperature and makes it sharper, releasing its heat in one larger exothermic event."
+        },
+        {
+          "id": "crucibles",
+          "visual": "crucibles",
+          "text": "Seminar problem: the same electrolyte, LiPF₆ in dimethyl carbonate and ethylene carbonate, measured in three containers. In an open pan the solvents simply evaporate, so the TGA shows a large early mass loss, set by the container rather than by chemistry. A partly closed pan slows evaporation and shifts that loss to higher temperature. A sealed high pressure steel crucible loses no mass at all, so small wiggles there are artefacts, such as buoyancy. Only the sealed crucible keeps the liquid in as it heats, so only there can the salt and solvents react, giving an exothermic decomposition peak. In the other pans the solvent is gone before that temperature, and you only see endothermic evaporation."
+        },
+        {
+          "id": "slurry",
+          "visual": "slurry",
+          "text": "Oscillatory rheology is DMA for liquids, such as an electrode slurry. It measures a storage modulus, G prime, and a loss modulus, G double prime, against frequency. If G prime stays above G double prime over the whole range, the slurry is predominantly elastic, like a gel: particles and binder form a network. If G double prime stays above, it is predominantly viscous and flows. Small silicon particles have far more surface, so they tend to build that network. For coating you want a slurry that flows under the blade but does not let particles settle."
+        },
+        {
+          "id": "block-copolymer",
+          "visual": "block-copolymer",
+          "text": "Last seminar problem: an ion conducting block copolymer, heated from 25 to 60 degrees, in rheology and DMA. Look for what changes. If the storage modulus falls by orders of magnitude, tan delta rises and the loss modulus overtakes the storage modulus, the material has gone from a solid to a viscous liquid. A sharp change like that in a narrow range points to crystalline domains in one block melting. For an electrolyte that matters twice: the chains move more freely, so ions conduct better, but the material can no longer hold the electrodes apart."
+        }
+      ]
+    },
+    {
+      "id": "xrd",
+      "title": "X-ray Diffraction: the Basics",
+      "exam": [],
+      "steps": [
+        {
+          "id": "bragg",
+          "visual": "bragg",
+          "text": "Diffraction is waves spreading around obstacles and interfering, and it is strongest when the wavelength is close to the spacing of the obstacles. X-rays, about one ångström, match the spacing of atoms in a crystal. They scatter elastically from planes of atoms, without changing wavelength. The ray from a deeper plane travels an extra two d sine theta. When that path difference is a whole number of wavelengths, the waves are in phase and add up to a peak: Bragg's law. Otherwise they cancel.",
+          "equation": "2d\\sin\\theta = n\\lambda"
+        },
+        {
+          "id": "unit-cell",
+          "visual": "unit-cell",
+          "text": "A crystal is a lattice: identical points repeated in space. The unit cell is the smallest repeating block that still shows the full symmetry, described by three lengths, a, b and c, and three angles, alpha, beta and gamma. Of the many possible cells we pick the one with the shortest sides and angles closest to 90 degrees. The shapes fall into seven crystal systems, from cubic, with all sides equal and all angles 90 degrees, down to triclinic, where nothing is equal."
+        },
+        {
+          "id": "centring",
+          "visual": "centring",
+          "text": "Lattice points can also sit inside the cell. A primitive cell, P, has points only at the corners. Base centred, C, adds one on a pair of faces, body centred, I, one in the middle, and face centred, F, one on every face. That sets how many formula units, Z, the cell holds: any whole number for P, a multiple of two for C and I, and a multiple of four for F. Combine the lattices with rotation axes, mirrors, inversion centres, glide planes and screw axes, and you get exactly 230 space groups."
+        },
+        {
+          "id": "miller",
+          "visual": "miller",
+          "text": "Planes of atoms are labelled with Miller indices, h k l: the reciprocals of where a plane cuts the cell axes. The (100) planes are parallel to a face of the cell, (110) cut it diagonally, and (200) lie halfway between the (100) planes. Higher indices mean planes closer together, a smaller d spacing, and so a peak at a higher angle. For a cubic cell, one over d squared equals h squared plus k squared plus l squared, over a squared.",
+          "equation": "\\frac{1}{d^2} = \\frac{h^2+k^2+l^2}{a^2}"
+        },
+        {
+          "id": "tube",
+          "visual": "tube",
+          "text": "A lab X-ray tube fires electrons at a metal target, usually copper. An electron knocks out a 1s electron, and an outer electron drops into the hole, emitting an X-ray of a characteristic energy. A 2p electron falling to 1s gives K alpha, and 3p to 1s gives K beta. To make the vacancy, the electrons need at least the energy of the K edge. For copper the edge is at 1.38 ångström, so with E equals h c over lambda, the tube needs at least about 9 kilovolts.",
+          "equation": "E = \\frac{hc}{\\lambda} \\quad\\Rightarrow\\quad V_{min} = \\frac{hc}{e\\,\\lambda_K} \\approx 9\\ \\text{kV}"
+        },
+        {
+          "id": "mono",
+          "visual": "mono",
+          "text": "Diffraction needs one wavelength, so the beam is monochromated. A thin foil of an element one or two lighter than the target, nickel for a copper tube, absorbs K beta and lets K alpha through. A single crystal monochromator goes further and also removes K alpha 2, leaving pure K alpha 1 at 1.5406 ångström."
+        },
+        {
+          "id": "synchrotron",
+          "visual": "synchrotron",
+          "text": "A synchrotron makes X-rays in a different way. Electrons are accelerated almost to the speed of light and kept circling in a storage ring by bending magnets. Each time their path bends, they emit intense radiation. The beam is far brighter and gives far higher resolution than a lab tube, and its wavelength can be tuned. MAX IV in Lund is one of many synchrotrons across Europe."
+        },
+        {
+          "id": "setup",
+          "visual": "setup",
+          "text": "Most lab diffractometers use Bragg Brentano geometry: a flat powder sample, with the tube and detector moving around it so that the two angles stay equal. Debye Scherrer geometry instead loads the powder into a thin glass or quartz capillary, and the beam passes through it. That suits air sensitive battery materials, which can be sealed into the capillary inside a glovebox."
+        },
+        {
+          "id": "powder",
+          "visual": "powder",
+          "text": "A single crystal diffracts into separate spots. A powder holds millions of crystallites in every orientation, so each set of planes diffracts into a cone at its own angle, two theta. On a flat detector the cones appear as rings, and a detector scanned around the sample turns them into a powder pattern: intensity against two theta."
+        }
+      ]
+    },
+    {
+      "id": "indexing",
+      "title": "Reading a Powder Pattern",
+      "exam": [
+        "Diffraction lecture 2: indexing exercises"
+      ],
+      "steps": [
+        {
+          "id": "pattern",
+          "visual": "pattern",
+          "text": "A powder pattern holds five kinds of information. Its overall shape tells crystallinity: sharp peaks for crystalline quartz, broad humps for amorphous glass. The number of peaks tells symmetry: cubic sodium chloride has few, monoclinic sodium bicarbonate many. Peak positions give the d spacings and the unit cell. Peak intensities give where the atoms sit. And peak widths give particle size, strain and homogeneity."
+        },
+        {
+          "id": "fingerprint",
+          "visual": "fingerprint",
+          "text": "The quickest use is fingerprinting. Patterns of known compounds are stored in databases, and software matches your peaks against them to identify the phases present. It helps a lot to know which elements are in the sample. Peaks also broaden, from small particles, strain, poor homogeneity, and the instrument itself."
+        },
+        {
+          "id": "indexing",
+          "visual": "indexing",
+          "text": "Indexing gives each peak its h k l. Take sodium chloride, measured with copper K alpha 1. First, turn every two theta into d with Bragg's law, remembering to halve the angle: 27.3 degrees gives 3.26 ångström. Second, compute one over d squared. Third, divide by the smallest value. The ratios are 1, 1.34, 2.67, 3.68 and 4. They are not whole numbers, so multiply by three: 3, 4, 8, 11 and 12.",
+          "equation": "d = \\frac{n\\lambda}{2\\sin\\theta}"
+        },
+        {
+          "id": "hkl",
+          "visual": "hkl",
+          "text": "Each of those integers must equal h squared plus k squared plus l squared. 3 is (111), 4 is (200), 8 is (220), 11 is (311) and 12 is (222). Some sums, such as 7, are impossible. Here every h k l is all odd or all even, the signature of a face centred cell. Finally, a equals d times the square root of h squared plus k squared plus l squared: 3.262 times the root of 3 gives a cell edge of 5.65 ångström.",
+          "equation": "a = d\\,\\sqrt{h^2+k^2+l^2}"
+        },
+        {
+          "id": "density",
+          "visual": "density",
+          "text": "The cell links to the bulk. Its volume, a cubed for a cubic cell, together with the density gives Z, the number of formula units per cell. Thallium bromide is cubic with a equal to 3.97 ångström and a density of 7.46 grams per cubic centimetre. The cell volume is 62.6 cubic ångström, and with a molar mass of 284 grams per mole, Z comes out at one. Watch the units: ångström cubed to cubic centimetres is ten to the minus 24. And Z must be a whole number.",
+          "equation": "\\rho = \\frac{Z M}{N_A V} \\quad\\Rightarrow\\quad Z = \\frac{\\rho N_A V}{M}"
+        },
+        {
+          "id": "errors",
+          "visual": "errors",
+          "text": "The classic mistakes: using two theta instead of theta in Bragg's law, forgetting to scale the ratios up to whole numbers, rounding too early, mixing units in the density, and reading the lattice centring from Z alone. In the cubic silica exercise Z comes out as 8, which fits a primitive, body centred or face centred cell alike. Only the systematic absences, the peaks that are missing, reveal the centring."
+        },
+        {
+          "id": "tetragonal",
+          "visual": "tetragonal",
+          "text": "For lower symmetry the formula gains terms. A tetragonal cell uses a for h and k, but c for l, and an orthorhombic cell has three different lengths. Indexing by hand is only feasible for cubic, and perhaps tetragonal, cells. In the tetragonal example, the (001) peak gives c equal to 8.39 ångström, and the (110) peak gives a equal to 5.21 ångström.",
+          "equation": "\\frac{1}{d^2} = \\frac{h^2+k^2}{a^2} + \\frac{l^2}{c^2}"
+        }
+      ]
+    },
+    {
+      "id": "rietveld",
+      "title": "Intensities, Rietveld and Neutrons",
+      "exam": [],
+      "steps": [
+        {
+          "id": "xrf",
+          "visual": "xrf",
+          "text": "Not all X-rays scatter elastically. An incoming X-ray can knock out a core electron, and the atom fluoresces, emitting a new X-ray at a wavelength set by the element, as Moseley's law predicts. In diffraction that fluorescence only adds background. But measured on purpose it is X-ray fluorescence, XRF: same X-rays in, different wavelengths out, giving the elemental composition rather than the crystal structure.",
+          "equation": "\\frac{1}{\\sqrt{\\lambda}} = C\\,(Z-\\sigma)"
+        },
+        {
+          "id": "scattering",
+          "visual": "scattering",
+          "text": "X-rays scatter from electrons, so atoms with more electrons scatter more strongly: the atomic scattering factor rises with atomic number. The electron cloud is spread out, so waves from its different parts interfere, and the scattering factor falls at high angle. The waves from all the atoms in the cell add as vectors with phases, giving the structure factor, F. The intensity goes as F squared, further shaped by multiplicity, thermal vibration and absorption.",
+          "equation": "F_{hkl} = \\sum_j f_j\\,e^{i\\varphi_j} \\qquad I \\propto |F_{hkl}|^2"
+        },
+        {
+          "id": "rietveld",
+          "visual": "rietveld",
+          "text": "The Rietveld method, from 1969, refines a crystal structure against a powder pattern. Start from a model, often a CIF file of a known structure. Calculate the pattern it would give, with positions from the unit cell and intensities from the atom positions. Compare it with the measurement, adjust the model, and repeat until the difference is as small as possible. It needs that starting model: going straight from a powder pattern to a structure is hardly possible.",
+          "equation": "M = \\sum_i w_i\\,(Y_{obs} - Y_{calc})^2"
+        },
+        {
+          "id": "fit",
+          "visual": "fit",
+          "text": "What can you refine? Globally the background, the zero point and absorption. For each phase the scale factor, unit cell, peak shapes, atom positions, occupancies and displacement parameters. That gives phase fractions and impurities, precise lattice parameters, crystallite size and strain. The fit is judged by R factors, and by chi squared, the weighted profile R over the expected R, squared, ideally close to one. But always look at the difference curve too.",
+          "equation": "\\chi^2 = \\left(\\frac{R_{wp}}{R_{exp}}\\right)^2"
+        },
+        {
+          "id": "neutrons",
+          "visual": "neutrons",
+          "text": "Neutrons diffract too, but they scatter from nuclei, not electrons. Their scattering length shows no trend with atomic number, so light atoms like hydrogen and lithium stand out next to heavy metals, neighbouring elements and even isotopes can be told apart, and, since a nucleus is a point, the intensity does not fade at high angle. That is how neutrons find the lithium in a cathode that X-rays barely see."
+        },
+        {
+          "id": "magnetic",
+          "visual": "magnetic",
+          "text": "Neutrons also carry a spin, so they feel magnetic moments. At low temperature manganese oxide orders antiferromagnetically: neighbouring spins point opposite ways, the magnetic cell doubles along each axis, eight times the volume, and new peaks appear that only neutrons see. The drawbacks: neutron sources are few, expensive national facilities like ESS, and the beams are weak, so you need large samples, long measurements, and structure solution is harder."
+        }
+      ]
+    },
+    {
       "id": "outro",
       "title": "Recap",
       "exam": [],
@@ -215,7 +388,7 @@
         {
           "id": "recap",
           "visual": "recap",
-          "text": "To recap: a battery is many materials and interfaces, and every technique is a probe, an interaction and a detector. TGA weighs, DTA and DSC measure heat, and theoretical mass losses and enthalpies identify each event. The charged cathode drives thermal runaway, and DMA links a polymer's stiffness to its temperature."
+          "text": "To recap: a battery is many materials and interfaces, and every technique is a probe, an interaction and a detector. TGA weighs, DTA and DSC measure heat, and theoretical mass losses and enthalpies identify each event. The charged cathode drives thermal runaway, and DMA links a polymer's stiffness to its temperature. X-ray diffraction reads d spacings through Bragg's law, indexing and Rietveld refinement turn them into cells and structures, and neutrons find the light atoms, like lithium, that X-rays miss."
         }
       ]
     }
