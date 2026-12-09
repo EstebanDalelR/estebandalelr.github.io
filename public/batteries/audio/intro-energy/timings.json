@@ -1,1231 +1,206 @@
 {
  "intro/hello": {
-  "duration": 13.92,
+  "duration": 14.6,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.96,
+    "end": 4.16,
     "text": "This video is the systems-level map of energy storage."
    },
    {
-    "start": 4.24,
-    "end": 13.52,
+    "start": 4.44,
+    "end": 14.2,
     "text": "Not just batteries, but all five families: mechanical, thermal, chemical, electromagnetic and electrochemical, and how to compare them."
    }
   ]
  },
  "intro/flow": {
-  "duration": 18.92,
+  "duration": 19.641,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.64,
+    "end": 3.36,
     "text": "Energy flows through society in three stages."
    },
    {
-    "start": 3.92,
-    "end": 8.2,
+    "start": 3.64,
+    "end": 8.44,
     "text": "Natural sources like sun, wind, fossil fuels and nuclear."
    },
    {
-    "start": 8.48,
-    "end": 13.24,
+    "start": 8.72,
+    "end": 13.04,
     "text": "Conversion in engines, generators, batteries and fuel cells."
    },
    {
-    "start": 13.52,
-    "end": 18.52,
+    "start": 13.32,
+    "end": 19.241,
     "text": "And end use as heat, cooling, chemicals, electricity and transport."
    }
   ]
  },
  "society/growth": {
-  "duration": 15.24,
+  "duration": 16.441,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.72,
+    "end": 3.36,
     "text": "Why does global energy consumption keep rising?"
    },
    {
-    "start": 3.0,
-    "end": 4.84,
+    "start": 3.64,
+    "end": 5.72,
     "text": "Reason one: population."
    },
    {
-    "start": 5.12,
-    "end": 8.92,
+    "start": 6.0,
+    "end": 9.84,
     "text": "India alone has added about 14 million people per year."
    },
    {
-    "start": 9.2,
-    "end": 14.84,
+    "start": 10.12,
+    "end": 16.041,
     "text": "Absolute growth, not just use per person, is what the energy system must supply."
    }
   ]
  },
  "society/gdp": {
-  "duration": 25.4,
+  "duration": 24.721,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.2,
+    "end": 2.4,
     "text": "Reason two: development."
    },
    {
-    "start": 2.48,
+    "start": 2.68,
     "end": 6.68,
     "text": "Energy use per person follows GDP per person."
    },
    {
     "start": 6.96,
-    "end": 13.24,
+    "end": 12.721,
     "text": "As countries industrialise and living standards rise, each person uses more energy."
    },
    {
-    "start": 13.52,
-    "end": 17.28,
+    "start": 13.001,
+    "end": 16.841,
     "text": "That is why just use less is not a global answer."
    },
    {
-    "start": 17.56,
-    "end": 25.0,
+    "start": 17.121,
+    "end": 24.321,
     "text": "Some economies have decoupled growth from energy, through efficiency and structural change, but it is uneven."
    }
   ]
  },
  "society/transitions": {
-  "duration": 18.16,
+  "duration": 19.041,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.08,
+    "end": 1.92,
     "text": "History matters too."
    },
    {
-    "start": 2.36,
-    "end": 9.72,
+    "start": 2.2,
+    "end": 9.56,
     "text": "Every energy transition so far has added a new source rather than replacing the old one, and each took decades."
    },
    {
-    "start": 10.0,
-    "end": 17.76,
+    "start": 9.84,
+    "end": 18.64,
     "text": "Coal overtook wood around 1885, and renewables fell from almost all of our energy to about 6% by the 1960s."
    }
   ]
  },
  "society/waste": {
-  "duration": 13.44,
+  "duration": 15.001,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.88,
+    "end": 1.92,
     "text": "And look where the energy goes."
    },
    {
-    "start": 2.16,
-    "end": 7.48,
+    "start": 2.2,
+    "end": 7.32,
     "text": "Roughly two thirds of all primary energy is rejected as waste heat."
    },
    {
-    "start": 7.76,
-    "end": 9.64,
+    "start": 7.6,
+    "end": 10.001,
     "text": "That is not bad bookkeeping."
    },
    {
-    "start": 9.92,
-    "end": 13.04,
+    "start": 10.28,
+    "end": 14.601,
     "text": "It is the second law of thermodynamics at work."
    }
   ]
  },
- "thermo/first": {
-  "duration": 24.08,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.96,
-    "text": "The first law: energy is conserved."
-   },
-   {
-    "start": 3.24,
-    "end": 11.76,
-    "text": "It is never created or destroyed, only converted between forms: chemical, thermal, kinetic, gravitational, electrical."
-   },
-   {
-    "start": 12.04,
-    "end": 16.24,
-    "text": "The practical implication: storage cannot create energy."
-   },
-   {
-    "start": 16.52,
-    "end": 23.68,
-    "text": "Every joule you take out, you first put in, and whatever is not delivered was converted, usually into heat."
-   }
-  ]
- },
- "thermo/second": {
-  "duration": 17.8,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.48,
-    "text": "The second law: energy has quality."
-   },
-   {
-    "start": 2.76,
-    "end": 9.44,
-    "text": "High quality energy can be converted completely into low quality energy, but not the other way around."
-   },
-   {
-    "start": 9.72,
-    "end": 12.84,
-    "text": "Not all heat can be turned into work."
-   },
-   {
-    "start": 13.12,
-    "end": 17.4,
-    "text": "A joule of electricity is worth more than a joule of lukewarm water."
-   }
-  ]
- },
- "thermo/carnot": {
-  "duration": 14.0,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.24,
-    "text": "The Carnot limit is the ceiling on any heat engine."
-   },
-   {
-    "start": 3.52,
-    "end": 11.12,
-    "text": "With heat at 100 °C and a cold side at 4 °C, at most 26% can become work."
-   },
-   {
-    "start": 11.4,
-    "end": 13.6,
-    "text": "Temperatures always in kelvin!"
-   }
-  ]
- },
- "thermo/beat": {
-  "duration": 14.64,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.92,
-    "text": "Here is the big advantage of storage."
-   },
-   {
-    "start": 3.2,
-    "end": 9.48,
-    "text": "Batteries, capacitors, pumped hydro and flywheels never go via heat, so Carnot does not apply."
-   },
-   {
-    "start": 9.76,
-    "end": 14.24,
-    "text": "A lithium ion battery returns more than 90% of what you put in."
-   }
-  ]
- },
- "thermo/quality": {
-  "duration": 26.2,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 10.12,
-    "text": "Exam answer: high quality energy is electricity, mechanical work, and gravitational or kinetic energy, like water behind a dam or a spinning flywheel."
-   },
-   {
-    "start": 10.4,
-    "end": 15.72,
-    "text": "Low quality energy is heat close to ambient temperature, like lukewarm water."
-   },
-   {
-    "start": 16.0,
-    "end": 25.8,
-    "text": "High quality is preferred because it can be converted into any other form, including useful work, with high efficiency, and it transmits and stores well."
-   }
-  ]
- },
- "why-storage/variability": {
-  "duration": 12.36,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.96,
-    "text": "Wind and solar output is set by the weather, not by demand."
-   },
-   {
-    "start": 4.24,
-    "end": 11.96,
-    "text": "Wind varies from seconds to weeks, demand has its own daily and seasonal pattern, and the two do not match, on every timescale at once."
-   }
-  ]
- },
- "why-storage/net-load": {
-  "duration": 14.0,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.8,
-    "text": "Net load is demand minus variable renewables."
-   },
-   {
-    "start": 4.08,
-    "end": 9.72,
-    "text": "As solar grows, midday net load collapses, and the evening ramp becomes steep and short."
-   },
-   {
-    "start": 10.0,
-    "end": 13.6,
-    "text": "The problem shifts from how much energy, to when."
-   }
-  ]
- },
- "why-storage/buys-time": {
-  "duration": 17.04,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 4.56,
-    "text": "Storage decouples the moment of generation from the moment of use."
-   },
-   {
-    "start": 4.84,
-    "end": 7.96,
-    "text": "It buys time, nothing more and nothing less."
-   },
-   {
-    "start": 8.24,
-    "end": 16.64,
-    "text": "And it always costs some efficiency, so it is worth it only when the alternative is curtailment, a peaking plant, or a new power line."
-   }
-  ]
- },
- "why-storage/peak": {
-  "duration": 14.44,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.0,
-    "text": "Peak shaving: charge when demand and prices are low, discharge at the peak."
-   },
-   {
-    "start": 5.28,
-    "end": 14.04,
-    "text": "Uppsala has a real example: 5 MW, 20 MWh, built from BMW car batteries, supporting about 1,700 homes."
-   }
-  ]
- },
- "compare/family": {
-  "duration": 26.88,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.2,
-    "text": "Five families: mechanical, like pumped hydro, compressed air and flywheels."
-   },
-   {
-    "start": 5.48,
-    "end": 9.0,
-    "text": "Thermal: sensible, latent and liquid air."
-   },
-   {
-    "start": 9.28,
-    "end": 11.92,
-    "text": "Chemical: hydrogen and synthetic fuels."
-   },
-   {
-    "start": 12.2,
-    "end": 16.68,
-    "text": "Electromagnetic: capacitors and superconducting magnets."
-   },
-   {
-    "start": 16.96,
-    "end": 20.44,
-    "text": "And electrochemical: batteries and flow batteries."
-   },
-   {
-    "start": 20.72,
-    "end": 22.52,
-    "text": "There is no silver bullet."
-   },
-   {
-    "start": 22.8,
-    "end": 26.48,
-    "text": "Always ask: best for what, where, and for how long?"
-   }
-  ]
- },
- "compare/energy-power": {
-  "duration": 16.16,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.72,
-    "text": "Parameter one: energy and power are independent."
-   },
-   {
-    "start": 4.0,
-    "end": 8.92,
-    "text": "Energy capacity, in kilowatt hours, decides how long you can supply."
-   },
-   {
-    "start": 9.2,
-    "end": 13.2,
-    "text": "Power rating, in kilowatts, decides how much you can supply at once."
-   },
-   {
-    "start": 13.48,
-    "end": 15.76,
-    "text": "Their ratio is the duration."
-   }
-  ]
- },
- "compare/density": {
-  "duration": 13.52,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.16,
-    "text": "Parameter two: specific energy, per kilogram, and energy density, per litre."
-   },
-   {
-    "start": 5.44,
-    "end": 13.12,
-    "text": "Aviation cares about kilograms, a city substation cares about litres, and a desert site may care about neither."
-   }
-  ]
- },
- "compare/ragone": {
-  "duration": 14.24,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.24,
-    "text": "The Ragone plot puts specific energy against specific power on log axes."
-   },
-   {
-    "start": 5.52,
-    "end": 8.64,
-    "text": "The diagonal lines are constant discharge time."
-   },
-   {
-    "start": 8.92,
-    "end": 13.84,
-    "text": "Capacitors discharge in seconds, batteries in hours, fuels over days."
-   }
-  ]
- },
- "compare/efficiency": {
-  "duration": 21.08,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.2,
-    "text": "Parameter three: round-trip efficiency, energy out over energy in."
-   },
-   {
-    "start": 5.48,
-    "end": 11.84,
-    "text": "Always ask where the boundary is drawn, because published numbers often leave out cooling and power electronics."
-   },
-   {
-    "start": 12.12,
-    "end": 14.84,
-    "text": "Parameter four: self-discharge."
-   },
-   {
-    "start": 15.12,
-    "end": 20.68,
-    "text": "Flywheels lose percent per hour, lithium ion percent per month, fuels almost nothing."
-   }
-  ]
- },
- "compare/life": {
-  "duration": 17.84,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.4,
-    "text": "Parameter five: lifetime."
-   },
-   {
-    "start": 2.68,
-    "end": 10.72,
-    "text": "Cycle life counts cycles until the capacity falls to about 80%, while calendar life ticks whether you use it or not."
-   },
-   {
-    "start": 11.0,
-    "end": 17.44,
-    "text": "Add response time, maturity, and cost per kilowatt and per kilowatt hour, and you have the full checklist."
-   }
-  ]
- },
- "hydro/types": {
-  "duration": 23.48,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.92,
-    "text": "Three types of hydropower facilities."
-   },
-   {
-    "start": 3.2,
-    "end": 8.52,
-    "text": "An impoundment facility stores river water behind a dam and releases it through turbines."
-   },
-   {
-    "start": 8.8,
-    "end": 16.24,
-    "text": "A diversion, or run of river, facility channels part of a river through turbines, with little or no reservoir."
-   },
-   {
-    "start": 16.52,
-    "end": 23.08,
-    "text": "And a pumped storage facility moves water between a lower and an upper reservoir with reversible pump turbines."
-   }
-  ]
- },
- "hydro/rechargeable": {
-  "duration": 19.12,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.08,
-    "text": "Are they all rechargeable storage?"
-   },
-   {
-    "start": 2.36,
-    "end": 7.96,
-    "text": "Only pumped storage can be charged with electricity: it pumps water uphill when power is cheap."
-   },
-   {
-    "start": 8.24,
-    "end": 14.48,
-    "text": "An impoundment dam stores energy, but it is refilled by rain and snowmelt, not by the grid."
-   },
-   {
-    "start": 14.76,
-    "end": 18.72,
-    "text": "And run of river has almost no storage at all."
-   }
-  ]
- },
- "hydro/pros-cons": {
-  "duration": 23.28,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 14.2,
-    "text": "Advantages of pumped hydro: huge scale, about 200 GW worldwide and still most of the world's stored energy, round trip efficiency of 80 to 90%, low self-discharge, and a lifetime of 50 years."
-   },
-   {
-    "start": 14.48,
-    "end": 22.88,
-    "text": "Disadvantages: it needs mountains and water, the investment cost is high and construction is slow, and it floods land and changes rivers."
-   }
-  ]
- },
- "hydro/gravity": {
-  "duration": 15.52,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.56,
-    "text": "Why not just lift blocks instead?"
-   },
-   {
-    "start": 2.84,
-    "end": 10.88,
-    "text": "One tonne raised 100 m stores about 0.27 kWh, roughly what 1 kg of lithium ion battery holds."
-   },
-   {
-    "start": 11.16,
-    "end": 12.52,
-    "text": "The physics works."
-   },
-   {
-    "start": 12.8,
-    "end": 15.12,
-    "text": "The materials accounting does not."
-   }
-  ]
- },
- "mech-thermal/flywheel": {
-  "duration": 14.4,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 6.56,
-    "text": "A flywheel stores kinetic energy in a spinning rotor, up to 60,000 rpm in a vacuum."
-   },
-   {
-    "start": 6.84,
-    "end": 14.0,
-    "text": "Superb power and response, but only 0.5 to 1 kWh per unit, and friction empties it within hours."
-   }
-  ]
- },
- "mech-thermal/caes": {
-  "duration": 19.88,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.24,
-    "text": "Compressed air storage pumps air into salt caverns."
-   },
-   {
-    "start": 3.52,
-    "end": 5.84,
-    "text": "Compression makes heat."
-   },
-   {
-    "start": 6.12,
-    "end": 13.24,
-    "text": "A diabatic plant throws that heat away and burns natural gas on the way out, reaching about 42%."
-   },
-   {
-    "start": 13.52,
-    "end": 19.48,
-    "text": "An adiabatic plant stores the heat and reuses it, reaching about 70%, with no fuel."
-   }
-  ]
- },
- "mech-thermal/thermal": {
-  "duration": 20.84,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 5.2,
-    "text": "Thermal storage stores heat as heat, so it avoids the Carnot penalty entirely."
-   },
-   {
-    "start": 5.48,
-    "end": 15.76,
-    "text": "Sensible heat raises a material's temperature, latent heat melts it at constant temperature, and thermochemical storage drives a reversible reaction."
-   },
-   {
-    "start": 16.04,
-    "end": 20.44,
-    "text": "Energy density goes up in that order, and so does complexity."
-   }
-  ]
- },
- "mech-thermal/district": {
-  "duration": 16.36,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.64,
-    "text": "Sweden already does this at scale."
-   },
-   {
-    "start": 2.92,
-    "end": 11.6,
-    "text": "District heating networks buffer daily cycles in accumulator tanks, and a rock cavern in Hudiksvall holds 4,100 MWh."
-   },
-   {
-    "start": 11.88,
-    "end": 15.96,
-    "text": "For seasonal heat, nothing beats thermal storage on cost."
-   }
-  ]
- },
- "fuels/p2x": {
-  "duration": 16.08,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 10.96,
-    "text": "Power-to-X means using electricity, ideally cheap surplus renewables, to make a fuel or chemical, X, that can be stored and used later."
-   },
-   {
-    "start": 11.24,
-    "end": 15.68,
-    "text": "The first step is almost always hydrogen from water electrolysis."
-   }
-  ]
- },
- "fuels/routes": {
-  "duration": 21.0,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 1.08,
-    "text": "Three fuels."
-   },
-   {
-    "start": 1.36,
-    "end": 3.84,
-    "text": "Hydrogen: split water with electricity."
-   },
-   {
-    "start": 4.12,
-    "end": 9.76,
-    "text": "Synthetic methane: react hydrogen with captured carbon dioxide, the Sabatier reaction."
-   },
-   {
-    "start": 10.04,
-    "end": 14.04,
-    "text": "Methanol: hydrogen plus carbon dioxide over a catalyst."
-   },
-   {
-    "start": 14.32,
-    "end": 20.6,
-    "text": "And ammonia: hydrogen plus nitrogen from air, in the Haber Bosch process, with no carbon at all."
-   }
-  ]
- },
- "fuels/density": {
-  "duration": 18.16,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.92,
-    "text": "Advantage one: energy density."
-   },
-   {
-    "start": 3.2,
-    "end": 9.88,
-    "text": "Hydrogen holds about 33 kWh/kg, diesel 12, and lithium ion only 0.25."
-   },
-   {
-    "start": 10.16,
-    "end": 17.76,
-    "text": "Advantage two: fuels store for months or years with almost no loss, and a tanker carries more energy than any cable."
-   }
-  ]
- },
- "fuels/losses": {
-  "duration": 22.8,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.48,
-    "text": "Disadvantage one: round-trip efficiency."
-   },
-   {
-    "start": 3.76,
-    "end": 15.44,
-    "text": "Electrolysis, compression, storage and conversion back to electricity each lose energy, and the total is only 10 to 30%, the worst in this course."
-   },
-   {
-    "start": 15.72,
-    "end": 22.4,
-    "text": "Disadvantage two: the infrastructure mostly does not exist yet, and hydrogen leaks and embrittles steel."
-   }
-  ]
- },
- "fuels/colours": {
-  "duration": 18.84,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.96,
-    "text": "Hydrogen colours describe the production route, not the molecule."
-   },
-   {
-    "start": 4.24,
-    "end": 11.48,
-    "text": "Grey is from natural gas with carbon dioxide released, and about 96% of hydrogen today is fossil."
-   },
-   {
-    "start": 11.76,
-    "end": 18.44,
-    "text": "Blue adds carbon capture, green uses renewable electrolysis, and pink uses nuclear power."
-   }
-  ]
- },
- "electromagnetic/mechanism": {
-  "duration": 19.88,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 1.16,
-    "text": "Two devices."
-   },
-   {
-    "start": 1.44,
-    "end": 10.16,
-    "text": "Capacitors and supercapacitors store energy in an electric field between charged surfaces, so no chemical reaction happens."
-   },
-   {
-    "start": 10.44,
-    "end": 19.48,
-    "text": "Superconducting magnetic energy storage keeps a current circulating without resistance in a cooled superconducting coil, storing energy in its magnetic field."
-   }
-  ]
- },
- "electromagnetic/voltage": {
-  "duration": 13.48,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 6.56,
-    "text": "A capacitor's voltage falls linearly as it discharges, while a battery holds a plateau set by its chemistry."
-   },
-   {
-    "start": 6.84,
-    "end": 13.08,
-    "text": "Discharging a capacitor to half its voltage already releases 75% of its energy."
-   }
-  ]
- },
- "electromagnetic/when": {
-  "duration": 19.6,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 1.52,
-    "text": "When are they preferred?"
-   },
-   {
-    "start": 1.8,
-    "end": 7.72,
-    "text": "When speed matters: response in milliseconds, huge power, and millions of cycles."
-   },
-   {
-    "start": 8.0,
-    "end": 10.96,
-    "text": "Think power quality and frequency regulation."
-   },
-   {
-    "start": 11.24,
-    "end": 19.2,
-    "text": "A single grid installation can reach hundreds of megawatts for a few seconds, and SMES responds in about 5 ms."
-   }
-  ]
- },
- "electromagnetic/limits": {
-  "duration": 14.48,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 10.76,
-    "text": "Their greatest limitations: almost no energy capacity, a very high cost per kilowatt hour, fast self-discharge for capacitors, and cryogenic cooling for SMES."
-   },
-   {
-    "start": 11.04,
-    "end": 14.08,
-    "text": "They are bought for speed, never for capacity."
-   }
-  ]
- },
- "economics/services": {
-  "duration": 20.0,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 1.84,
-    "text": "What is storage paid for?"
-   },
-   {
-    "start": 2.12,
-    "end": 6.28,
-    "text": "Milliseconds: power quality and fast frequency response."
-   },
-   {
-    "start": 6.56,
-    "end": 10.4,
-    "text": "Seconds to minutes: frequency containment and restoration."
-   },
-   {
-    "start": 10.68,
-    "end": 15.16,
-    "text": "Hours: arbitrage, peak shaving and shifting solar into the evening."
-   },
-   {
-    "start": 15.44,
-    "end": 19.6,
-    "text": "Days: reserves and adequacy for a windless week."
-   }
-  ]
- },
- "economics/capex": {
-  "duration": 25.72,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 11.04,
-    "text": "A storage system is two products bolted together: power, like inverters and turbines, priced per kilowatt, and energy, like cells, tanks or caverns, priced per kilowatt hour."
-   },
-   {
-    "start": 11.32,
-    "end": 16.6,
-    "text": "For short durations the power cost dominates, for long durations the energy cost does."
-   },
-   {
-    "start": 16.88,
-    "end": 25.32,
-    "text": "That is why lithium ion wins at 1 to 4 hours, and pumped hydro, flow batteries, compressed air and hydrogen win beyond."
-   }
-  ]
- },
- "economics/lcos": {
-  "duration": 18.24,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 7.08,
-    "text": "The levelised cost of storage is the price per megawatt hour discharged that pays back the whole system over its life."
-   },
-   {
-    "start": 7.36,
-    "end": 13.92,
-    "text": "The biggest lever is utilisation: halve the cycles per year and the cost per megawatt hour roughly doubles."
-   },
-   {
-    "start": 14.2,
-    "end": 17.84,
-    "text": "An idle asset is expensive however cheap it was."
-   }
-  ]
- },
- "economics/rural": {
-  "duration": 29.96,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.96,
-    "text": "Exam case: a rural community wants stable power."
-   },
-   {
-    "start": 4.24,
-    "end": 11.56,
-    "text": "Services: frequency and voltage support, backup during outages, and shifting local solar into the evening."
-   },
-   {
-    "start": 11.84,
-    "end": 22.2,
-    "text": "Two technologies: a lithium ion battery for fast response and daily cycling, plus a longer duration store like a flow battery, or pumped hydro if there is a hill and water."
-   },
-   {
-    "start": 22.48,
-    "end": 29.56,
-    "text": "Judge them on power, energy and duration, efficiency, lifetime, response time, and cost."
-   }
-  ]
- },
- "chemistries/alkaline": {
-  "duration": 25.28,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.96,
-    "text": "Alkaline batteries are primary cells."
-   },
-   {
-    "start": 3.24,
-    "end": 7.8,
-    "text": "The reactions are not designed to be reversed, so they are used once."
-   },
-   {
-    "start": 8.08,
-    "end": 17.32,
-    "text": "The anode is zinc powder, the cathode is manganese dioxide mixed with graphite for conductivity, and the electrolyte is potassium hydroxide."
-   },
-   {
-    "start": 17.6,
-    "end": 21.32,
-    "text": "The cell gives about 1.5 V, for every size."
-   },
-   {
-    "start": 21.6,
-    "end": 24.88,
-    "text": "Size changes the capacity, not the voltage."
-   }
-  ]
- },
- "chemistries/vs-zinc-carbon": {
-  "duration": 20.36,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 3.96,
-    "text": "Why do alkaline cells hold more energy than zinc carbon cells?"
-   },
-   {
-    "start": 4.24,
-    "end": 14.04,
-    "text": "The zinc is a fine powder with a huge surface area, the potassium hydroxide electrolyte conducts much better, and more active material fits in the can."
-   },
-   {
-    "start": 14.32,
-    "end": 19.96,
-    "text": "So more of the zinc and manganese dioxide is actually used, especially at high currents."
-   }
-  ]
- },
- "chemistries/metal-air": {
-  "duration": 27.08,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 4.2,
-    "text": "Metal air batteries: zinc, aluminium and lithium air."
-   },
-   {
-    "start": 4.48,
-    "end": 11.64,
-    "text": "In common: a metal anode, and a cathode that breathes oxygen from the air, so the cathode reactant does not have to be carried."
-   },
-   {
-    "start": 11.92,
-    "end": 15.24,
-    "text": "That gives a very high theoretical energy density."
-   },
-   {
-    "start": 15.52,
-    "end": 26.68,
-    "text": "They differ in the metal and electrolyte: zinc and aluminium use water based electrolytes, lithium needs a non aqueous one, and the voltages and rechargeability differ."
-   }
-  ]
- },
- "chemistries/metal-air-vs": {
-  "duration": 22.92,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 6.72,
-    "text": "Compared with lithium ion, metal air offers higher energy density and cheap, abundant materials."
-   },
-   {
-    "start": 7.0,
-    "end": 15.32,
-    "text": "But recharging is poor, the oxygen reactions are slow so power is low, and the electrolyte can dry out or absorb carbon dioxide."
-   },
-   {
-    "start": 15.6,
-    "end": 22.52,
-    "text": "Zinc air is sold today as hearing aid batteries: tiny, high energy, with a steady voltage for weeks."
-   }
-  ]
- },
- "chemistries/nicd": {
-  "duration": 29.72,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 10.08,
-    "text": "Nickel cadmium: cadmium is oxidised at the negative electrode, nickel oxyhydroxide is reduced at the positive, in potassium hydroxide, at about 1.2 V."
-   },
-   {
-    "start": 10.36,
-    "end": 13.8,
-    "text": "Energy efficiency is roughly 70 to 80%."
-   },
-   {
-    "start": 14.08,
-    "end": 23.4,
-    "text": "It is robust, handles high currents and cold, and lasts many cycles, so it is used in power tools, emergency lighting and aviation."
-   },
-   {
-    "start": 23.68,
-    "end": 29.32,
-    "text": "But cadmium is toxic, the energy density is low, and it suffers from the memory effect."
-   }
-  ]
- },
- "testing/voltage": {
-  "duration": 19.2,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 2.12,
-    "text": "What sets a battery's voltage?"
-   },
-   {
-    "start": 2.4,
-    "end": 5.52,
-    "text": "The difference between the electrode potentials."
-   },
-   {
-    "start": 5.8,
-    "end": 14.04,
-    "text": "Standard potentials are measured against the standard hydrogen electrode, set to zero, so every half reaction gets one number."
-   },
-   {
-    "start": 14.32,
-    "end": 18.8,
-    "text": "That lets you predict any cell voltage by subtraction, without measuring every pair."
-   }
-  ]
- },
- "testing/cycling": {
-  "duration": 18.28,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 9.6,
-    "text": "To follow a cell's storage capability over time, cycle it at constant current between fixed voltage limits and plot capacity against cycle number."
-   },
-   {
-    "start": 9.88,
-    "end": 17.88,
-    "text": "Constant current means a constant reaction rate, capacity is simply current times time, and it mimics real use."
-   }
-  ]
- },
- "testing/efficiency": {
-  "duration": 17.32,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 4.8,
-    "text": "Coulombic efficiency counts charge: charge out over charge in."
-   },
-   {
-    "start": 5.08,
-    "end": 9.04,
-    "text": "Energy efficiency counts energy, so it includes voltage."
-   },
-   {
-    "start": 9.32,
-    "end": 16.92,
-    "text": "You charge at a higher voltage than you discharge at, so energy efficiency is always lower than coulombic efficiency."
-   }
-  ]
- },
- "testing/losses": {
-  "duration": 32.08,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 4.16,
-    "text": "Three voltage losses, and the same three things limit the current."
-   },
-   {
-    "start": 4.44,
-    "end": 8.4,
-    "text": "Ohmic loss from resistance appears instantly when current flows."
-   },
-   {
-    "start": 8.68,
-    "end": 13.68,
-    "text": "Activation loss from slow charge transfer builds up in milliseconds."
-   },
-   {
-    "start": 13.96,
-    "end": 18.8,
-    "text": "Concentration loss from mass transport builds up over seconds or longer."
-   },
-   {
-    "start": 19.08,
-    "end": 27.6,
-    "text": "Interrupt the current and watch the voltage relax: the instant jump is ohmic, the fast part is activation, the slow tail is concentration."
-   },
-   {
-    "start": 27.88,
-    "end": 31.68,
-    "text": "Impedance spectroscopy separates them by frequency."
-   }
-  ]
- },
- "outro/recap": {
-  "duration": 32.16,
-  "cues": [
-   {
-    "start": 0.0,
-    "end": 0.84,
-    "text": "Recap."
-   },
-   {
-    "start": 1.12,
-    "end": 4.92,
-    "text": "Energy use grows with population and development."
-   },
-   {
-    "start": 5.2,
-    "end": 10.4,
-    "text": "The second law makes electricity precious, and storage that avoids heat beats Carnot."
-   },
-   {
-    "start": 10.68,
-    "end": 14.2,
-    "text": "Storage buys time at the cost of efficiency."
-   },
-   {
-    "start": 14.48,
-    "end": 23.04,
-    "text": "Duration decides the technology: capacitors for seconds, batteries for hours, pumped hydro and fuels for days and seasons."
-   },
-   {
-    "start": 23.32,
-    "end": 28.24,
-    "text": "The 100% renewable roadmaps show how large the task is."
-   },
-   {
-    "start": 28.52,
-    "end": 31.76,
-    "text": "Know your five parameters, and good luck on the exam!"
-   }
-  ]
- },
  "numbers/totals": {
-  "duration": 30.16,
+  "duration": 31.481,
   "cues": [
    {
     "start": 0.0,
-    "end": 4.88,
+    "end": 4.96,
     "text": "Start with the totals, because the energy debate needs orders of magnitude."
    },
    {
-    "start": 5.16,
-    "end": 15.96,
+    "start": 5.24,
+    "end": 17.4,
     "text": "Sweden uses roughly 370 terawatt hours of final energy per year, and about 140 terawatt hours of that is electricity, a bit over a third."
    },
    {
-    "start": 16.24,
-    "end": 23.92,
+    "start": 17.68,
+    "end": 24.881,
     "text": "Globally we use about 12 terawatts of final energy on average, roughly 100,000 terawatt hours a year."
    },
    {
-    "start": 24.2,
-    "end": 29.76,
+    "start": 25.16,
+    "end": 31.081,
     "text": "Only about 20% of that is electricity, and around 80% comes from fossil fuels."
    }
   ]
  },
  "numbers/wind": {
-  "duration": 30.08,
+  "duration": 30.281,
   "cues": [
    {
     "start": 0.0,
-    "end": 0.16,
+    "end": 0.96,
     "text": "Wind."
    },
    {
-    "start": 0.44,
-    "end": 8.52,
+    "start": 1.24,
+    "end": 9.4,
     "text": "A turbine can capture at most 59% of the wind's power, the Betz limit, and a good one reaches about 45%."
    },
    {
-    "start": 8.8,
-    "end": 14.12,
+    "start": 9.68,
+    "end": 14.96,
     "text": "Over a year it delivers about a third of its rated power, the capacity factor."
    },
    {
-    "start": 14.4,
-    "end": 19.76,
+    "start": 15.241,
+    "end": 19.721,
     "text": "So a 5 megawatt turbine gives roughly 15 gigawatt hours per year."
    },
    {
-    "start": 20.04,
-    "end": 27.36,
+    "start": 20.001,
+    "end": 26.881,
     "text": "Supplying Sweden's 370 terawatt hours with wind alone takes about 25,000 turbines."
    },
    {
-    "start": 27.64,
-    "end": 29.68,
+    "start": 27.161,
+    "end": 29.881,
     "text": "The world would need around 7 million."
    }
   ]
  },
  "numbers/nuclear": {
-  "duration": 18.04,
+  "duration": 19.321,
   "cues": [
    {
     "start": 0.0,
@@ -1234,98 +209,278 @@
    },
    {
     "start": 1.4,
-    "end": 8.84,
+    "end": 8.92,
     "text": "There are about 440 reactors worldwide, each around a gigawatt, producing roughly 8 terawatt hours a year."
    },
    {
-    "start": 9.12,
-    "end": 12.44,
+    "start": 9.2,
+    "end": 13.2,
     "text": "Sweden would need about 45, and it has 6."
    },
    {
-    "start": 12.72,
-    "end": 17.64,
+    "start": 13.48,
+    "end": 18.921,
     "text": "The world would need over 10,000, about thirty times as many as exist today."
    }
   ]
  },
  "numbers/solar": {
-  "duration": 37.2,
+  "duration": 38.841,
   "cues": [
    {
     "start": 0.0,
-    "end": 0.72,
+    "end": 1.28,
     "text": "Solar."
    },
    {
-    "start": 1.0,
-    "end": 5.48,
+    "start": 1.56,
+    "end": 6.04,
     "text": "A commercial silicon module converts about 20% of the sunlight."
    },
    {
-    "start": 5.76,
-    "end": 16.56,
+    "start": 6.32,
+    "end": 18.48,
     "text": "In Sweden that is around 200 kilowatt hours per square metre per year, so about 2,000 square kilometres would cover Swedish final energy, under half a percent of the country."
    },
    {
-    "start": 16.84,
-    "end": 22.48,
+    "start": 18.761,
+    "end": 24.041,
     "text": "For the world, a few hundred thousand square kilometres, roughly the area of Germany."
    },
    {
-    "start": 22.76,
-    "end": 26.04,
+    "start": 24.321,
+    "end": 27.361,
     "text": "Is it true that the sun shines when we least need it?"
    },
    {
-    "start": 26.32,
-    "end": 27.12,
+    "start": 27.641,
+    "end": 28.761,
     "text": "Partly."
    },
    {
-    "start": 27.4,
-    "end": 32.56,
+    "start": 29.041,
+    "end": 34.001,
     "text": "In Sweden solar peaks in June while heating peaks in January."
    },
    {
-    "start": 32.84,
-    "end": 36.8,
+    "start": 34.281,
+    "end": 38.441,
     "text": "In sunny countries, midday cooling matches the sun much better."
    }
   ]
  },
  "numbers/biomass": {
-  "duration": 29.84,
+  "duration": 32.721,
   "cues": [
    {
     "start": 0.0,
-    "end": 0.48,
+    "end": 1.6,
     "text": "Biomass."
    },
    {
-    "start": 0.76,
-    "end": 8.12,
+    "start": 1.88,
+    "end": 9.24,
     "text": "Photosynthesis turns only about 1% of the sunlight into biomass, and a harvested crop gives less."
    },
    {
-    "start": 8.4,
-    "end": 21.6,
+    "start": 9.52,
+    "end": 24.081,
     "text": "So biomass needs tens of times more land than solar panels for the same energy: roughly 50,000 square kilometres for Sweden, a tenth of the country, and about 10 million for the world, most of today's cropland."
    },
    {
-    "start": 21.88,
-    "end": 24.52,
+    "start": 24.361,
+    "end": 27.081,
     "text": "These are order of magnitude estimates."
    },
    {
-    "start": 24.8,
-    "end": 29.44,
+    "start": 27.361,
+    "end": 32.321,
     "text": "What matters is the ranking: biomass is by far the most land hungry."
    }
   ]
  },
+ "thermo/first": {
+  "duration": 23.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "The first law: energy is conserved."
+   },
+   {
+    "start": 3.64,
+    "end": 11.8,
+    "text": "It is never created or destroyed, only converted between forms: chemical, thermal, kinetic, gravitational, electrical."
+   },
+   {
+    "start": 12.08,
+    "end": 15.92,
+    "text": "The practical implication: storage cannot create energy."
+   },
+   {
+    "start": 16.2,
+    "end": 23.561,
+    "text": "Every joule you take out, you first put in, and whatever is not delivered was converted, usually into heat."
+   }
+  ]
+ },
+ "thermo/second": {
+  "duration": 18.361,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.84,
+    "text": "The second law: energy has quality."
+   },
+   {
+    "start": 4.12,
+    "end": 9.88,
+    "text": "High quality energy can be converted completely into low quality energy, but not the other way around."
+   },
+   {
+    "start": 10.16,
+    "end": 12.721,
+    "text": "Not all heat can be turned into work."
+   },
+   {
+    "start": 13.001,
+    "end": 17.961,
+    "text": "A joule of electricity is worth more than a joule of lukewarm water."
+   }
+  ]
+ },
+ "thermo/carnot": {
+  "duration": 16.0,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "The Carnot limit is the ceiling on any heat engine."
+   },
+   {
+    "start": 4.28,
+    "end": 13.08,
+    "text": "With heat at 100 °C and a cold side at 4 °C, at most 26% can become work."
+   },
+   {
+    "start": 13.36,
+    "end": 15.601,
+    "text": "Temperatures always in kelvin!"
+   }
+  ]
+ },
+ "thermo/beat": {
+  "duration": 15.2,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Here is the big advantage of storage."
+   },
+   {
+    "start": 3.0,
+    "end": 10.04,
+    "text": "Batteries, capacitors, pumped hydro and flywheels never go via heat, so Carnot does not apply."
+   },
+   {
+    "start": 10.32,
+    "end": 14.8,
+    "text": "A lithium ion battery returns more than 90% of what you put in."
+   }
+  ]
+ },
+ "thermo/quality": {
+  "duration": 27.041,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 10.4,
+    "text": "Exam answer: high quality energy is electricity, mechanical work, and gravitational or kinetic energy, like water behind a dam or a spinning flywheel."
+   },
+   {
+    "start": 10.68,
+    "end": 16.28,
+    "text": "Low quality energy is heat close to ambient temperature, like lukewarm water."
+   },
+   {
+    "start": 16.56,
+    "end": 26.64,
+    "text": "High quality is preferred because it can be converted into any other form, including useful work, with high efficiency, and it transmits and stores well."
+   }
+  ]
+ },
+ "why-storage/variability": {
+  "duration": 15.24,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.64,
+    "text": "Wind and solar output is set by the weather, not by demand."
+   },
+   {
+    "start": 4.92,
+    "end": 14.84,
+    "text": "Wind varies from seconds to weeks, demand has its own daily and seasonal pattern, and the two do not match, on every timescale at once."
+   }
+  ]
+ },
+ "why-storage/net-load": {
+  "duration": 14.88,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Net load is demand minus variable renewables."
+   },
+   {
+    "start": 4.28,
+    "end": 10.84,
+    "text": "As solar grows, midday net load collapses, and the evening ramp becomes steep and short."
+   },
+   {
+    "start": 11.12,
+    "end": 14.481,
+    "text": "The problem shifts from how much energy, to when."
+   }
+  ]
+ },
+ "why-storage/buys-time": {
+  "duration": 18.241,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "Storage decouples the moment of generation from the moment of use."
+   },
+   {
+    "start": 4.76,
+    "end": 8.44,
+    "text": "It buys time, nothing more and nothing less."
+   },
+   {
+    "start": 8.72,
+    "end": 17.84,
+    "text": "And it always costs some efficiency, so it is worth it only when the alternative is curtailment, a peaking plant, or a new power line."
+   }
+  ]
+ },
+ "why-storage/peak": {
+  "duration": 15.08,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.96,
+    "text": "Peak shaving: charge when demand and prices are low, discharge at the peak."
+   },
+   {
+    "start": 5.24,
+    "end": 14.68,
+    "text": "Uppsala has a real example: 5 MW, 20 MWh, built from BMW car batteries, supporting about 1,700 homes."
+   }
+  ]
+ },
  "roadmaps/idea": {
-  "duration": 42.4,
+  "duration": 42.801,
   "cues": [
    {
     "start": 0.0,
@@ -1334,303 +489,1148 @@
    },
    {
     "start": 2.36,
-    "end": 19.88,
+    "end": 18.36,
     "text": "Jacobson and colleagues made roadmaps for 139 countries that electrify every energy sector, transport, heating and cooling, industry and agriculture, and generate all the electricity from wind, water and sunlight, WWS."
    },
    {
-    "start": 20.16,
-    "end": 27.32,
+    "start": 18.64,
+    "end": 25.84,
     "text": "Where batteries do not reach, such as long distance transport, hydrogen made by electrolysis is used."
    },
    {
-    "start": 27.6,
-    "end": 35.04,
+    "start": 26.12,
+    "end": 35.241,
     "text": "The target is 80% by 2030 and 100% by 2050, to avoid 1.5 degrees of warming."
    },
    {
-    "start": 35.32,
-    "end": 42.0,
+    "start": 35.521,
+    "end": 42.401,
     "text": "The authors stress that this is one possible end state, not a prediction, and that the mix is not unique."
    }
   ]
  },
  "roadmaps/demand": {
-  "duration": 46.52,
+  "duration": 50.002,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.52,
+    "end": 3.2,
     "text": "The first surprise: total power demand falls."
    },
    {
-    "start": 3.8,
-    "end": 8.32,
+    "start": 3.48,
+    "end": 8.12,
     "text": "Business as usual needs 20.6 terawatts in 2050."
    },
    {
-    "start": 8.6,
-    "end": 15.64,
+    "start": 8.4,
+    "end": 16.24,
     "text": "With 100% WWS it is 11.8, a 42.5% reduction."
    },
    {
-    "start": 15.92,
-    "end": 16.92,
+    "start": 16.52,
+    "end": 18.281,
     "text": "Three reasons."
    },
    {
-    "start": 17.2,
-    "end": 25.64,
+    "start": 18.561,
+    "end": 26.881,
     "text": "Electricity does more work per unit of energy than combustion, with heat pumps and electric motors: minus 23%."
    },
    {
-    "start": 25.92,
-    "end": 32.2,
+    "start": 27.161,
+    "end": 33.721,
     "text": "No energy is spent mining, transporting and refining fuels: minus 12.6%."
    },
    {
-    "start": 32.48,
-    "end": 36.64,
+    "start": 34.001,
+    "end": 39.441,
     "text": "And assumed extra efficiency policies: minus 6.9%."
    },
    {
-    "start": 36.92,
-    "end": 41.76,
+    "start": 39.721,
+    "end": 45.001,
     "text": "Remember the second law: combustion throws most of its energy away as heat."
    },
    {
-    "start": 42.04,
-    "end": 46.12,
+    "start": 45.281,
+    "end": 49.601,
     "text": "Switching to WWS is itself an efficiency measure."
    }
   ]
  },
  "roadmaps/mix": {
-  "duration": 46.08,
+  "duration": 49.761,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.28,
+    "end": 1.76,
     "text": "What generates it?"
    },
    {
-    "start": 1.56,
-    "end": 10.32,
+    "start": 2.04,
+    "end": 11.16,
     "text": "About 37% wind, onshore and offshore, and about 48% solar photovoltaics, on rooftops and in plants."
    },
    {
-    "start": 10.6,
-    "end": 18.84,
+    "start": 11.44,
+    "end": 21.68,
     "text": "Concentrated solar power with storage gives about 10%, hydropower 4%, and geothermal, wave and tidal about 1% together."
    },
    {
-    "start": 19.12,
-    "end": 27.08,
+    "start": 21.96,
+    "end": 30.281,
     "text": "Notice that hydropower gets no new capacity: only a higher capacity factor, because fossil plants no longer suppress its use."
    },
    {
-    "start": 27.36,
-    "end": 32.2,
+    "start": 30.561,
+    "end": 35.841,
     "text": "Nuclear, coal with carbon capture and biofuels are left out on purpose."
    },
    {
-    "start": 32.48,
-    "end": 42.2,
+    "start": 36.121,
+    "end": 45.721,
     "text": "The authors argue they have opportunity costs in emissions and in the time from planning to operation, and carry risks such as waste and weapons proliferation."
    },
    {
-    "start": 42.48,
-    "end": 45.68,
+    "start": 46.001,
+    "end": 49.361,
     "text": "Whether you agree is exactly the seminar question."
    }
   ]
  },
  "roadmaps/land": {
-  "duration": 33.92,
+  "duration": 36.121,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.52,
+    "end": 2.4,
     "text": "Land and rooftops."
    },
    {
-    "start": 1.8,
-    "end": 16.4,
+    "start": 2.68,
+    "end": 19.0,
     "text": "The new installations need only about 0.22% of the land area of the 139 countries for their footprint, mostly utility solar, plus 0.92% for the spacing between onshore wind turbines, which can still be farmed or grazed."
    },
    {
-    "start": 16.68,
-    "end": 20.32,
+    "start": 19.28,
+    "end": 22.64,
     "text": "Offshore wind, wave and tidal sit in the water."
    },
    {
-    "start": 20.6,
-    "end": 33.52,
+    "start": 22.92,
+    "end": 35.721,
     "text": "Rooftop solar needs no new land at all, but the roadmaps assume 35% of suitable residential roofs and 68% of commercial and government roofs are used, with more in sunny, wealthy countries."
    }
   ]
  },
  "roadmaps/matching": {
-  "duration": 51.04,
+  "duration": 55.282,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.24,
+    "end": 3.84,
     "text": "Matching supply and demand is where storage enters."
    },
    {
-    "start": 3.52,
-    "end": 6.68,
+    "start": 4.12,
+    "end": 6.84,
     "text": "The paper itself does not test grid stability."
    },
    {
-    "start": 6.96,
-    "end": 23.84,
+    "start": 7.12,
+    "end": 25.361,
     "text": "It relies on a companion study with an hourly grid model and five years of simulated weather, with storage in many forms: batteries, pumped hydro, hydropower reservoirs, concentrated solar with heat storage, hydrogen, heat in rock and water, cold in ice, and demand response."
    },
    {
-    "start": 24.12,
-    "end": 30.4,
+    "start": 25.641,
+    "end": 32.361,
     "text": "Several different combinations kept supply equal to demand, with no nuclear or fossil backup."
    },
    {
-    "start": 30.68,
-    "end": 32.28,
+    "start": 32.641,
+    "end": 34.721,
     "text": "Three seminar terms."
    },
    {
-    "start": 32.56,
-    "end": 36.52,
+    "start": 35.001,
+    "end": 39.481,
     "text": "Base power is steady output that runs almost all the time."
    },
    {
-    "start": 36.8,
-    "end": 41.0,
+    "start": 39.761,
+    "end": 44.241,
     "text": "Balancing power follows the fast swings of demand and supply."
    },
    {
-    "start": 41.28,
-    "end": 45.8,
+    "start": 44.521,
+    "end": 49.321,
     "text": "Reserve power is spare capacity held for outages and extreme weather."
    },
    {
-    "start": 46.08,
-    "end": 50.64,
+    "start": 49.601,
+    "end": 54.881,
     "text": "Wind and solar are not base power, so balancing is where the worry lies."
    }
   ]
  },
  "roadmaps/costs": {
-  "duration": 48.6,
+  "duration": 51.921,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.0,
+    "end": 1.92,
     "text": "Costs and benefits."
    },
    {
-    "start": 2.28,
-    "end": 12.64,
+    "start": 2.2,
+    "end": 14.52,
     "text": "The up-front cost is about 125 trillion dollars for roughly 50 terawatts of new capacity, similar per megawatt to business as usual, but the fuel is free."
    },
    {
-    "start": 12.92,
-    "end": 24.88,
+    "start": 14.8,
+    "end": 28.56,
     "text": "The levelised cost of electricity is 8.9 cents per kilowatt hour for WWS against 9.8 for business as usual, around 9.7 with peaking and storage added."
    },
    {
-    "start": 25.16,
-    "end": 40.2,
+    "start": 28.84,
+    "end": 44.681,
     "text": "The big numbers are avoided damages: about 4.6 million premature air pollution deaths a year today and 3.5 million in 2050, worth about 23 trillion dollars a year, plus about 28 trillion of climate damage."
    },
    {
-    "start": 40.48,
-    "end": 48.2,
+    "start": 44.961,
+    "end": 51.521,
     "text": "And about 52 million new permanent jobs against 28 million lost, a net 24 million."
    }
   ]
  },
  "roadmaps/assumptions": {
-  "duration": 42.56,
+  "duration": 43.881,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.6,
+    "end": 3.04,
     "text": "Read it critically, as the seminar asks."
    },
    {
-    "start": 2.88,
-    "end": 8.76,
+    "start": 3.32,
+    "end": 8.92,
     "text": "One method for 139 very different countries averages over local limits."
    },
    {
-    "start": 9.04,
-    "end": 17.76,
+    "start": 9.2,
+    "end": 18.8,
     "text": "Each country is assumed to supply itself with no electricity trade, which probably overstates local storage needs, since trade smooths out weather."
    },
    {
-    "start": 18.04,
-    "end": 24.92,
+    "start": 19.081,
+    "end": 26.921,
     "text": "Hydropower is frozen: realistic where the good sites are used, but elsewhere there is untapped potential."
    },
    {
-    "start": 25.2,
-    "end": 34.44,
+    "start": 27.201,
+    "end": 36.001,
     "text": "The plan counts on technologies that are not mature: electric and hydrogen aircraft, wave and tidal power, large scale hydrogen and heat storage."
    },
    {
-    "start": 34.72,
-    "end": 42.16,
+    "start": 36.281,
+    "end": 43.481,
     "text": "And the pace, 80% by 2030, is far faster than any past energy transition, as we saw earlier."
    }
   ]
  },
  "roadmaps/debate": {
-  "duration": 56.92,
+  "duration": 66.481,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.6,
+    "end": 2.4,
     "text": "Then the open questions."
    },
    {
-    "start": 1.88,
-    "end": 3.6,
+    "start": 2.68,
+    "end": 4.92,
     "text": "Would one source suffice?"
    },
    {
-    "start": 3.88,
-    "end": 17.48,
+    "start": 5.2,
+    "end": 20.88,
     "text": "No: every source has limits in resource, variability, land or risk, which is why even this paper needs a mix, and the best mix differs by region: hydro in Norway, sun in Spain, wind around the North Sea."
    },
    {
-    "start": 17.76,
-    "end": 24.6,
+    "start": 21.16,
+    "end": 29.001,
     "text": "Scale matters: rooftop solar or a small dam is benign, but wind and dams everywhere change landscapes and rivers."
    },
    {
-    "start": 24.88,
-    "end": 29.88,
+    "start": 29.281,
+    "end": 33.441,
     "text": "An existing hydro plant has its impact already paid, a new one does not."
    },
    {
-    "start": 30.16,
-    "end": 37.6,
+    "start": 33.721,
+    "end": 42.041,
     "text": "On democracy, rooftop solar and local wind decentralise power, while big nuclear or dams concentrate it."
    },
    {
-    "start": 37.88,
-    "end": 39.32,
+    "start": 42.321,
+    "end": 45.201,
     "text": "Should we just use less?"
    },
    {
-    "start": 39.6,
-    "end": 46.96,
+    "start": 45.481,
+    "end": 54.761,
     "text": "Efficiency helps, and the roadmaps already cut demand 42.5%, but billions of people still need more energy."
    },
    {
-    "start": 47.24,
-    "end": 56.52,
+    "start": 55.041,
+    "end": 66.082,
     "text": "On research funding there is no obvious rule: betting on one source is risky, spreading evenly ignores maturity, and who decides is a political question."
+   }
+  ]
+ },
+ "compare/family": {
+  "duration": 30.721,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.24,
+    "text": "Five families: mechanical, like pumped hydro, compressed air and flywheels."
+   },
+   {
+    "start": 6.52,
+    "end": 10.68,
+    "text": "Thermal: sensible, latent and liquid air."
+   },
+   {
+    "start": 10.96,
+    "end": 14.481,
+    "text": "Chemical: hydrogen and synthetic fuels."
+   },
+   {
+    "start": 14.761,
+    "end": 19.081,
+    "text": "Electromagnetic: capacitors and superconducting magnets."
+   },
+   {
+    "start": 19.361,
+    "end": 23.361,
+    "text": "And electrochemical: batteries and flow batteries."
+   },
+   {
+    "start": 23.641,
+    "end": 26.041,
+    "text": "There is no silver bullet."
+   },
+   {
+    "start": 26.321,
+    "end": 30.321,
+    "text": "Always ask: best for what, where, and for how long?"
+   }
+  ]
+ },
+ "compare/energy-power": {
+  "duration": 16.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.16,
+    "text": "Parameter one: energy and power are independent."
+   },
+   {
+    "start": 4.44,
+    "end": 9.24,
+    "text": "Energy capacity, in kilowatt hours, decides how long you can supply."
+   },
+   {
+    "start": 9.52,
+    "end": 14.0,
+    "text": "Power rating, in kilowatts, decides how much you can supply at once."
+   },
+   {
+    "start": 14.28,
+    "end": 16.521,
+    "text": "Their ratio is the duration."
+   }
+  ]
+ },
+ "compare/density": {
+  "duration": 14.12,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.92,
+    "text": "Parameter two: specific energy, per kilogram, and energy density, per litre."
+   },
+   {
+    "start": 6.2,
+    "end": 13.72,
+    "text": "Aviation cares about kilograms, a city substation cares about litres, and a desert site may care about neither."
+   }
+  ]
+ },
+ "compare/ragone": {
+  "duration": 15.04,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.6,
+    "text": "The Ragone plot puts specific energy against specific power on log axes."
+   },
+   {
+    "start": 5.88,
+    "end": 9.4,
+    "text": "The diagonal lines are constant discharge time."
+   },
+   {
+    "start": 9.68,
+    "end": 14.64,
+    "text": "Capacitors discharge in seconds, batteries in hours, fuels over days."
+   }
+  ]
+ },
+ "compare/efficiency": {
+  "duration": 24.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.4,
+    "text": "Parameter three: round-trip efficiency, energy out over energy in."
+   },
+   {
+    "start": 6.68,
+    "end": 13.72,
+    "text": "Always ask where the boundary is drawn, because published numbers often leave out cooling and power electronics."
+   },
+   {
+    "start": 14.0,
+    "end": 17.521,
+    "text": "Parameter four: self-discharge."
+   },
+   {
+    "start": 17.8,
+    "end": 24.521,
+    "text": "Flywheels lose percent per hour, lithium ion percent per month, fuels almost nothing."
+   }
+  ]
+ },
+ "compare/life": {
+  "duration": 18.721,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Parameter five: lifetime."
+   },
+   {
+    "start": 3.0,
+    "end": 10.52,
+    "text": "Cycle life counts cycles until the capacity falls to about 80%, while calendar life ticks whether you use it or not."
+   },
+   {
+    "start": 10.8,
+    "end": 18.321,
+    "text": "Add response time, maturity, and cost per kilowatt and per kilowatt hour, and you have the full checklist."
+   }
+  ]
+ },
+ "hydro/types": {
+  "duration": 25.721,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Three types of hydropower facilities."
+   },
+   {
+    "start": 3.0,
+    "end": 9.24,
+    "text": "An impoundment facility stores river water behind a dam and releases it through turbines."
+   },
+   {
+    "start": 9.52,
+    "end": 17.52,
+    "text": "A diversion, or run of river, facility channels part of a river through turbines, with little or no reservoir."
+   },
+   {
+    "start": 17.8,
+    "end": 25.321,
+    "text": "And a pumped storage facility moves water between a lower and an upper reservoir with reversible pump turbines."
+   }
+  ]
+ },
+ "hydro/rechargeable": {
+  "duration": 21.721,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Are they all rechargeable storage?"
+   },
+   {
+    "start": 3.0,
+    "end": 9.72,
+    "text": "Only pumped storage can be charged with electricity: it pumps water uphill when power is cheap."
+   },
+   {
+    "start": 10.0,
+    "end": 16.561,
+    "text": "An impoundment dam stores energy, but it is refilled by rain and snowmelt, not by the grid."
+   },
+   {
+    "start": 16.84,
+    "end": 21.321,
+    "text": "And run of river has almost no storage at all."
+   }
+  ]
+ },
+ "hydro/pros-cons": {
+  "duration": 24.36,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 14.08,
+    "text": "Advantages of pumped hydro: huge scale, about 200 GW worldwide and still most of the world's stored energy, round trip efficiency of 80 to 90%, low self-discharge, and a lifetime of 50 years."
+   },
+   {
+    "start": 14.36,
+    "end": 23.96,
+    "text": "Disadvantages: it needs mountains and water, the investment cost is high and construction is slow, and it floods land and changes rivers."
+   }
+  ]
+ },
+ "hydro/gravity": {
+  "duration": 17.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.56,
+    "text": "Why not just lift blocks instead?"
+   },
+   {
+    "start": 2.84,
+    "end": 12.76,
+    "text": "One tonne raised 100 m stores about 0.27 kWh, roughly what 1 kg of lithium ion battery holds."
+   },
+   {
+    "start": 13.04,
+    "end": 14.8,
+    "text": "The physics works."
+   },
+   {
+    "start": 15.081,
+    "end": 17.161,
+    "text": "The materials accounting does not."
+   }
+  ]
+ },
+ "mech-thermal/flywheel": {
+  "duration": 15.88,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 7.2,
+    "text": "A flywheel stores kinetic energy in a spinning rotor, up to 60,000 rpm in a vacuum."
+   },
+   {
+    "start": 7.48,
+    "end": 15.48,
+    "text": "Superb power and response, but only 0.5 to 1 kWh per unit, and friction empties it within hours."
+   }
+  ]
+ },
+ "mech-thermal/caes": {
+  "duration": 22.681,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.6,
+    "text": "Compressed air storage pumps air into salt caverns."
+   },
+   {
+    "start": 5.88,
+    "end": 7.96,
+    "text": "Compression makes heat."
+   },
+   {
+    "start": 8.24,
+    "end": 15.12,
+    "text": "A diabatic plant throws that heat away and burns natural gas on the way out, reaching about 42%."
+   },
+   {
+    "start": 15.4,
+    "end": 22.281,
+    "text": "An adiabatic plant stores the heat and reuses it, reaching about 70%, with no fuel."
+   }
+  ]
+ },
+ "mech-thermal/thermal": {
+  "duration": 21.28,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.44,
+    "text": "Thermal storage stores heat as heat, so it avoids the Carnot penalty entirely."
+   },
+   {
+    "start": 5.72,
+    "end": 16.12,
+    "text": "Sensible heat raises a material's temperature, latent heat melts it at constant temperature, and thermochemical storage drives a reversible reaction."
+   },
+   {
+    "start": 16.4,
+    "end": 20.88,
+    "text": "Energy density goes up in that order, and so does complexity."
+   }
+  ]
+ },
+ "mech-thermal/district": {
+  "duration": 17.761,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "Sweden already does this at scale."
+   },
+   {
+    "start": 3.64,
+    "end": 13.24,
+    "text": "District heating networks buffer daily cycles in accumulator tanks, and a rock cavern in Hudiksvall holds 4,100 MWh."
+   },
+   {
+    "start": 13.52,
+    "end": 17.361,
+    "text": "For seasonal heat, nothing beats thermal storage on cost."
+   }
+  ]
+ },
+ "fuels/p2x": {
+  "duration": 16.68,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 10.88,
+    "text": "Power-to-X means using electricity, ideally cheap surplus renewables, to make a fuel or chemical, X, that can be stored and used later."
+   },
+   {
+    "start": 11.16,
+    "end": 16.28,
+    "text": "The first step is almost always hydrogen from water electrolysis."
+   }
+  ]
+ },
+ "fuels/routes": {
+  "duration": 23.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.76,
+    "text": "Three fuels."
+   },
+   {
+    "start": 2.04,
+    "end": 5.56,
+    "text": "Hydrogen: split water with electricity."
+   },
+   {
+    "start": 5.84,
+    "end": 11.921,
+    "text": "Synthetic methane: react hydrogen with captured carbon dioxide, the Sabatier reaction."
+   },
+   {
+    "start": 12.201,
+    "end": 16.521,
+    "text": "Methanol: hydrogen plus carbon dioxide over a catalyst."
+   },
+   {
+    "start": 16.801,
+    "end": 23.521,
+    "text": "And ammonia: hydrogen plus nitrogen from air, in the Haber Bosch process, with no carbon at all."
+   }
+  ]
+ },
+ "fuels/density": {
+  "duration": 22.401,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "Advantage one: energy density."
+   },
+   {
+    "start": 3.64,
+    "end": 11.96,
+    "text": "Hydrogen holds about 33 kWh/kg, diesel 12, and lithium ion only 0.25."
+   },
+   {
+    "start": 12.24,
+    "end": 22.0,
+    "text": "Advantage two: fuels store for months or years with almost no loss, and a tanker carries more energy than any cable."
+   }
+  ]
+ },
+ "fuels/losses": {
+  "duration": 21.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.68,
+    "text": "Disadvantage one: round-trip efficiency."
+   },
+   {
+    "start": 3.96,
+    "end": 14.36,
+    "text": "Electrolysis, compression, storage and conversion back to electricity each lose energy, and the total is only 10 to 30%, the worst in this course."
+   },
+   {
+    "start": 14.64,
+    "end": 21.521,
+    "text": "Disadvantage two: the infrastructure mostly does not exist yet, and hydrogen leaks and embrittles steel."
+   }
+  ]
+ },
+ "fuels/colours": {
+  "duration": 18.881,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.64,
+    "text": "Hydrogen colours describe the production route, not the molecule."
+   },
+   {
+    "start": 4.92,
+    "end": 12.12,
+    "text": "Grey is from natural gas with carbon dioxide released, and about 96% of hydrogen today is fossil."
+   },
+   {
+    "start": 12.4,
+    "end": 18.48,
+    "text": "Blue adds carbon capture, green uses renewable electrolysis, and pink uses nuclear power."
+   }
+  ]
+ },
+ "electromagnetic/mechanism": {
+  "duration": 21.12,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.92,
+    "text": "Two devices."
+   },
+   {
+    "start": 2.2,
+    "end": 10.52,
+    "text": "Capacitors and supercapacitors store energy in an electric field between charged surfaces, so no chemical reaction happens."
+   },
+   {
+    "start": 10.8,
+    "end": 20.721,
+    "text": "Superconducting magnetic energy storage keeps a current circulating without resistance in a cooled superconducting coil, storing energy in its magnetic field."
+   }
+  ]
+ },
+ "electromagnetic/voltage": {
+  "duration": 13.64,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 7.36,
+    "text": "A capacitor's voltage falls linearly as it discharges, while a battery holds a plateau set by its chemistry."
+   },
+   {
+    "start": 7.64,
+    "end": 13.24,
+    "text": "Discharging a capacitor to half its voltage already releases 75% of its energy."
+   }
+  ]
+ },
+ "electromagnetic/when": {
+  "duration": 19.641,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.28,
+    "text": "When are they preferred?"
+   },
+   {
+    "start": 1.56,
+    "end": 7.48,
+    "text": "When speed matters: response in milliseconds, huge power, and millions of cycles."
+   },
+   {
+    "start": 7.76,
+    "end": 10.8,
+    "text": "Think power quality and frequency regulation."
+   },
+   {
+    "start": 11.081,
+    "end": 19.241,
+    "text": "A single grid installation can reach hundreds of megawatts for a few seconds, and SMES responds in about 5 ms."
+   }
+  ]
+ },
+ "electromagnetic/limits": {
+  "duration": 15.4,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 11.2,
+    "text": "Their greatest limitations: almost no energy capacity, a very high cost per kilowatt hour, fast self-discharge for capacitors, and cryogenic cooling for SMES."
+   },
+   {
+    "start": 11.48,
+    "end": 15.0,
+    "text": "They are bought for speed, never for capacity."
+   }
+  ]
+ },
+ "economics/services": {
+  "duration": 22.481,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.92,
+    "text": "What is storage paid for?"
+   },
+   {
+    "start": 2.2,
+    "end": 7.0,
+    "text": "Milliseconds: power quality and fast frequency response."
+   },
+   {
+    "start": 7.28,
+    "end": 12.56,
+    "text": "Seconds to minutes: frequency containment and restoration."
+   },
+   {
+    "start": 12.84,
+    "end": 18.121,
+    "text": "Hours: arbitrage, peak shaving and shifting solar into the evening."
+   },
+   {
+    "start": 18.401,
+    "end": 22.081,
+    "text": "Days: reserves and adequacy for a windless week."
+   }
+  ]
+ },
+ "economics/capex": {
+  "duration": 28.64,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 12.64,
+    "text": "A storage system is two products bolted together: power, like inverters and turbines, priced per kilowatt, and energy, like cells, tanks or caverns, priced per kilowatt hour."
+   },
+   {
+    "start": 12.92,
+    "end": 18.52,
+    "text": "For short durations the power cost dominates, for long durations the energy cost does."
+   },
+   {
+    "start": 18.8,
+    "end": 28.241,
+    "text": "That is why lithium ion wins at 1 to 4 hours, and pumped hydro, flow batteries, compressed air and hydrogen win beyond."
+   }
+  ]
+ },
+ "economics/lcos": {
+  "duration": 19.84,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 7.68,
+    "text": "The levelised cost of storage is the price per megawatt hour discharged that pays back the whole system over its life."
+   },
+   {
+    "start": 7.96,
+    "end": 15.64,
+    "text": "The biggest lever is utilisation: halve the cycles per year and the cost per megawatt hour roughly doubles."
+   },
+   {
+    "start": 15.92,
+    "end": 19.441,
+    "text": "An idle asset is expensive however cheap it was."
+   }
+  ]
+ },
+ "economics/rural": {
+  "duration": 31.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Exam case: a rural community wants stable power."
+   },
+   {
+    "start": 4.28,
+    "end": 12.44,
+    "text": "Services: frequency and voltage support, backup during outages, and shifting local solar into the evening."
+   },
+   {
+    "start": 12.72,
+    "end": 24.721,
+    "text": "Two technologies: a lithium ion battery for fast response and daily cycling, plus a longer duration store like a flow battery, or pumped hydro if there is a hill and water."
+   },
+   {
+    "start": 25.0,
+    "end": 31.561,
+    "text": "Judge them on power, energy and duration, efficiency, lifetime, response time, and cost."
+   }
+  ]
+ },
+ "chemistries/alkaline": {
+  "duration": 26.161,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.88,
+    "text": "Alkaline batteries are primary cells."
+   },
+   {
+    "start": 3.16,
+    "end": 7.64,
+    "text": "The reactions are not designed to be reversed, so they are used once."
+   },
+   {
+    "start": 7.92,
+    "end": 17.041,
+    "text": "The anode is zinc powder, the cathode is manganese dioxide mixed with graphite for conductivity, and the electrolyte is potassium hydroxide."
+   },
+   {
+    "start": 17.32,
+    "end": 21.641,
+    "text": "The cell gives about 1.5 V, for every size."
+   },
+   {
+    "start": 21.921,
+    "end": 25.761,
+    "text": "Size changes the capacity, not the voltage."
+   }
+  ]
+ },
+ "chemistries/vs-zinc-carbon": {
+  "duration": 21.12,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "Why do alkaline cells hold more energy than zinc carbon cells?"
+   },
+   {
+    "start": 4.76,
+    "end": 15.0,
+    "text": "The zinc is a fine powder with a huge surface area, the potassium hydroxide electrolyte conducts much better, and more active material fits in the can."
+   },
+   {
+    "start": 15.28,
+    "end": 20.721,
+    "text": "So more of the zinc and manganese dioxide is actually used, especially at high currents."
+   }
+  ]
+ },
+ "chemistries/metal-air": {
+  "duration": 28.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Metal air batteries: zinc, aluminium and lithium air."
+   },
+   {
+    "start": 4.28,
+    "end": 11.64,
+    "text": "In common: a metal anode, and a cathode that breathes oxygen from the air, so the cathode reactant does not have to be carried."
+   },
+   {
+    "start": 11.92,
+    "end": 16.081,
+    "text": "That gives a very high theoretical energy density."
+   },
+   {
+    "start": 16.361,
+    "end": 27.881,
+    "text": "They differ in the metal and electrolyte: zinc and aluminium use water based electrolytes, lithium needs a non aqueous one, and the voltages and rechargeability differ."
+   }
+  ]
+ },
+ "chemistries/metal-air-vs": {
+  "duration": 24.0,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.4,
+    "text": "Compared with lithium ion, metal air offers higher energy density and cheap, abundant materials."
+   },
+   {
+    "start": 6.68,
+    "end": 15.64,
+    "text": "But recharging is poor, the oxygen reactions are slow so power is low, and the electrolyte can dry out or absorb carbon dioxide."
+   },
+   {
+    "start": 15.92,
+    "end": 23.6,
+    "text": "Zinc air is sold today as hearing aid batteries: tiny, high energy, with a steady voltage for weeks."
+   }
+  ]
+ },
+ "chemistries/nicd": {
+  "duration": 35.001,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 12.8,
+    "text": "Nickel cadmium: cadmium is oxidised at the negative electrode, nickel oxyhydroxide is reduced at the positive, in potassium hydroxide, at about 1.2 V."
+   },
+   {
+    "start": 13.08,
+    "end": 17.4,
+    "text": "Energy efficiency is roughly 70 to 80%."
+   },
+   {
+    "start": 17.68,
+    "end": 27.6,
+    "text": "It is robust, handles high currents and cold, and lasts many cycles, so it is used in power tools, emergency lighting and aviation."
+   },
+   {
+    "start": 27.88,
+    "end": 34.601,
+    "text": "But cadmium is toxic, the energy density is low, and it suffers from the memory effect."
+   }
+  ]
+ },
+ "testing/voltage": {
+  "duration": 19.481,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.56,
+    "text": "What sets a battery's voltage?"
+   },
+   {
+    "start": 2.84,
+    "end": 5.88,
+    "text": "The difference between the electrode potentials."
+   },
+   {
+    "start": 6.16,
+    "end": 13.52,
+    "text": "Standard potentials are measured against the standard hydrogen electrode, set to zero, so every half reaction gets one number."
+   },
+   {
+    "start": 13.8,
+    "end": 19.081,
+    "text": "That lets you predict any cell voltage by subtraction, without measuring every pair."
+   }
+  ]
+ },
+ "testing/cycling": {
+  "duration": 18.44,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 9.6,
+    "text": "To follow a cell's storage capability over time, cycle it at constant current between fixed voltage limits and plot capacity against cycle number."
+   },
+   {
+    "start": 9.88,
+    "end": 18.04,
+    "text": "Constant current means a constant reaction rate, capacity is simply current times time, and it mimics real use."
+   }
+  ]
+ },
+ "testing/efficiency": {
+  "duration": 17.12,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.32,
+    "text": "Coulombic efficiency counts charge: charge out over charge in."
+   },
+   {
+    "start": 4.6,
+    "end": 8.92,
+    "text": "Energy efficiency counts energy, so it includes voltage."
+   },
+   {
+    "start": 9.2,
+    "end": 16.721,
+    "text": "You charge at a higher voltage than you discharge at, so energy efficiency is always lower than coulombic efficiency."
+   }
+  ]
+ },
+ "testing/losses": {
+  "duration": 34.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.96,
+    "text": "Three voltage losses, and the same three things limit the current."
+   },
+   {
+    "start": 5.24,
+    "end": 9.72,
+    "text": "Ohmic loss from resistance appears instantly when current flows."
+   },
+   {
+    "start": 10.0,
+    "end": 14.64,
+    "text": "Activation loss from slow charge transfer builds up in milliseconds."
+   },
+   {
+    "start": 14.921,
+    "end": 19.241,
+    "text": "Concentration loss from mass transport builds up over seconds or longer."
+   },
+   {
+    "start": 19.521,
+    "end": 29.761,
+    "text": "Interrupt the current and watch the voltage relax: the instant jump is ohmic, the fast part is activation, the slow tail is concentration."
+   },
+   {
+    "start": 30.041,
+    "end": 33.881,
+    "text": "Impedance spectroscopy separates them by frequency."
+   }
+  ]
+ },
+ "outro/recap": {
+  "duration": 33.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.28,
+    "text": "Recap."
+   },
+   {
+    "start": 1.56,
+    "end": 5.24,
+    "text": "Energy use grows with population and development."
+   },
+   {
+    "start": 5.52,
+    "end": 11.441,
+    "text": "The second law makes electricity precious, and storage that avoids heat beats Carnot."
+   },
+   {
+    "start": 11.721,
+    "end": 15.241,
+    "text": "Storage buys time at the cost of efficiency."
+   },
+   {
+    "start": 15.521,
+    "end": 23.681,
+    "text": "Duration decides the technology: capacitors for seconds, batteries for hours, pumped hydro and fuels for days and seasons."
+   },
+   {
+    "start": 23.961,
+    "end": 29.081,
+    "text": "The 100% renewable roadmaps show how large the task is."
+   },
+   {
+    "start": 29.361,
+    "end": 33.521,
+    "text": "Know your five parameters, and good luck on the exam!"
    }
   ]
  }

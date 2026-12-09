@@ -1,546 +1,606 @@
 {
  "intro/hello": {
-  "duration": 21.24,
+  "duration": 22.401,
   "cues": [
    {
     "start": 0.0,
-    "end": 7.36,
+    "end": 7.52,
     "text": "A polymer is a very long molecule built from thousands of small units joined end to end, like beads on a string."
    },
    {
-    "start": 7.64,
-    "end": 14.8,
+    "start": 7.8,
+    "end": 16.12,
     "text": "Plastics, rubber, cellulose, proteins and the binder that holds a battery electrode together are all polymers."
    },
    {
-    "start": 15.08,
-    "end": 20.84,
+    "start": 16.4,
+    "end": 22.0,
     "text": "This course is about how the chemistry of the bead and the length of the string decide the material."
    }
   ]
  },
  "intro/roadmap": {
-  "duration": 18.64,
+  "duration": 22.28,
   "cues": [
    {
     "start": 0.0,
-    "end": 8.72,
-    "text": "We start with an organic chemistry refresher: structures, nucleophiles and electrophiles, radical reactions and stereochemistry."
+    "end": 9.28,
+    "text": "We start with an organic chemistry refresher and the basics of polymer science: tacticity, architectures, crosslinking and molecular weight."
    },
    {
-    "start": 9.0,
-    "end": 18.24,
-    "text": "Then the basics of polymer science: history, repeating units, architectures, tacticity, crosslinking, and how we describe chain length with molecular weight averages."
+    "start": 9.56,
+    "end": 21.88,
+    "text": "Then how chains are made, how they pack and behave when heated, why rubber is elastic, how polymers carry load, how to choose one for a product, and how plastics are compounded, processed and recycled."
+   }
+  ]
+ },
+ "intro/exam": {
+  "duration": 23.481,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.72,
+    "text": "The written exam has three parts: polymer chemistry, polymer physics and polymer technology."
+   },
+   {
+    "start": 7.0,
+    "end": 11.64,
+    "text": "You need half the points in each part, so no part can be skipped."
+   },
+   {
+    "start": 11.92,
+    "end": 18.32,
+    "text": "Most questions ask you to explain why, so every answer needs a molecular reason, not only a name."
+   },
+   {
+    "start": 18.601,
+    "end": 23.081,
+    "text": "The newest exams weigh most, and the same themes come back every year."
    }
   ]
  },
  "organic/structures": {
-  "duration": 25.04,
+  "duration": 26.361,
   "cues": [
    {
     "start": 0.0,
-    "end": 7.6,
+    "end": 8.16,
     "text": "Carbon makes four bonds, so organic molecules are chains and rings of carbon dressed with hydrogen and other atoms."
    },
    {
-    "start": 7.88,
-    "end": 10.88,
+    "start": 8.44,
+    "end": 11.96,
     "text": "Methane, CH₄, is the smallest."
    },
    {
-    "start": 11.16,
-    "end": 15.32,
+    "start": 12.24,
+    "end": 17.04,
     "text": "Butane and decane are straight chains of four and ten carbons."
    },
    {
-    "start": 15.6,
-    "end": 24.64,
+    "start": 17.32,
+    "end": 25.961,
     "text": "Swap one hydrogen for an amine or a hydroxyl group and you get methanamine or methanol: the functional group decides how the molecule reacts."
    }
   ]
  },
  "organic/bonds": {
-  "duration": 17.44,
+  "duration": 19.201,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.88,
+    "end": 3.68,
     "text": "Two carbons can share one, two or three bonds."
    },
    {
-    "start": 4.16,
+    "start": 3.96,
     "end": 9.4,
     "text": "Ethane has a single bond, ethene a double bond and ethyne a triple bond."
    },
    {
     "start": 9.68,
-    "end": 17.04,
+    "end": 18.8,
     "text": "The double bond in ethene is the handle that polymerisation pulls on: open it, and each monomer can join two neighbours."
    }
   ]
  },
  "organic/polar": {
-  "duration": 20.28,
+  "duration": 22.241,
   "cues": [
    {
     "start": 0.0,
-    "end": 4.56,
+    "end": 4.8,
     "text": "Most reactions are electrons moving from where there are many to where there are few."
    },
    {
-    "start": 4.84,
-    "end": 12.16,
+    "start": 5.08,
+    "end": 13.56,
     "text": "A nucleophile has a region of high electron density, marked δ−, such as a lone pair or a negative charge."
    },
    {
-    "start": 12.44,
-    "end": 19.88,
+    "start": 13.84,
+    "end": 21.84,
     "text": "An electrophile has a region of low electron density, δ+, like a carbon bonded to an electronegative halogen."
    }
   ]
  },
  "organic/substitution": {
-  "duration": 19.84,
+  "duration": 21.761,
   "cues": [
    {
     "start": 0.0,
-    "end": 6.72,
+    "end": 7.68,
     "text": "In a nucleophilic substitution, the nucleophile attacks the electrophilic carbon and pushes out a leaving group."
    },
    {
-    "start": 7.0,
-    "end": 11.4,
+    "start": 7.96,
+    "end": 13.24,
     "text": "Hydroxide attacking bromomethane gives methanol and a bromide ion."
    },
    {
-    "start": 11.68,
-    "end": 19.44,
+    "start": 13.52,
+    "end": 21.361,
     "text": "A carbonyl carbon, double bonded to oxygen, is electrophilic too, and that is how polyesters and polyamides are made."
    }
   ]
  },
  "organic/radical": {
-  "duration": 26.48,
+  "duration": 27.641,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.56,
+    "end": 3.2,
     "text": "Radical reactions run in three stages."
    },
    {
-    "start": 2.84,
-    "end": 12.44,
+    "start": 3.48,
+    "end": 14.68,
     "text": "Initiation: heat, UV light or a metal catalyst splits a bond evenly, a homolytic cleavage, so each fragment keeps one unpaired electron."
    },
    {
-    "start": 12.72,
-    "end": 20.24,
+    "start": 14.96,
+    "end": 21.68,
     "text": "Propagation: the radical attacks another molecule and passes the unpaired electron on, again and again."
    },
    {
-    "start": 20.52,
-    "end": 26.08,
+    "start": 21.96,
+    "end": 27.241,
     "text": "Termination: two radicals meet and form a stable, non-radical product."
    }
   ]
  },
  "organic/termination": {
-  "duration": 21.48,
+  "duration": 22.201,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.36,
+    "end": 2.24,
     "text": "There are two ways to terminate."
    },
    {
-    "start": 2.64,
-    "end": 7.28,
+    "start": 2.52,
+    "end": 7.32,
     "text": "In combination, two radical chain ends join into one longer chain."
    },
    {
-    "start": 7.56,
-    "end": 16.6,
+    "start": 7.6,
+    "end": 17.361,
     "text": "In disproportionation, one radical takes a hydrogen from the other, leaving two dead chains: one saturated, one with a double bond at its end."
    },
    {
-    "start": 16.88,
-    "end": 21.08,
+    "start": 17.64,
+    "end": 21.801,
     "text": "This is exactly how free radical polymerisation stops."
    }
   ]
  },
  "stereo/isomers": {
-  "duration": 19.28,
+  "duration": 19.68,
   "cues": [
    {
     "start": 0.0,
-    "end": 4.0,
+    "end": 4.32,
     "text": "Isomers have the same formula but a different arrangement in space."
    },
    {
-    "start": 4.28,
-    "end": 15.4,
+    "start": 4.6,
+    "end": 15.32,
     "text": "The double bond in 2-butene cannot rotate, so the two methyl groups sit either on the same side, cis-2-butene, or on opposite sides, trans-2-butene."
    },
    {
-    "start": 15.68,
-    "end": 18.88,
+    "start": 15.6,
+    "end": 19.28,
     "text": "Same atoms, different shape, different properties."
    }
   ]
  },
  "stereo/chirality": {
-  "duration": 15.76,
+  "duration": 16.0,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.92,
+    "end": 2.88,
     "text": "A carbon with four different groups is chiral."
    },
    {
-    "start": 3.2,
-    "end": 9.92,
+    "start": 3.16,
+    "end": 10.04,
     "text": "It has two mirror-image forms, called enantiomers, with the same connectivity but opposite 3D shape."
    },
    {
-    "start": 10.2,
-    "end": 15.36,
+    "start": 10.32,
+    "end": 15.601,
     "text": "Like your left and right hands, they cannot be superimposed, however you turn them."
    }
   ]
  },
  "stereo/tacticity": {
-  "duration": 18.48,
+  "duration": 20.761,
   "cues": [
    {
     "start": 0.0,
-    "end": 8.76,
+    "end": 9.12,
     "text": "In a vinyl polymer, every other carbon carries a side group and is a stereocentre, and tacticity describes how these centres line up along the chain."
    },
    {
-    "start": 9.04,
-    "end": 12.16,
+    "start": 9.4,
+    "end": 13.24,
     "text": "Isotactic: every side group on the same side."
    },
    {
-    "start": 12.44,
-    "end": 15.08,
+    "start": 13.52,
+    "end": 17.361,
     "text": "Syndiotactic: the side groups alternate."
    },
    {
-    "start": 15.36,
-    "end": 18.08,
+    "start": 17.64,
+    "end": 20.361,
     "text": "Atactic: no order at all."
    }
   ]
  },
  "stereo/why": {
-  "duration": 21.76,
+  "duration": 23.36,
   "cues": [
    {
     "start": 0.0,
-    "end": 4.0,
+    "end": 4.48,
     "text": "Tacticity is set by the synthesis route, and it decides the properties."
    },
    {
-    "start": 4.28,
-    "end": 15.28,
+    "start": 4.76,
+    "end": 15.8,
     "text": "Regular chains, isotactic or syndiotactic, can pack into crystals: isotactic polypropylene is stiff and melts near 165 °C."
    },
    {
-    "start": 15.56,
-    "end": 21.36,
+    "start": 16.08,
+    "end": 22.96,
     "text": "Atactic chains cannot pack, so ordinary atactic polystyrene is an amorphous glass."
    }
   ]
  },
  "history/timeline": {
-  "duration": 28.44,
+  "duration": 29.401,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.48,
+    "end": 3.2,
     "text": "People used polymers long before they understood them."
    },
    {
-    "start": 3.76,
-    "end": 10.84,
+    "start": 3.48,
+    "end": 11.16,
     "text": "Polystyrene was first isolated in 1839, and vulcanised rubber was patented by 1845."
    },
    {
-    "start": 11.12,
-    "end": 18.04,
+    "start": 11.44,
+    "end": 19.28,
     "text": "Celluloid followed in 1868, and Bakelite, the first synthetic polymer material, in 1909."
    },
    {
-    "start": 18.32,
-    "end": 28.04,
+    "start": 19.56,
+    "end": 29.001,
     "text": "Polyesters arrived in 1928, nylon in 1935, Teflon in 1938 and PET in 1941."
    }
   ]
  },
  "history/staudinger": {
-  "duration": 27.2,
+  "duration": 31.201,
   "cues": [
    {
     "start": 0.0,
-    "end": 10.76,
+    "end": 12.48,
     "text": "Polymers are viscous, diffuse slowly and refuse to crystallise neatly, so for decades chemists thought they were clusters of small molecules held together by physical forces."
    },
    {
-    "start": 11.04,
-    "end": 18.08,
+    "start": 12.76,
+    "end": 20.92,
     "text": "In 1920 Hermann Staudinger argued the opposite: if it behaves like a large molecule, it is a large molecule."
    },
    {
-    "start": 18.36,
-    "end": 26.8,
+    "start": 21.2,
+    "end": 30.8,
     "text": "By 1930 the macromolecular hypothesis was accepted, and Carothers at DuPont soon made neoprene, polyesters and polyamides."
    }
   ]
  },
  "history/today": {
-  "duration": 21.92,
+  "duration": 23.041,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.72,
+    "end": 3.36,
     "text": "Today polymers enable modern technology."
    },
    {
-    "start": 3.0,
-    "end": 9.92,
+    "start": 3.64,
+    "end": 10.84,
     "text": "More than half of an Airbus A350 airframe is carbon fibre composite in a polymer matrix."
    },
    {
-    "start": 10.2,
-    "end": 21.52,
+    "start": 11.12,
+    "end": 22.641,
     "text": "3D printing builds parts layer by layer from polymers, and CLIP prints continuously by curing a resin with UV light while oxygen keeps a thin dead zone at the window liquid."
    }
   ]
  },
  "basics/definition": {
-  "duration": 25.12,
+  "duration": 25.441,
   "cues": [
    {
     "start": 0.0,
-    "end": 6.32,
+    "end": 5.6,
     "text": "IUPAC defines a polymer as a substance composed of macromolecules."
    },
    {
-    "start": 6.6,
-    "end": 18.0,
+    "start": 5.88,
+    "end": 17.08,
     "text": "A macromolecule is a molecule of high relative molecular mass, whose structure is essentially the multiple repetition of units derived from molecules of low relative molecular mass."
    },
    {
-    "start": 18.28,
-    "end": 24.72,
+    "start": 17.36,
+    "end": 25.041,
     "text": "Cellulose is a natural example: a polysaccharide of glucose units held together by acetal links."
    }
   ]
  },
- "basics/repeating-unit": {
-  "duration": 22.04,
+ "basics/insulin": {
+  "duration": 39.401,
   "cues": [
    {
     "start": 0.0,
-    "end": 3.56,
+    "end": 3.52,
+    "text": "Exam question: is insulin a polymer?"
+   },
+   {
+    "start": 3.8,
+    "end": 8.92,
+    "text": "It is a polyamide of 51 amino acids, so it is built from repeating units."
+   },
+   {
+    "start": 9.2,
+    "end": 19.761,
+    "text": "But every molecule has exactly the same sequence and the same mass, about 5.8 kilodaltons, so the dispersity is one, and it folds into one precise shape."
+   },
+   {
+    "start": 20.041,
+    "end": 24.201,
+    "text": "Change a single amino acid and it stops working as a hormone."
+   },
+   {
+    "start": 24.481,
+    "end": 33.441,
+    "text": "By the definition in this course, where adding or removing a unit should not change the properties, insulin is a biological macromolecule rather than a polymer."
+   },
+   {
+    "start": 33.721,
+    "end": 39.001,
+    "text": "Either answer can score: the argument is what earns the points."
+   }
+  ]
+ },
+ "basics/repeating-unit": {
+  "duration": 20.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.2,
     "text": "Polymerisation joins monomers into chains."
    },
    {
-    "start": 3.84,
-    "end": 10.16,
+    "start": 3.48,
+    "end": 9.08,
     "text": "Ethylene polymerises to polyethylene, but careful: the monomer is not the repeating unit."
    },
    {
-    "start": 10.44,
-    "end": 16.8,
+    "start": 9.36,
+    "end": 15.601,
     "text": "Ethylene has a double bond, and in the chain it becomes a saturated CH₂–CH₂ unit."
    },
    {
-    "start": 17.08,
-    "end": 21.64,
+    "start": 15.881,
+    "end": 20.521,
     "text": "Strictly, the smallest unit that repeats is just CH₂."
    }
   ]
  },
  "basics/architectures": {
-  "duration": 22.44,
+  "duration": 25.601,
   "cues": [
    {
     "start": 0.0,
-    "end": 5.32,
+    "end": 6.4,
     "text": "Chains come in different architectures: linear, branched, star, or a network."
    },
    {
-    "start": 5.6,
-    "end": 8.92,
+    "start": 6.68,
+    "end": 11.0,
     "text": "Built from one monomer, a chain is a homopolymer."
    },
    {
-    "start": 9.2,
-    "end": 22.04,
+    "start": 11.28,
+    "end": 25.2,
     "text": "With two monomers it is a copolymer, and the order matters: alternating, random, block, where long runs of each monomer follow each other, or graft, where chains of one monomer hang off a backbone of the other."
    }
   ]
  },
  "basics/crosslinking": {
-  "duration": 21.68,
+  "duration": 21.041,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.84,
+    "end": 2.08,
     "text": "Chains can be tied together."
    },
    {
-    "start": 2.12,
-    "end": 8.0,
+    "start": 2.36,
+    "end": 7.96,
     "text": "Chemical crosslinks are covalent bonds, and physical crosslinks are intermolecular interactions."
    },
    {
-    "start": 8.28,
-    "end": 11.44,
+    "start": 8.24,
+    "end": 11.12,
     "text": "A network swollen in a solvent is a gel."
    },
    {
-    "start": 11.72,
-    "end": 16.8,
+    "start": 11.4,
+    "end": 16.201,
     "text": "A loosely crosslinked network is a rubber, elastic between the crosslinks."
    },
    {
-    "start": 17.08,
-    "end": 21.28,
+    "start": 16.481,
+    "end": 20.641,
     "text": "A densely crosslinked, rigid network is a thermoset."
    }
   ]
  },
  "basics/classes": {
-  "duration": 19.6,
+  "duration": 20.601,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.68,
+    "end": 1.92,
     "text": "That gives the main families."
    },
    {
-    "start": 1.96,
-    "end": 9.0,
+    "start": 2.2,
+    "end": 10.04,
     "text": "Thermoplastics are uncrosslinked chains that soften on heating and can be melted and reshaped, like polyethylene."
    },
    {
-    "start": 9.28,
-    "end": 14.08,
+    "start": 10.32,
+    "end": 15.6,
     "text": "Thermosets are crosslinked for good and char rather than melt, like epoxy."
    },
    {
-    "start": 14.36,
-    "end": 19.2,
+    "start": 15.88,
+    "end": 20.201,
     "text": "Elastomers are lightly crosslinked rubbers that stretch and snap back."
    }
   ]
  },
  "mw/size": {
-  "duration": 17.48,
+  "duration": 20.96,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.04,
+    "end": 1.92,
     "text": "Size matters."
    },
    {
-    "start": 1.32,
-    "end": 12.64,
+    "start": 2.2,
+    "end": 14.52,
     "text": "Polyethylene glycol of 400 g/mol is a liquid, at 4000 g/mol it is a waxy solid, and at hundreds of thousands it is a tough, film-forming plastic."
    },
    {
-    "start": 12.92,
-    "end": 17.08,
+    "start": 14.8,
+    "end": 20.56,
     "text": "Same repeating unit, different chain length, completely different material."
    }
   ]
  },
  "mw/dispersity": {
-  "duration": 14.24,
+  "duration": 13.8,
   "cues": [
    {
     "start": 0.0,
-    "end": 6.44,
+    "end": 6.4,
     "text": "Unlike a small molecule, a polymer sample is polydisperse: not all chains have the same length."
    },
    {
-    "start": 6.72,
-    "end": 13.84,
+    "start": 6.68,
+    "end": 13.4,
     "text": "So we describe it with averages over the distribution, where Nᵢ chains have the molar mass Mᵢ."
    }
   ]
  },
  "mw/number-average": {
-  "duration": 15.28,
+  "duration": 15.88,
   "cues": [
    {
     "start": 0.0,
-    "end": 6.56,
+    "end": 7.2,
     "text": "The number average, Mn, is the total mass divided by the number of chains: every chain counts equally."
    },
    {
-    "start": 6.84,
-    "end": 14.88,
+    "start": 7.48,
+    "end": 15.48,
     "text": "It also equals the degree of polymerisation, Xn, times the molar mass of the repeating unit, M₀."
    }
   ]
  },
  "mw/weight-average": {
-  "duration": 17.88,
+  "duration": 19.041,
   "cues": [
    {
     "start": 0.0,
-    "end": 5.8,
+    "end": 6.4,
     "text": "The weight average, Mw, weights each chain by its mass, so long chains count more."
    },
    {
-    "start": 6.08,
-    "end": 9.6,
+    "start": 6.68,
+    "end": 10.68,
     "text": "Mw is always at least as large as Mn."
    },
    {
-    "start": 9.88,
-    "end": 17.48,
+    "start": 10.96,
+    "end": 18.641,
     "text": "Their ratio is the dispersity, Đ, which is one for a perfectly uniform polymer and grows as the distribution broadens."
    }
   ]
  },
  "mw/example": {
-  "duration": 25.6,
+  "duration": 26.001,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.64,
+    "end": 1.76,
     "text": "A worked example."
    },
    {
-    "start": 1.92,
-    "end": 9.0,
+    "start": 2.04,
+    "end": 8.28,
     "text": "Mix 1 mole of chains of 10,000 g/mol with 1 mole of chains of 30,000 g/mol."
    },
    {
-    "start": 9.28,
-    "end": 14.08,
+    "start": 8.56,
+    "end": 12.561,
     "text": "Mn is the plain average, 20,000 g/mol."
    },
    {
-    "start": 14.36,
-    "end": 22.32,
+    "start": 12.841,
+    "end": 22.121,
     "text": "Mw weights by mass: ten thousand squared plus thirty thousand squared, over forty thousand, gives 25,000 g/mol."
    },
    {
-    "start": 22.6,
-    "end": 25.2,
+    "start": 22.401,
+    "end": 25.601,
     "text": "The dispersity is 1.25."
    }
   ]
  },
  "mw/units": {
-  "duration": 14.04,
+  "duration": 14.241,
   "cues": [
    {
     "start": 0.0,
@@ -549,98 +609,2063 @@
    },
    {
     "start": 1.56,
-    "end": 4.44,
+    "end": 5.4,
     "text": "Molar mass is given in g/mol."
    },
    {
-    "start": 4.72,
-    "end": 13.64,
+    "start": 5.68,
+    "end": 13.841,
     "text": "The dalton is the mass of a single molecule, so quoting a polymer in kilodaltons implies every chain has the same mass, which is never true."
    }
   ]
  },
  "mw/measure": {
-  "duration": 24.36,
+  "duration": 24.8,
   "cues": [
    {
     "start": 0.0,
-    "end": 1.36,
+    "end": 1.76,
     "text": "How do we measure it?"
    },
    {
-    "start": 1.64,
+    "start": 2.04,
     "end": 12.28,
     "text": "End-group analysis counts chain ends: with a known number of ends per chain, the ratio of repeating units to end groups gives Xn, and so Mn."
    },
    {
     "start": 12.56,
-    "end": 23.96,
+    "end": 24.401,
     "text": "Viscometry uses the Mark–Houwink equation: the intrinsic viscosity grows as K times M to the power a, because longer chains sweep out more volume and drag more solvent."
    }
   ]
  },
- "mw/gpc": {
-  "duration": 25.04,
+ "mw/melt-viscosity": {
+  "duration": 30.521,
   "cues": [
    {
     "start": 0.0,
-    "end": 8.92,
+    "end": 5.44,
+    "text": "Plot melt viscosity against molar mass on log scales and you get two straight lines."
+   },
+   {
+    "start": 5.72,
+    "end": 11.16,
+    "text": "Short chains slide past each other, and viscosity grows in proportion to M."
+   },
+   {
+    "start": 11.44,
+    "end": 22.32,
+    "text": "Above a critical molar mass, Mc, the chains are long enough to entangle like spaghetti, and viscosity rises with M to the power 3.4."
+   },
+   {
+    "start": 22.6,
+    "end": 30.121,
+    "text": "This kink is the exam question about polyisobutylene, and it is why very long chains are hard to melt process."
+   }
+  ]
+ },
+ "mw/gpc": {
+  "duration": 26.241,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 9.12,
     "text": "Gel permeation chromatography, GPC, also called size exclusion chromatography, pumps the polymer solution through a column of porous beads."
    },
    {
-    "start": 9.2,
-    "end": 16.24,
+    "start": 9.4,
+    "end": 16.28,
     "text": "Small coils wander into the pores and take the long way, while large coils are excluded and elute first."
    },
    {
-    "start": 16.52,
-    "end": 24.64,
+    "start": 16.56,
+    "end": 25.84,
     "text": "The separation is by hydrodynamic volume, and a calibration with narrow standards turns elution time into the full molecular weight distribution."
    }
   ]
  },
  "mw/oligomer": {
-  "duration": 18.32,
+  "duration": 21.081,
   "cues": [
    {
     "start": 0.0,
-    "end": 2.92,
+    "end": 3.2,
     "text": "So when does an oligomer become a polymer?"
    },
    {
-    "start": 3.2,
-    "end": 9.28,
+    "start": 3.48,
+    "end": 11.0,
     "text": "When adding or removing one unit no longer changes the properties noticeably: they level off with chain length."
    },
    {
-    "start": 9.56,
-    "end": 13.36,
+    "start": 11.28,
+    "end": 15.28,
     "text": "And the molecular weight of a covalently crosslinked network?"
    },
    {
-    "start": 13.64,
-    "end": 17.92,
+    "start": 15.561,
+    "end": 20.681,
     "text": "In effect infinite, because the whole piece is one molecule."
    }
   ]
  },
- "outro/recap": {
-  "duration": 21.92,
+ "synthesis/growth": {
+  "duration": 32.441,
   "cues": [
    {
     "start": 0.0,
-    "end": 7.04,
-    "text": "To recap: electrons flow from nucleophile to electrophile, and radicals initiate, propagate and terminate."
+    "end": 2.08,
+    "text": "There are two ways to build a chain."
    },
    {
-    "start": 7.32,
-    "end": 12.08,
-    "text": "Stereochemistry and tacticity decide whether chains can crystallise."
+    "start": 2.36,
+    "end": 15.96,
+    "text": "In step growth, any two molecules with reactive ends can join: monomers make dimers, dimers make tetramers, and long chains only appear at the very end, above about 98 percent conversion."
    },
    {
-    "start": 12.36,
+    "start": 16.24,
+    "end": 25.2,
+    "text": "In chain growth, an active centre adds monomer after monomer, so long chains form at once while unreacted monomer is still left."
+   },
+   {
+    "start": 25.48,
+    "end": 32.041,
+    "text": "Polycondensation is step growth that releases a small molecule, like water, at every bond."
+   }
+  ]
+ },
+ "synthesis/carothers": {
+  "duration": 28.8,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.28,
+    "text": "The Carothers equation links chain length to the extent of reaction, p."
+   },
+   {
+    "start": 5.56,
+    "end": 12.44,
+    "text": "At 90 percent conversion the average chain has only 10 units, at 99 percent it has 100."
+   },
+   {
+    "start": 12.72,
+    "end": 28.401,
+    "text": "So to get a high molecular weight in a polycondensation you need very high conversion, an exact one to one ratio of the two monomers, very pure monomers, and you must remove the small molecule, for example by vacuum, to push the equilibrium forward."
+   }
+  ]
+ },
+ "synthesis/frp-steps": {
+  "duration": 36.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.32,
+    "text": "Free radical polymerisation has three steps."
+   },
+   {
+    "start": 4.6,
+    "end": 19.64,
+    "text": "Initiation: an initiator such as a peroxide breaks homolytically into two radicals, and a radical adds to the carbon carbon double bond of a monomer, for example methyl methacrylate, making a monomer radical."
+   },
+   {
+    "start": 19.92,
+    "end": 27.92,
+    "text": "Propagation: the radical end adds monomer after monomer, and the chain grows while the radical stays at its tip."
+   },
+   {
+    "start": 28.2,
+    "end": 36.521,
+    "text": "Termination: two growing chains meet, by combination or disproportionation, and the products are dead polymer chains."
+   }
+  ]
+ },
+ "synthesis/frp-control": {
+  "duration": 31.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.92,
+    "text": "In free radical polymerisation the chain length is not set by the ratio of monomer to initiator."
+   },
+   {
+    "start": 6.2,
+    "end": 8.76,
+    "text": "It is set by how fast chains terminate."
+   },
+   {
+    "start": 9.04,
+    "end": 14.16,
+    "text": "More initiator makes more radicals, more termination and shorter chains."
+   },
+   {
+    "start": 14.441,
+    "end": 18.921,
+    "text": "Higher temperature speeds up initiation and termination too."
+   },
+   {
+    "start": 19.201,
+    "end": 23.521,
+    "text": "Chain transfer agents and impurities cut chains short."
+   },
+   {
+    "start": 23.801,
+    "end": 31.161,
+    "text": "So there are many ways to lower the molecular weight and few to raise it: use little initiator, a moderate temperature and pure monomer."
+   }
+  ]
+ },
+ "synthesis/ionic": {
+  "duration": 38.121,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.32,
+    "text": "The active centre of a chain growth does not have to be a radical."
+   },
+   {
+    "start": 4.6,
+    "end": 10.36,
+    "text": "It can also be a cation or an anion, and the side group of the monomer decides which."
+   },
+   {
+    "start": 10.64,
+    "end": 20.241,
+    "text": "An electron withdrawing group, like the nitrile in acrylonitrile, stabilises a negative chain end, so the monomer prefers anionic polymerisation."
+   },
+   {
+    "start": 20.52,
+    "end": 31.241,
+    "text": "An electron donating group, like the ether oxygen of a vinyl ether or the two methyl groups of isobutylene, stabilises a positive end, so it prefers cationic."
+   },
+   {
+    "start": 31.521,
+    "end": 34.241,
+    "text": "Styrene can go all three ways."
+   },
+   {
+    "start": 34.521,
+    "end": 37.721,
+    "text": "Solvent, temperature and pressure matter too."
+   }
+  ]
+ },
+ "synthesis/living": {
+  "duration": 36.361,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.28,
+    "text": "Two side reactions limit control in chain growth: termination and chain transfer."
+   },
+   {
+    "start": 5.56,
+    "end": 9.88,
+    "text": "Remove both and the chain becomes, in effect, immortal."
+   },
+   {
+    "start": 10.16,
+    "end": 16.881,
+    "text": "This is living polymerisation, usually anionic under very clean and dry conditions."
+   },
+   {
+    "start": 17.16,
+    "end": 25.161,
+    "text": "Initiation is fast, so all chains start together, and they keep growing until the monomer runs out or a terminating agent is added."
+   },
+   {
+    "start": 25.441,
+    "end": 29.441,
+    "text": "Every chain grows at the same rate, so the dispersity is close to one."
+   },
+   {
+    "start": 29.721,
+    "end": 35.961,
+    "text": "Add a second monomer and the same chains keep growing: that is how block copolymers are made."
+   }
+  ]
+ },
+ "synthesis/three-curves": {
+  "duration": 27.761,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.88,
+    "text": "Compare how chain length grows with conversion."
+   },
+   {
+    "start": 3.16,
+    "end": 8.28,
+    "text": "In step growth it stays tiny until the very end, then shoots up."
+   },
+   {
+    "start": 8.56,
+    "end": 17.681,
+    "text": "In free radical polymerisation long chains appear right from the start, and running the reaction longer gives more polymer, not longer chains."
+   },
+   {
+    "start": 17.96,
+    "end": 23.241,
+    "text": "In living polymerisation the chain length grows in a straight line with conversion."
+   },
+   {
+    "start": 23.521,
+    "end": 27.361,
+    "text": "Sketching these three curves is a classic exercise."
+   }
+  ]
+ },
+ "synthesis/rop": {
+  "duration": 47.401,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.28,
+    "text": "Ring opening polymerisation is chain growth where the monomer is a ring."
+   },
+   {
+    "start": 5.56,
+    "end": 11.64,
+    "text": "Opening a strained ring releases energy, so, as always, enthalpy drives it."
+   },
+   {
+    "start": 11.92,
+    "end": 20.88,
+    "text": "Lactones, lactides and cyclic carbonates open by anionic, cationic or coordination mechanisms, often with a tin catalyst."
+   },
+   {
+    "start": 21.16,
+    "end": 31.881,
+    "text": "In anionic ring opening of epsilon caprolactone, an alkoxide attacks the ring, and each opened ring leaves a new alkoxide end that attacks the next."
+   },
+   {
+    "start": 32.161,
+    "end": 40.961,
+    "text": "The same polycaprolactone can be made by polycondensation, but then water must be removed and high molar mass is harder to reach."
+   },
+   {
+    "start": 41.241,
+    "end": 47.001,
+    "text": "These polyesters matter because they are biodegradable, used in sutures and implants."
+   }
+  ]
+ },
+ "synthesis/ziegler": {
+  "duration": 40.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 14.08,
+    "text": "Ziegler Natta catalysts, which won the Nobel Prize in Chemistry in 1963, polymerise olefins such as ethylene and propylene on a metal centre, typically titanium with an aluminium co catalyst."
+   },
+   {
+    "start": 14.36,
+    "end": 21.88,
+    "text": "Each monomer inserts into the bond between the metal and the chain, so the catalyst steers how every unit is added."
+   },
+   {
+    "start": 22.16,
+    "end": 32.721,
+    "text": "That makes the polymerisation stereospecific: isotactic polypropylene, partly crystalline and stiff, instead of the amorphous atactic form."
+   },
+   {
+    "start": 33.001,
+    "end": 39.881,
+    "text": "Nothing of the catalyst stays in the chain, the molecular weights are high, but the distribution is broad."
+   }
+  ]
+ },
+ "synthesis/ceiling": {
+  "duration": 30.441,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.08,
+    "text": "What drives polymerisation?"
+   },
+   {
+    "start": 2.36,
+    "end": 4.12,
+    "text": "Enthalpy."
+   },
+   {
+    "start": 4.4,
+    "end": 10.96,
+    "text": "Turning a weak pi bond into a stronger sigma bond releases heat, so delta H is negative."
+   },
+   {
+    "start": 11.241,
+    "end": 18.121,
+    "text": "Entropy works against it: free monomers become one chain and lose freedom, so delta S is negative as well."
+   },
+   {
+    "start": 18.401,
+    "end": 26.081,
+    "text": "Raising the temperature makes the minus T delta S term bigger, until at the ceiling temperature delta G reaches zero."
+   },
+   {
+    "start": 26.361,
+    "end": 30.041,
+    "text": "Above it, the chain unzips back to monomer."
+   }
+  ]
+ },
+ "synthesis/heat": {
+  "duration": 35.761,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.4,
+    "text": "Exam scenario: a bulk free radical polymerisation gets too hot for the cooling bath."
+   },
+   {
+    "start": 6.68,
+    "end": 14.04,
+    "text": "The reaction releases a lot of heat, and as chains form the mass turns thick, so heat cannot flow out."
+   },
+   {
+    "start": 14.32,
+    "end": 22.321,
+    "text": "Worse, in the viscous mass the long radicals can no longer find each other to terminate, so the rate speeds up: the gel effect."
+   },
+   {
+    "start": 22.601,
+    "end": 28.041,
+    "text": "The fix is to polymerise in solution, or as a suspension or emulsion in water."
+   },
+   {
+    "start": 28.321,
+    "end": 35.361,
+    "text": "Water has a high heat capacity, stays runny, and the small droplets have a large surface to lose heat through."
+   }
+  ]
+ },
+ "synthesis/networks": {
+  "duration": 35.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "To make a crosslinked polymer, add a monomer with more than two reactive groups."
+   },
+   {
+    "start": 5.08,
+    "end": 15.64,
+    "text": "For example, copolymerise methyl methacrylate with a little ethylene glycol dimethacrylate, which has a double bond at each end and so ties two chains together."
+   },
+   {
+    "start": 15.92,
+    "end": 21.361,
+    "text": "To find the monomers from a network structure, cut it back at every bond the polymerisation made."
+   },
+   {
+    "start": 21.64,
+    "end": 24.521,
+    "text": "The result is one giant molecule."
+   },
+   {
+    "start": 24.801,
+    "end": 35.521,
+    "text": "It cannot dissolve or melt, because the chains cannot move apart without breaking covalent bonds, so it only swells, or decomposes when heated."
+   }
+  ]
+ },
+ "synthesis/copolymers": {
+  "duration": 43.201,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.44,
+    "text": "A copolymer is built from two or more monomers, to combine their good properties."
+   },
+   {
+    "start": 5.72,
+    "end": 13.72,
+    "text": "Polystyrene alone is brittle; copolymerising it with butadiene gives a tough, impact resistant material."
+   },
+   {
+    "start": 14.0,
+    "end": 24.401,
+    "text": "How the units line up depends on the reactivity ratios, r₁ and r₂: how much a chain ending in one monomer prefers to add the same monomer again."
+   },
+   {
+    "start": 24.681,
+    "end": 27.721,
+    "text": "If both are one, the sequence is random."
+   },
+   {
+    "start": 28.001,
+    "end": 31.201,
+    "text": "If both are zero, the units alternate."
+   },
+   {
+    "start": 31.481,
+    "end": 37.561,
+    "text": "If both are larger than one, each end prefers its own kind, giving long runs, towards blocks."
+   },
+   {
+    "start": 37.841,
+    "end": 42.801,
+    "text": "Graft copolymers hang chains of one kind on a backbone of another."
+   }
+  ]
+ },
+ "synthesis/printing": {
+  "duration": 48.801,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "3D printing uses both families."
+   },
+   {
+    "start": 3.64,
+    "end": 10.68,
+    "text": "Fused deposition modelling melts a thermoplastic filament, and selective laser sintering fuses a powder."
+   },
+   {
+    "start": 10.96,
+    "end": 20.721,
+    "text": "Both need a ready made thermoplastic with a high melting point, such as polycarbonate, PEEK, polyamide or ABS, mostly made by step growth."
+   },
+   {
+    "start": 21.001,
+    "end": 25.481,
+    "text": "Stereolithography instead cures a liquid resin with light."
+   },
+   {
+    "start": 25.761,
+    "end": 37.441,
+    "text": "These resins are acrylates that polymerise by free radical chain growth, because chain growth makes long chains, and a solid network, at low conversion."
+   },
+   {
+    "start": 37.721,
+    "end": 42.361,
+    "text": "Step growth would need almost full conversion before anything solidifies."
+   },
+   {
+    "start": 42.641,
+    "end": 48.401,
+    "text": "Monomers with a single acrylate group act as reactive diluents that thin the resin."
+   }
+  ]
+ },
+ "thermal/semicrystalline": {
+  "duration": 24.64,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "Polymers are called semi crystalline because they never crystallise fully."
+   },
+   {
+    "start": 5.08,
+    "end": 18.04,
+    "text": "Chains fold into thin crystalline plates, called lamellae, but chain ends, entanglements and defects always leave amorphous regions in between, with tie chains running through both."
+   },
+   {
+    "start": 18.32,
+    "end": 24.24,
+    "text": "How crystalline a sample gets depends on its structure, and on how it was processed."
+   }
+  ]
+ },
+ "thermal/regular": {
+  "duration": 35.001,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Only regular chains crystallise."
+   },
+   {
+    "start": 3.0,
+    "end": 10.36,
+    "text": "Trans polyisoprene, gutta percha, is a straight and regular chain, so it packs into crystals."
+   },
+   {
+    "start": 10.64,
+    "end": 18.8,
+    "text": "In cis polyisoprene, natural rubber, every double bond puts a kink in the chain, so it cannot pack and stays amorphous."
+   },
+   {
+    "start": 19.081,
+    "end": 34.601,
+    "text": "The same logic explains Plexiglas: free radical PMMA is atactic, so it is amorphous and transparent, and its bulky side groups stiffen the backbone, so it is glassy and brittle at room temperature."
+   }
+  ]
+ },
+ "thermal/spherulites": {
+  "duration": 28.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 9.6,
+    "text": "Crystallisation starts at a nucleus, and lamellae of folded chains grow outwards from it like the spokes of a wheel, with amorphous chains trapped between them."
+   },
+   {
+    "start": 9.88,
+    "end": 14.68,
+    "text": "The result is a spherulite, a ball that grows until it meets its neighbours."
+   },
+   {
+    "start": 14.96,
+    "end": 19.28,
+    "text": "Under crossed polarisers each one shows a dark Maltese cross."
+   },
+   {
+    "start": 19.56,
+    "end": 27.881,
+    "text": "Many small spherulites, from fast cooling or nucleating agents, give a tougher and clearer part than a few large ones."
+   }
+  ]
+ },
+ "thermal/tg": {
+  "duration": 38.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.44,
+    "text": "The glass transition, Tg, is where the backbone gets enough energy to rotate freely."
+   },
+   {
+    "start": 5.72,
+    "end": 8.6,
+    "text": "Anything that hinders rotation raises Tg."
+   },
+   {
+    "start": 8.88,
+    "end": 16.721,
+    "text": "A bulky side group: polystyrene, with its benzene ring, sits near 100 degrees, far above polyethylene."
+   },
+   {
+    "start": 17.0,
+    "end": 24.361,
+    "text": "An extra methyl group: poly methyl methacrylate is near 105 degrees, poly methyl acrylate only about 10."
+   },
+   {
+    "start": 24.641,
+    "end": 32.001,
+    "text": "Polar groups that stick chains together: PVC near 80 degrees, polypropylene about minus 10."
+   },
+   {
+    "start": 32.281,
+    "end": 37.881,
+    "text": "Rings in the backbone stiffen it, while flexible links like ether oxygens lower Tg."
+   }
+  ]
+ },
+ "thermal/tg-backbone": {
+  "duration": 49.161,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.68,
+    "text": "The flexibility of the backbone itself matters most."
+   },
+   {
+    "start": 3.96,
+    "end": 14.36,
+    "text": "Silicon oxygen bonds in PDMS and the plain carbon chain of polyethylene rotate freely, so both have Tg near minus 125 degrees."
+   },
+   {
+    "start": 14.64,
+    "end": 19.921,
+    "text": "An ether oxygen keeps PEO flexible, around minus 67."
+   },
+   {
+    "start": 20.201,
+    "end": 30.921,
+    "text": "Put benzene rings into the backbone and rotation stops: poly phenylene oxide sits at 83 degrees and poly para xylylene at 280."
+   },
+   {
+    "start": 31.201,
+    "end": 40.641,
+    "text": "Tacticity matters too: isotactic PMMA has a Tg of 45 degrees, atactic 105 and syndiotactic 115."
+   },
+   {
+    "start": 40.921,
+    "end": 48.761,
+    "text": "And long, flexible side chains do the opposite of bulky ones: they push chains apart and act as built in plasticisers."
+   }
+  ]
+ },
+ "thermal/flory-fox": {
+  "duration": 30.801,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.16,
+    "text": "Molecular weight raises Tg, up to a limit."
+   },
+   {
+    "start": 4.44,
+    "end": 8.76,
+    "text": "Chain ends are loose: they move easily and bring extra free volume."
+   },
+   {
+    "start": 9.04,
+    "end": 18.16,
+    "text": "Short chains have more ends per volume, so their Tg is lower, and the Flory Fox equation says Tg falls with one over Mn."
+   },
+   {
+    "start": 18.441,
+    "end": 22.921,
+    "text": "Branched polymers have more ends, and also a lower Tg."
+   },
+   {
+    "start": 23.201,
+    "end": 30.401,
+    "text": "For long chains the ends no longer matter, and Tg levels off at its high molecular weight value."
+   }
+  ]
+ },
+ "thermal/fox": {
+  "duration": 27.801,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.24,
+    "text": "A random copolymer, or a miscible blend, has a single Tg between those of the two homopolymers."
+   },
+   {
+    "start": 6.52,
+    "end": 10.2,
+    "text": "The Fox equation estimates it from the weight fractions."
+   },
+   {
+    "start": 10.48,
+    "end": 19.12,
+    "text": "Random copolymers of trimethylene carbonate and caprolactone, for example, slide from one Tg to the other as the composition changes."
+   },
+   {
+    "start": 19.401,
+    "end": 27.401,
+    "text": "Two separate Tg values instead mean two separate phases, as in a block copolymer or an immiscible blend."
+   }
+  ]
+ },
+ "thermal/plasticisers": {
+  "duration": 39.761,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "Plasticisers are small, high boiling molecules mixed into a polymer."
+   },
+   {
+    "start": 5.08,
+    "end": 13.88,
+    "text": "They sit between the chains, push them apart and add free volume, so Tg drops and a rigid polymer turns soft and flexible."
+   },
+   {
+    "start": 14.16,
+    "end": 19.441,
+    "text": "Phthalate esters turn rigid PVC into garden hoses and cable sheaths."
+   },
+   {
+    "start": 19.72,
+    "end": 26.281,
+    "text": "But plasticisers are not bonded, so they slowly migrate out, and the plastic turns brittle again."
+   },
+   {
+    "start": 26.561,
+    "end": 39.361,
+    "text": "Several phthalates, DEHP, BBP, DBP and DIBP, are now restricted in the EU to 0.1 percent in electrical equipment, because they disrupt hormones."
+   }
+  ]
+ },
+ "thermal/modulus": {
+  "duration": 27.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "Sketch the log of the modulus against temperature for an amorphous polymer."
+   },
+   {
+    "start": 4.76,
+    "end": 10.2,
+    "text": "Below Tg it is a stiff glass, around a gigapascal."
+   },
+   {
+    "start": 10.48,
+    "end": 14.321,
+    "text": "At Tg the modulus falls by about a thousand times."
+   },
+   {
+    "start": 14.601,
+    "end": 21.481,
+    "text": "Above it, entanglements hold the chains for a while, giving a rubbery plateau, and longer chains give a longer plateau."
+   },
+   {
+    "start": 21.761,
+    "end": 26.881,
+    "text": "Heat further and the chains slide past each other, and the material flows."
+   }
+  ]
+ },
+ "thermal/modulus-semi": {
+  "duration": 27.761,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.56,
+    "text": "A semi crystalline polymer drops less at Tg, because the crystals still hold the structure together."
+   },
+   {
+    "start": 6.84,
+    "end": 12.92,
+    "text": "It stays tough and leathery until the melting point, Tm, then flows."
+   },
+   {
+    "start": 13.2,
+    "end": 20.56,
+    "text": "A crosslinked polymer keeps its rubbery plateau and never flows, because covalent bonds stop the chains sliding."
+   },
+   {
+    "start": 20.84,
+    "end": 23.401,
+    "text": "More crosslinks give a higher plateau."
+   },
+   {
+    "start": 23.681,
+    "end": 27.361,
+    "text": "Heat it far enough and it decomposes instead of melting."
+   }
+  ]
+ },
+ "thermal/three-polymers": {
+  "duration": 37.201,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.68,
+    "text": "The 2023 exam gave three polymers."
+   },
+   {
+    "start": 3.96,
+    "end": 14.52,
+    "text": "Polycaprolactone is semi crystalline with Tg near minus 60 and Tm near 60 degrees: at room temperature it is tough and leathery, usable under light loads."
+   },
+   {
+    "start": 14.8,
+    "end": 25.84,
+    "text": "Poly trimethylene carbonate is amorphous with Tg near minus 15: at room temperature it is above Tg, so it is rubbery, but without crosslinks it creeps under load."
+   },
+   {
+    "start": 26.12,
+    "end": 32.841,
+    "text": "PMMA has Tg near 105 degrees: it is a stiff glass, the best choice for load bearing."
+   },
+   {
+    "start": 33.121,
+    "end": 36.801,
+    "text": "Always compare room temperature with Tg and Tm."
+   }
+  ]
+ },
+ "thermal/dsc": {
+  "duration": 30.481,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.6,
+    "text": "Differential scanning calorimetry measures the heat flow into a sample as it is heated."
+   },
+   {
+    "start": 5.88,
+    "end": 11.0,
+    "text": "The glass transition shows up as a step, because the heat capacity rises."
+   },
+   {
+    "start": 11.28,
+    "end": 18.641,
+    "text": "Cold crystallisation is an exothermic peak, where chains that were frozen amorphous now gain the mobility to crystallise."
+   },
+   {
+    "start": 18.921,
+    "end": 21.961,
+    "text": "Melting is an endothermic peak."
+   },
+   {
+    "start": 22.241,
+    "end": 30.081,
+    "text": "In a highly crystalline sample the Tg step is small, because only the amorphous part takes part in the glass transition."
+   }
+  ]
+ },
+ "thermal/crystallinity": {
+  "duration": 30.041,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.2,
+    "text": "DSC also gives the crystallinity."
+   },
+   {
+    "start": 3.48,
+    "end": 16.6,
+    "text": "Take the melting enthalpy, subtract any cold crystallisation from the same heating run, because those crystals were not in the sample to begin with, and divide by the melting enthalpy of a perfect crystal."
+   },
+   {
+    "start": 16.88,
+    "end": 21.84,
+    "text": "For polycaprolactone that reference is about 139 joules per gram."
+   },
+   {
+    "start": 22.12,
+    "end": 29.641,
+    "text": "So a sample that melts with 70 joules per gram, and shows no cold crystallisation, is about 50 percent crystalline."
+   }
+  ]
+ },
+ "thermal/cooling": {
+  "duration": 27.801,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.08,
+    "text": "Cooling rate changes the curve."
+   },
+   {
+    "start": 2.36,
+    "end": 9.88,
+    "text": "Quench a melt fast and the chains freeze before they crystallise: on heating you see a big cold crystallisation peak."
+   },
+   {
+    "start": 10.16,
+    "end": 19.601,
+    "text": "Cool slowly and the polymer crystallises on the way down, seen as an exotherm in the cooling curve, so on reheating there is little left to crystallise."
+   },
+   {
+    "start": 19.88,
+    "end": 27.401,
+    "text": "A semi crystalline polymer is also hard to dissolve: the crystals must be melted first, which costs enthalpy."
+   }
+  ]
+ },
+ "thermal/pet": {
+  "duration": 42.401,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "PET bottles are amorphous, though PET can crystallise."
+   },
+   {
+    "start": 5.08,
+    "end": 6.36,
+    "text": "How to tell?"
+   },
+   {
+    "start": 6.64,
+    "end": 11.761,
+    "text": "Amorphous PET is clear, crystallites scatter light and make it hazy white."
+   },
+   {
+    "start": 12.041,
+    "end": 21.321,
+    "text": "In DSC, amorphous PET shows a cold crystallisation peak before melting, and the melting enthalpy gives the crystallinity."
+   },
+   {
+    "start": 21.601,
+    "end": 24.641,
+    "text": "Density and X ray diffraction work too."
+   },
+   {
+    "start": 24.921,
+    "end": 36.281,
+    "text": "To control it, cool fast: PET crystallises slowly, so quenching the melt below its Tg, about 75 degrees, freezes it amorphous."
+   },
+   {
+    "start": 36.561,
+    "end": 42.001,
+    "text": "Cooling slowly or holding it between Tg and Tm lets it crystallise."
+   }
+  ]
+ },
+ "thermal/crystal-factors": {
+  "duration": 39.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "What sets crystallinity and the melting point?"
+   },
+   {
+    "start": 3.64,
+    "end": 5.24,
+    "text": "Regularity first."
+   },
+   {
+    "start": 5.52,
+    "end": 18.96,
+    "text": "A comonomer breaks up the order, so random copolymers of caprolactone and trimethylene carbonate crystallise less and melt lower, and above some comonomer content they are fully amorphous."
+   },
+   {
+    "start": 19.24,
+    "end": 24.521,
+    "text": "Short chains melt lower: Tm rises with molecular weight and then levels off."
+   },
+   {
+    "start": 24.801,
+    "end": 31.361,
+    "text": "Strong forces between chains help, like the hydrogen bonds in nylon and the flat, stiff rings of PET."
+   },
+   {
+    "start": 31.641,
+    "end": 39.161,
+    "text": "More crystallinity makes a polymer stiffer, stronger and a better barrier, but less tough and less transparent."
+   }
+  ]
+ },
+ "rubber/entropy": {
+  "duration": 28.241,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.36,
+    "text": "Rubber elasticity is not like a spring in a metal."
+   },
+   {
+    "start": 3.64,
+    "end": 7.96,
+    "text": "A relaxed rubber chain is a random coil that can take countless shapes."
+   },
+   {
+    "start": 8.24,
+    "end": 15.28,
+    "text": "Stretch it and the chain straightens, with far fewer possible shapes, so its entropy falls."
+   },
+   {
+    "start": 15.56,
+    "end": 18.921,
+    "text": "The pull back is the chain trying to regain entropy."
+   },
+   {
+    "start": 19.201,
+    "end": 27.841,
+    "text": "That makes the modulus proportional to the absolute temperature, and inversely proportional to the molar mass between crosslinks, Mc."
+   }
+  ]
+ },
+ "rubber/cold": {
+  "duration": 31.161,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "So warm rubber is stiffer, and cold rubber is softer."
+   },
+   {
+    "start": 4.28,
+    "end": 13.24,
+    "text": "A bike strap under constant load stretches further on a cold day, and a bungee jumper falls further at minus 20 degrees than at 25."
+   },
+   {
+    "start": 13.52,
+    "end": 24.081,
+    "text": "But keep going below Tg, at minus 90 for polyisoprene, and the rubber becomes a stiff glass: no longer elastic, brittle, and the cord may snap."
+   },
+   {
+    "start": 24.361,
+    "end": 30.761,
+    "text": "Stretch a rubber band against your lips and it feels warm: the same entropy story run backwards."
+   }
+  ]
+ },
+ "rubber/solubility": {
+  "duration": 29.881,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.96,
+    "text": "A polymer dissolves only if the Gibbs energy of mixing is negative."
+   },
+   {
+    "start": 5.24,
+    "end": 12.44,
+    "text": "Long chains gain very little mixing entropy, so the enthalpy must be close to zero: like dissolves like."
+   },
+   {
+    "start": 12.72,
+    "end": 19.441,
+    "text": "In a good solvent the coil swells, so it drags more liquid and the intrinsic viscosity is higher."
+   },
+   {
+    "start": 19.721,
+    "end": 29.481,
+    "text": "In the 2022 table, tetrachloroethane gives the highest intrinsic viscosity for all three polymers, so it is the best solvent."
+   }
+  ]
+ },
+ "rubber/lattice": {
+  "duration": 47.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Why are polymers so hard to dissolve?"
+   },
+   {
+    "start": 3.0,
+    "end": 4.76,
+    "text": "Picture a lattice."
+   },
+   {
+    "start": 5.04,
+    "end": 12.401,
+    "text": "Mixing equal amounts of two small molecules gives an entropy of mixing of 0.69 R."
+   },
+   {
+    "start": 12.681,
+    "end": 25.481,
+    "text": "If one of them is a chain, its segments are tied together and cannot spread out freely, so the gain falls to 0.38 R, and for two polymers it is only about 0.07 R."
+   },
+   {
+    "start": 25.761,
+    "end": 30.561,
+    "text": "With so little entropy, almost any positive enthalpy wins."
+   },
+   {
+    "start": 30.841,
+    "end": 35.961,
+    "text": "The Flory interaction parameter, chi, measures that enthalpy."
+   },
+   {
+    "start": 36.241,
+    "end": 40.881,
+    "text": "Below one half the solvent is good; above one half the polymer will not dissolve."
+   },
+   {
+    "start": 41.161,
+    "end": 47.561,
+    "text": "It is also why two polymers are seldom miscible, and why most blends separate into phases."
+   }
+  ]
+ },
+ "rubber/swelling": {
+  "duration": 24.441,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "A crosslinked polymer has no solution viscosity, because it cannot dissolve."
+   },
+   {
+    "start": 4.76,
+    "end": 9.56,
+    "text": "Instead, put a weighed piece in each solvent and measure how much it swells."
+   },
+   {
+    "start": 9.84,
+    "end": 18.48,
+    "text": "The network takes up the most liquid in the most compatible solvent, so the highest swelling ratio marks the best solvent."
+   },
+   {
+    "start": 18.761,
+    "end": 24.041,
+    "text": "The swelling also tells you the crosslink density: a tighter network swells less."
+   }
+  ]
+ },
+ "mechanical/tensile": {
+  "duration": 37.481,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.96,
+    "text": "A tensile test pulls a bar at constant speed and records stress against strain."
+   },
+   {
+    "start": 5.24,
+    "end": 13.4,
+    "text": "A glassy polymer like PMMA or polystyrene is stiff and breaks after little stretch: brittle."
+   },
+   {
+    "start": 13.68,
+    "end": 20.561,
+    "text": "A semi crystalline polymer like polyethylene yields, forms a neck and draws out to several hundred percent."
+   },
+   {
+    "start": 20.84,
+    "end": 25.321,
+    "text": "An elastomer is soft, stretches enormously and springs back."
+   },
+   {
+    "start": 25.601,
+    "end": 29.441,
+    "text": "More crystallinity raises the modulus and yield strength."
+   },
+   {
+    "start": 29.721,
+    "end": 37.081,
+    "text": "Higher molecular weight raises strength and toughness, because longer chains are more entangled and hold the material together."
+   }
+  ]
+ },
+ "mechanical/temperature": {
+  "duration": 33.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.56,
+    "text": "Temperature changes the whole curve."
+   },
+   {
+    "start": 2.84,
+    "end": 11.8,
+    "text": "A polymer that is brittle far below Tg starts to yield and draw as it warms, and turns soft and rubbery near and above Tg."
+   },
+   {
+    "start": 12.08,
+    "end": 17.2,
+    "text": "The space shuttle Challenger, in 1986, is the classic warning."
+   },
+   {
+    "start": 17.48,
+    "end": 22.281,
+    "text": "The rubber O rings sealing the booster joints were launched on a freezing morning."
+   },
+   {
+    "start": 22.561,
+    "end": 29.921,
+    "text": "Cold, they had lost their elasticity and recovered too slowly to keep the joint sealed, and hot gas escaped."
+   },
+   {
+    "start": 30.201,
+    "end": 33.561,
+    "text": "Always check the coldest temperature a rubber part will see."
+   }
+  ]
+ },
+ "mechanical/creep": {
+  "duration": 38.601,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.56,
+    "text": "Polymers are viscoelastic: partly an elastic solid, partly a viscous liquid."
+   },
+   {
+    "start": 6.84,
+    "end": 13.24,
+    "text": "Hang a constant load on a plastic part and it stretches at once, then keeps stretching slowly over time."
+   },
+   {
+    "start": 13.52,
+    "end": 15.12,
+    "text": "That is creep."
+   },
+   {
+    "start": 15.401,
+    "end": 23.881,
+    "text": "Hold a fixed stretch instead and the stress slowly falls: stress relaxation, which is why plastic clips and screws loosen."
+   },
+   {
+    "start": 24.161,
+    "end": 31.521,
+    "text": "Both come from chains slowly sliding and rearranging, faster when it is warmer and closer to Tg."
+   },
+   {
+    "start": 31.801,
+    "end": 38.201,
+    "text": "So design with the modulus at the real temperature and loading time, not just the short test value."
+   }
+  ]
+ },
+ "mechanical/necking": {
+  "duration": 28.241,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.04,
+    "text": "Look closer at a semi crystalline polymer being pulled."
+   },
+   {
+    "start": 3.32,
+    "end": 5.88,
+    "text": "At the yield point a neck forms."
+   },
+   {
+    "start": 6.16,
+    "end": 12.56,
+    "text": "Inside it, the folded lamellae break up into blocks, and the chains unfold and line up with the load."
+   },
+   {
+    "start": 12.84,
+    "end": 22.281,
+    "text": "The aligned chains are much stronger, so the neck stops thinning and travels along the bar instead: cold drawing, ending in strain hardening."
+   },
+   {
+    "start": 22.561,
+    "end": 27.841,
+    "text": "Fibre drawing uses exactly this to make strong polyester and nylon fibres."
+   }
+  ]
+ },
+ "mechanical/reptation": {
+  "duration": 34.801,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "How does a long chain move through a melt full of other chains?"
+   },
+   {
+    "start": 4.76,
+    "end": 9.08,
+    "text": "Its neighbours hem it in like a tube, so it cannot go sideways."
+   },
+   {
+    "start": 9.36,
+    "end": 14.16,
+    "text": "Instead it slithers along its own length, like a snake: reptation."
+   },
+   {
+    "start": 14.441,
+    "end": 22.441,
+    "text": "The time to escape the tube grows steeply with chain length, which is why melt viscosity rises so fast above the entanglement mass."
+   },
+   {
+    "start": 22.721,
+    "end": 34.401,
+    "text": "Reptation also lets two pieces of a polymer weld: heat the interface above Tg and the chain ends crawl across and entangle, as when the layers of a 3D print fuse."
+   }
+  ]
+ },
+ "mechanical/ptmc": {
+  "duration": 43.321,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.24,
+    "text": "An old exam question."
+   },
+   {
+    "start": 2.52,
+    "end": 5.56,
+    "text": "Poly trimethylene carbonate is amorphous."
+   },
+   {
+    "start": 5.84,
+    "end": 14.32,
+    "text": "Below about 2000 grams per mole it flows like honey, and above 100 thousand it behaves as a stable rubber."
+   },
+   {
+    "start": 14.601,
+    "end": 21.161,
+    "text": "Rubbery at room temperature means Tg is below room temperature and the chains are random coils."
+   },
+   {
+    "start": 21.441,
+    "end": 23.841,
+    "text": "Why the change with length?"
+   },
+   {
+    "start": 24.121,
+    "end": 27.481,
+    "text": "Short chains are not entangled and slide freely."
+   },
+   {
+    "start": 27.761,
+    "end": 34.321,
+    "text": "Long chains entangle, and the entanglements act as temporary crosslinks, at least on short time scales."
+   },
+   {
+    "start": 34.601,
+    "end": 42.921,
+    "text": "When stretched, the aligned chains can also strain crystallise, and those crystals act as extra crosslinks that reinforce the rubber."
+   }
+  ]
+ },
+ "mechanical/tpe": {
+  "duration": 37.041,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.48,
+    "text": "A thermoplastic elastomer is a rubber without chemical crosslinks."
+   },
+   {
+    "start": 4.76,
+    "end": 15.8,
+    "text": "In a styrene butadiene styrene block copolymer, the butadiene middle blocks are soft and rubbery, while the glassy polystyrene end blocks gather into tiny hard domains that act as crosslinks."
+   },
+   {
+    "start": 16.08,
+    "end": 26.0,
+    "text": "Heat it above the Tg of polystyrene and the domains soften, so it can be melted, moulded and recycled like any thermoplastic."
+   },
+   {
+    "start": 26.28,
+    "end": 32.681,
+    "text": "Thermoplastic polyurethanes work the same way, with hard and soft segments."
+   },
+   {
+    "start": 32.961,
+    "end": 36.641,
+    "text": "Vulcanised rubber, by contrast, never melts again."
+   }
+  ]
+ },
+ "mechanical/shape-memory": {
+  "duration": 30.321,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.88,
+    "text": "Shape memory polymers use the same idea."
+   },
+   {
+    "start": 3.16,
+    "end": 7.16,
+    "text": "A network, chemical or physical, stores the permanent shape."
+   },
+   {
+    "start": 7.44,
+    "end": 18.8,
+    "text": "Heat the polymer above a switching temperature, its Tg or Tm, deform it, and cool it while holding it: glassy or crystalline regions freeze the temporary shape."
+   },
+   {
+    "start": 19.081,
+    "end": 22.441,
+    "text": "Heat it again and the network pulls it back."
+   },
+   {
+    "start": 22.721,
+    "end": 29.921,
+    "text": "Heat shrink tubing works this way, and so do shape memory foams, medical devices and drug delivery systems."
+   }
+  ]
+ },
+ "selection/selection": {
+  "duration": 34.401,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 8.96,
+    "text": "Choosing a plastic is hard: there are over 90 generic polymers, about a thousand modified types and some 50 thousand commercial grades."
+   },
+   {
+    "start": 9.24,
+    "end": 22.2,
+    "text": "Start from a demand profile: the loads and how long they last, the temperature range, chemicals, UV light, sterilisation, appearance, processing, cost and how the part is disposed of."
+   },
+   {
+    "start": 22.48,
+    "end": 34.0,
+    "text": "Then narrow the families: commodity plastics for cheap high volumes, engineering plastics for load and heat, and thermosets or elastomers when a network is needed."
+   }
+  ]
+ },
+ "selection/design": {
+  "duration": 45.201,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.88,
+    "text": "Design the part together with the material."
+   },
+   {
+    "start": 3.16,
+    "end": 12.28,
+    "text": "For injection moulding, keep the wall thickness constant and avoid thick sections, which cool slowly and shrink: hollow them out."
+   },
+   {
+    "start": 12.56,
+    "end": 18.96,
+    "text": "Use smooth transitions, rounded edges and draft angles so the part leaves the mould."
+   },
+   {
+    "start": 19.24,
+    "end": 28.201,
+    "text": "For stiffness, add ribs, gussets or box sections rather than thicker walls, or fillers and orientation to raise the modulus."
+   },
+   {
+    "start": 28.481,
+    "end": 44.801,
+    "text": "For strength, avoid sharp corners and notches that concentrate stress, avoid overloads like over tightened plastic threads, and add antioxidants and UV absorbers: unprotected PE film turns brittle after a month or two in the sun."
+   }
+  ]
+ },
+ "selection/retractor": {
+  "duration": 38.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.6,
+    "text": "A case study: replacing a steel surgical hip retractor with plastic."
+   },
+   {
+    "start": 5.88,
+    "end": 16.92,
+    "text": "It must survive aggressive disinfectants and sterilisation, so medical grade high performance polymers were chosen, reinforced with 10 to 60 percent glass fibre."
+   },
+   {
+    "start": 17.2,
     "end": 21.52,
-    "text": "The monomer is not the repeating unit, architecture and crosslinking set the family, and chain length is described by Mn, Mw and the dispersity."
+    "text": "Even this stiff plastic has only one ninth of the modulus of the steel."
+   },
+   {
+    "start": 21.8,
+    "end": 31.081,
+    "text": "The fix is geometry: a larger cross section raises the area moment of inertia until the part is as stiff as the steel one."
+   },
+   {
+    "start": 31.361,
+    "end": 38.561,
+    "text": "It still weighed half as much, and a single use version would cost about 20 dollars, against 350 for steel."
+   }
+  ]
+ },
+ "selection/commodity": {
+  "duration": 40.881,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.56,
+    "text": "The commodity plastics."
+   },
+   {
+    "start": 2.84,
+    "end": 13.24,
+    "text": "Polyethylene is semi crystalline, flexible without plasticiser, cheap and chemically resistant: bags, bottles, crates and cable insulation."
+   },
+   {
+    "start": 13.52,
+    "end": 23.28,
+    "text": "Polypropylene is stiffer, melts higher and can be sterilised: syringes, packaging and car parts, though it needs stabilisers against UV and heat."
+   },
+   {
+    "start": 23.56,
+    "end": 33.321,
+    "text": "PVC is mostly amorphous, rigid but brittle, and easy to modify with plasticisers: pipes, floors, hoses and cable sheaths."
+   },
+   {
+    "start": 33.601,
+    "end": 40.481,
+    "text": "Polystyrene is amorphous, hard, brittle and cheap: cups, cases, and as a foam, insulation."
+   }
+  ]
+ },
+ "selection/engineering": {
+  "duration": 49.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.04,
+    "text": "Engineering plastics carry more load and heat."
+   },
+   {
+    "start": 3.32,
+    "end": 13.88,
+    "text": "ABS is a copolymer: acrylonitrile gives chemical resistance and strength, butadiene toughness, and styrene rigidity and easy processing."
+   },
+   {
+    "start": 14.16,
+    "end": 22.001,
+    "text": "PMMA is clear, weathers well and is biocompatible: glazing, lenses and dentures."
+   },
+   {
+    "start": 22.28,
+    "end": 28.681,
+    "text": "PET is tough and stiff: bottles and fibres, but it must be dried before processing."
+   },
+   {
+    "start": 28.961,
+    "end": 34.721,
+    "text": "Polycarbonate is clear with very high impact strength, but yellows in UV light."
+   },
+   {
+    "start": 35.001,
+    "end": 38.841,
+    "text": "Nylons are strong and wear resistant, but absorb water."
+   },
+   {
+    "start": 39.121,
+    "end": 48.881,
+    "text": "PTFE resists almost every chemical and melts at 330 degrees, but it is expensive, hard to process and cannot be glued."
+   }
+  ]
+ },
+ "selection/thermosets": {
+  "duration": 46.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.72,
+    "text": "Thermosets are networks, chosen for dimensional stability and heat and chemical resistance."
+   },
+   {
+    "start": 7.0,
+    "end": 14.84,
+    "text": "Phenolic resins are cheap and heat resistant, but brittle without fillers: laminates and wood adhesives."
+   },
+   {
+    "start": 15.12,
+    "end": 23.601,
+    "text": "Epoxies give strength, low shrinkage and excellent adhesion: aircraft parts, adhesives, coatings and circuit boards."
+   },
+   {
+    "start": 23.88,
+    "end": 33.321,
+    "text": "Unsaturated polyesters and vinyl esters are crosslinked by copolymerising with styrene: boat hulls, tanks and wind turbine blades."
+   },
+   {
+    "start": 33.601,
+    "end": 38.401,
+    "text": "Polyurethanes are tough and abrasion resistant thanks to hydrogen bonds."
+   },
+   {
+    "start": 38.681,
+    "end": 45.881,
+    "text": "Silicones have an inorganic silicon oxygen backbone: heat resistant, water repellent and biocompatible."
+   }
+  ]
+ },
+ "selection/elastomers": {
+  "duration": 35.641,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.24,
+    "text": "Elastomers come in two kinds."
+   },
+   {
+    "start": 2.52,
+    "end": 13.72,
+    "text": "Thermoset elastomers, like natural rubber vulcanised with sulfur, never melt, and are strong, resilient and wear resistant: tyres, hoses and mattress foam."
+   },
+   {
+    "start": 14.0,
+    "end": 26.96,
+    "text": "Thermoplastic elastomers can be melted and reshaped, so they are easier to process and recycle: rubber and plastic blends, styrenic block copolymers, and polyester and polyurethane elastomers."
+   },
+   {
+    "start": 27.24,
+    "end": 35.241,
+    "text": "Thermoplastic polyurethanes resist oil, UV and abrasion, and make catheters, tubing and medical bags."
+   }
+  ]
+ },
+ "technology/plastics": {
+  "duration": 37.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 5.44,
+    "text": "Thermoplastics are linear or branched chains that soften on heating."
+   },
+   {
+    "start": 5.72,
+    "end": 15.48,
+    "text": "They are shaped as a melt, cooled, and can be remelted and recycled: polyethylene, polypropylene, PET, polycarbonate."
+   },
+   {
+    "start": 15.76,
+    "end": 28.081,
+    "text": "Thermosets are shaped while still a liquid resin, then cured by heat or a catalyst into a network in the mould, and the shape is permanent: epoxy, Bakelite, vinyl ester resins."
+   },
+   {
+    "start": 28.36,
+    "end": 37.161,
+    "text": "Even polyethylene becomes a thermoset when it is crosslinked with peroxides, silanes or radiation, as in PEX water pipes."
+   }
+  ]
+ },
+ "technology/vulcanisation": {
+  "duration": 32.361,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.04,
+    "text": "Vulcanisation is the crosslinking of rubber."
+   },
+   {
+    "start": 3.32,
+    "end": 13.24,
+    "text": "Natural rubber is heated with sulfur, plus accelerators and zinc oxide, and short sulfur bridges form between the chains at their double bonds."
+   },
+   {
+    "start": 13.52,
+    "end": 14.96,
+    "text": "Why?"
+   },
+   {
+    "start": 15.241,
+    "end": 21.321,
+    "text": "Raw rubber is sticky, flows under load, softens when warm and stiffens in the cold."
+   },
+   {
+    "start": 21.601,
+    "end": 28.801,
+    "text": "A light sulfur network makes it elastic, strong and wear resistant over a wide temperature range."
+   },
+   {
+    "start": 29.081,
+    "end": 31.961,
+    "text": "Goodyear found it in 1839."
+   }
+  ]
+ },
+ "technology/pe-grades": {
+  "duration": 32.321,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 9.44,
+    "text": "Low density polyethylene has many branches, so it crystallises poorly: it is soft, flexible and fairly clear, ideal for bags and films."
+   },
+   {
+    "start": 9.72,
+    "end": 20.28,
+    "text": "High density polyethylene is almost linear, packs into more crystals and is denser, stiffer and stronger: bottles, bins and cutting boards."
+   },
+   {
+    "start": 20.56,
+    "end": 31.92,
+    "text": "For a microwave container, polypropylene is the safer choice, because it melts near 165 degrees, well above polyethylene at 110 to 135."
+   }
+  ]
+ },
+ "technology/additives": {
+  "duration": 36.281,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.52,
+    "text": "A commercial plastic is never a pure polymer."
+   },
+   {
+    "start": 3.8,
+    "end": 23.0,
+    "text": "Additives are always mixed in: plasticisers to soften it, antioxidants and antiozonants against oxygen and ozone, UV stabilisers that absorb the light and release it as heat, dyes and pigments, crosslinkers, and fillers such as chalk, talc, glass fibre or carbon black."
+   },
+   {
+    "start": 23.28,
+    "end": 28.081,
+    "text": "They are compounded into the melt in an extruder and cut into pellets."
+   },
+   {
+    "start": 28.361,
+    "end": 35.881,
+    "text": "And they must stay in: an old lamp cord whose plasticiser has migrated out turns brittle and cracks."
+   }
+  ]
+ },
+ "technology/strategies": {
+  "duration": 36.201,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.84,
+    "text": "How a polymer can be shaped depends on its properties."
+   },
+   {
+    "start": 4.12,
+    "end": 8.76,
+    "text": "Thermoplastics are processed as a melt, or softened just above Tg."
+   },
+   {
+    "start": 9.04,
+    "end": 15.761,
+    "text": "Molecular weight is a trade off: longer chains give a stronger part but a far more viscous melt."
+   },
+   {
+    "start": 16.041,
+    "end": 20.201,
+    "text": "Polymers that decompose before they melt are shaped from solution."
+   },
+   {
+    "start": 20.481,
+    "end": 29.121,
+    "text": "Crosslinked ones are shaped as a monomer or prepolymer that reacts in the mould, as in reaction moulding and thermoset curing."
+   },
+   {
+    "start": 29.401,
+    "end": 35.801,
+    "text": "And the scale, from lab to pilot plant to factory, decides which machines make sense."
+   }
+  ]
+ },
+ "technology/methods": {
+  "duration": 31.001,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.04,
+    "text": "Pick the processing method from the shape you need."
+   },
+   {
+    "start": 3.32,
+    "end": 8.76,
+    "text": "Extrusion pushes melt through a die for pipes, profiles and blown film."
+   },
+   {
+    "start": 9.04,
+    "end": 19.92,
+    "text": "Injection moulding fills a closed mould for complex three dimensional parts, fast and cheap per part but with an expensive mould, like a polycarbonate trumpet mouthpiece."
+   },
+   {
+    "start": 20.2,
+    "end": 30.601,
+    "text": "Blow moulding makes bottles, calendering squeezes sheets between heated rolls, solvent casting spreads a solution into thin films, and thermosets are cured in compression moulds."
+   }
+  ]
+ },
+ "technology/injection": {
+  "duration": 32.081,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.84,
+    "text": "Injection moulding is how LEGO bricks are made from ABS."
+   },
+   {
+    "start": 4.12,
+    "end": 10.2,
+    "text": "A screw melts the pellets and rams the melt into a cooled steel mould under high pressure."
+   },
+   {
+    "start": 10.48,
+    "end": 16.241,
+    "text": "The part cools, the mould opens and the part is ejected, every few seconds."
+   },
+   {
+    "start": 16.521,
+    "end": 25.481,
+    "text": "The melt freezes first against the cold wall, so the part ends up with an oriented skin and a less oriented core."
+   },
+   {
+    "start": 25.761,
+    "end": 31.681,
+    "text": "The mould is expensive, so the method pays off only for large numbers of parts."
+   }
+  ]
+ },
+ "technology/moulding": {
+  "duration": 29.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 7.68,
+    "text": "Casting pours a liquid monomer or resin into a mould and lets it polymerise there, as for thick PMMA sheets."
+   },
+   {
+    "start": 7.96,
+    "end": 14.84,
+    "text": "Compression moulding squeezes a charge between two heated mould halves, the standard way to cure thermosets and rubber."
+   },
+   {
+    "start": 15.12,
+    "end": 24.081,
+    "text": "Transfer moulding first heats the charge in a separate chamber, then pushes it into the closed mould, which suits parts with inserts."
+   },
+   {
+    "start": 24.361,
+    "end": 29.161,
+    "text": "Crosslinked PEX pipe is shaped first, and crosslinked afterwards."
+   }
+  ]
+ },
+ "technology/blowing": {
+  "duration": 35.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.84,
+    "text": "Several methods shape hot sheets and tubes with air."
+   },
+   {
+    "start": 4.12,
+    "end": 11.8,
+    "text": "Thermoforming heats a sheet above Tg and pulls it onto a mould with vacuum: cups, trays and blister packs."
+   },
+   {
+    "start": 12.08,
+    "end": 16.721,
+    "text": "Blow moulding inflates a hot tube or preform inside a mould."
+   },
+   {
+    "start": 17.001,
+    "end": 25.961,
+    "text": "PET bottles are injection moulded as small preforms, then stretched and blown, which orients the chains and makes the wall strong and clear."
+   },
+   {
+    "start": 26.241,
+    "end": 35.521,
+    "text": "Film blowing extrudes a tube upwards and inflates it into a thin bubble, stretching the film both ways: bags and cling film from LDPE."
+   }
+  ]
+ },
+ "technology/calendering": {
+  "duration": 36.921,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 6.08,
+    "text": "Stone paper is 80 percent chalk in polyethylene, a very stiff, highly filled melt."
+   },
+   {
+    "start": 6.36,
+    "end": 13.72,
+    "text": "Calendering suits it: heated rolls squeeze the compound into wide, even, continuous sheets at high speed."
+   },
+   {
+    "start": 14.0,
+    "end": 23.12,
+    "text": "But calendering stretches the chains and cools them fast, so their orientation is frozen in, and later they relax and the film shrinks."
+   },
+   {
+    "start": 23.401,
+    "end": 36.521,
+    "text": "Solvent casting lets chains relax while the solvent evaporates, and it works with high molecular weight polymer that would be far too viscous to calender, so it makes the premium, stronger PVC films."
+   }
+  ]
+ },
+ "technology/spinning": {
+  "duration": 32.881,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.24,
+    "text": "Fibres are spun."
+   },
+   {
+    "start": 2.52,
+    "end": 11.64,
+    "text": "In melt spinning the melt is pushed through a spinneret and drawn: fast, with uniform round fibres, used for polyester and nylon."
+   },
+   {
+    "start": 11.92,
+    "end": 18.48,
+    "text": "Polymers that decompose before melting are solution spun into a coagulation bath that removes the solvent."
+   },
+   {
+    "start": 18.761,
+    "end": 27.881,
+    "text": "Coagulation must be slow for good fibres, the fibre shrinks as the solvent leaves, and the cross section is often uneven, so the process is slower."
+   },
+   {
+    "start": 28.161,
+    "end": 32.481,
+    "text": "Drawing the fibre afterwards aligns the chains and makes it strong."
+   }
+  ]
+ },
+ "technology/foams": {
+  "duration": 25.721,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 2.4,
+    "text": "Expanded polymers are full of gas."
+   },
+   {
+    "start": 2.68,
+    "end": 9.4,
+    "text": "Expanded polystyrene is made from beads containing pentane, which boils and puffs them up in steam."
+   },
+   {
+    "start": 9.68,
+    "end": 19.28,
+    "text": "Polyurethane foam makes its own gas: isocyanate reacts with water to give carbon dioxide, which blows bubbles while the polyurethane network sets around them."
+   },
+   {
+    "start": 19.56,
+    "end": 25.321,
+    "text": "Open cells give soft sponges and mattresses, closed cells give rigid insulation boards."
+   }
+  ]
+ },
+ "technology/tyres": {
+  "duration": 34.961,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Tyres are hard to recycle into new high value products."
+   },
+   {
+    "start": 4.28,
+    "end": 13.24,
+    "text": "Vulcanised rubber is a crosslinked network, so it cannot be remelted, and a tyre is a composite of rubbers, carbon black, steel and textile."
+   },
+   {
+    "start": 13.52,
+    "end": 20.561,
+    "text": "Grinding it into crumb rubber for artificial turf reuses material that would otherwise be burned or landfilled."
+   },
+   {
+    "start": 20.84,
+    "end": 31.081,
+    "text": "But the crumbs spread as microplastics, and they can leach zinc, polycyclic aromatic hydrocarbons and other additives into soil, water and onto players."
+   },
+   {
+    "start": 31.361,
+    "end": 34.561,
+    "text": "The EU is phasing out such loose infill."
+   }
+  ]
+ },
+ "technology/pvc-ptfe": {
+  "duration": 38.521,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 3.04,
+    "text": "PVC and PTFE carry halogens."
+   },
+   {
+    "start": 3.32,
+    "end": 14.68,
+    "text": "PVC is made from carcinogenic vinyl chloride, needs plasticisers such as phthalates that leach out, and burning it releases hydrochloric acid and dioxins."
+   },
+   {
+    "start": 14.96,
+    "end": 24.88,
+    "text": "PTFE is a PFAS: extremely persistent, and its production used fluorinated surfactants that now pollute water worldwide."
+   },
+   {
+    "start": 25.16,
+    "end": 38.121,
+    "text": "Solutions: safer plasticisers and stabilisers, separate collection and recycling, PFAS free production, and replacing them with polyolefins, PET or silicones where possible."
+   }
+  ]
+ },
+ "outro/recap": {
+  "duration": 35.561,
+  "cues": [
+   {
+    "start": 0.0,
+    "end": 1.44,
+    "text": "To recap."
+   },
+   {
+    "start": 1.72,
+    "end": 6.04,
+    "text": "The organic chemistry and the polymer basics give you the language."
+   },
+   {
+    "start": 6.32,
+    "end": 14.0,
+    "text": "Step growth needs high conversion, chain growth is set by termination, and living chains grow until the monomer runs out."
+   },
+   {
+    "start": 14.28,
+    "end": 21.481,
+    "text": "Compare room temperature with Tg and Tm to predict whether a polymer is glassy, rubbery or leathery."
+   },
+   {
+    "start": 21.761,
+    "end": 26.401,
+    "text": "Rubber is elastic because of entropy, and every polymer creeps."
+   },
+   {
+    "start": 26.681,
+    "end": 35.161,
+    "text": "Choose the polymer from a demand profile, then pick the process from whether it is a thermoplastic or a thermoset, and from the shape you need."
    }
   ]
  }
