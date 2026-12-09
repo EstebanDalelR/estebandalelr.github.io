@@ -181,7 +181,7 @@
         {
           "id": "weight-average",
           "visual": "mw",
-          "equation": "\\bar M_w = \\frac{\\sum N_i M_i^2}{\\sum N_i M_i} \\qquad Đ = \\frac{\\bar M_w}{\\bar M_n} \\ge 1",
+          "equation": "\\bar M_w = \\frac{\\sum N_i M_i^2}{\\sum N_i M_i} \\qquad \\text{Đ} = \\frac{\\bar M_w}{\\bar M_n} \\ge 1",
           "text": "The weight average, Mw, weights each chain by its mass, so long chains count more. Mw is always at least as large as Mn. Their ratio is the dispersity, Đ, which is one for a perfectly uniform polymer and grows as the distribution broadens."
         },
         {
