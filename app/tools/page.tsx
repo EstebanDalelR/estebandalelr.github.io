@@ -146,6 +146,12 @@ const tools = [
     color: "from-green-500 to-emerald-600",
   },
   {
+    name: "WebNFC Tester",
+    description: "Read, inspect, write, and lock NDEF NFC tags directly from your browser using the Web NFC API.",
+    href: "/tools/webNfc",
+    color: "from-cyan-500 to-indigo-600",
+  },
+  {
     name: "Battery Masters",
     description: "Narrated exam explainers for the batteries & energy storage courses.",
     href: "/batteries",

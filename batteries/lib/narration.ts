@@ -24,10 +24,12 @@ export type Narration = {
 
 export type Cue = { start: number; end: number; text: string };
 
+const AUDIO_BASE = (process.env.NEXT_PUBLIC_AUDIO_BASE_URL || "").replace(/\/+$/, "");
+
 export const stepKey = (chapterId: string, stepId: string) => `${chapterId}/${stepId}`;
 export const audioSrc = (courseId: string, chapterId: string, stepId: string) =>
-  `/batteries/audio/${courseId}/${chapterId}/${stepId}.mp3`;
-export const timingsSrc = (courseId: string) => `/batteries/audio/${courseId}/timings.json`;
+  `${AUDIO_BASE}/batteries/audio/${courseId}/${chapterId}/${stepId}.mp3`;
+export const timingsSrc = (courseId: string) => `${AUDIO_BASE}/batteries/audio/${courseId}/timings.json`;
 
 /**
  * Split a step's narration into subtitle-sized sentences. A sentence ends at
