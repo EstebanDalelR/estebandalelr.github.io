@@ -23,6 +23,7 @@
 - [Portuguese Learning](https://www.estebandalelr.co/tools/portuguese): Portuguese vocabulary, verb conjugation, and common phrases.
 - [Merge PDF](https://www.estebandalelr.co/tools/mergePdf): Combine multiple PDF files into a single document. Drag-and-drop with reorder support.
 - [Split PDF](https://www.estebandalelr.co/tools/splitPdf): Extract page ranges, individual pages, or odd/even pages from a PDF.
+- [WebNFC Tester](https://www.estebandalelr.co/tools/webNfc): Read, inspect, write, and lock NDEF NFC tags using the Web NFC API with hex dumps and simulated tag testing.
 
 ## Other Pages
 
