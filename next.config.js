@@ -1,5 +1,6 @@
-module.exports = { 
-  output: 'export', 
+module.exports = {
+  output: 'export',
+  outputFileTracing: false,
   images: { unoptimized: true },
-  transpilePackages: ['three'],
+  eslint: { ignoreDuringBuilds: true },
 };

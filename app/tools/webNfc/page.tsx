@@ -303,6 +303,8 @@ export default function WebNfcTesterPage() {
     visibility: "visible",
     userAgentHint: "",
   });
+  const [envDetailsOpen, setEnvDetailsOpen] = useState(false);
+  const [showSimulate, setShowSimulate] = useState(false);
 
   // Scanning state
   const [isScanning, setIsScanning] = useState(false);
@@ -480,12 +482,23 @@ export default function WebNfcTesterPage() {
         const tag = decodeNDEFMessage(event.serialNumber, event.message);
         setHistory((prev) => [tag, ...prev].slice(0, 50));
         setSelectedTagId(tag.id);
+        const uidSummary = tag.uidInfo
+          ? [
+              tag.uidInfo.uidClass,
+              tag.uidInfo.manufacturer,
+            ]
+              .filter(Boolean)
+              .join(" · ")
+          : "";
         addLog(
           "success",
           `Tag read (${tag.records.length} record${tag.records.length === 1 ? "" : "s"}, ${tag.totalBytes} B)`,
-          `Serial: ${tag.serialNumber}`
+          `UID: ${tag.serialNumber}${uidSummary ? ` (${uidSummary})` : ""}`
         );
-        showToast("success", `Read tag ${tag.serialNumber}`);
+        showToast(
+          "success",
+          `Read ${tag.serialNumber}${uidSummary ? ` · ${uidSummary}` : ""}`
+        );
         if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") {
           navigator.vibrate(45);
         }
@@ -779,26 +792,42 @@ export default function WebNfcTesterPage() {
     env.checked && env.hasNDEFReader && env.isSecureContext && env.isTopLevel;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-sky-50 via-cyan-50 to-indigo-50 p-4 sm:p-8">
+    <div className="min-h-screen bg-gradient-to-br from-sky-50 via-cyan-50 to-indigo-50 px-3 py-4 sm:p-8">
       <div className="max-w-5xl mx-auto">
-        {/* Top Navigation */}
-        <div className="mb-4">
+        {/* Top Navigation + Compact Header */}
+        <div className="flex items-center justify-between gap-2 mb-3 sm:mb-4">
           <Link
             href="/tools"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 hover:text-cyan-700 transition-colors"
           >
             <span aria-hidden="true">←</span> All Tools
           </Link>
+          {env.checked && canUseHardwareNfc && (
+            <button
+              type="button"
+              onClick={() => setEnvDetailsOpen((v) => !v)}
+              className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 transition-colors"
+            >
+              <span className="h-2 w-2 rounded-full bg-emerald-500" />
+              <span>
+                Web NFC Ready
+                {env.permission === "granted" ? " · Granted" : ""}
+              </span>
+              <span aria-hidden="true" className="opacity-70">
+                {envDetailsOpen ? "▴" : "▾"}
+              </span>
+            </button>
+          )}
         </div>
 
         {/* Header */}
-        <div className="text-center mb-6 sm:mb-8">
-          <h1 className="text-4xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600 mb-2">
+        <div className="text-center mb-4 sm:mb-6">
+          <h1 className="text-3xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-indigo-600 mb-1 sm:mb-2">
             WebNFC Tester
           </h1>
-          <p className="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
+          <p className="text-gray-600 text-sm sm:text-lg max-w-2xl mx-auto">
             Read, inspect, write, and lock NDEF NFC tags directly from your
-            browser using the Web NFC API.
+            browser.
           </p>
         </div>
 
@@ -806,7 +835,7 @@ export default function WebNfcTesterPage() {
         {toast && (
           <div
             role="status"
-            className={`mb-5 rounded-xl px-4 py-3 text-sm font-medium shadow-md border flex items-center justify-between gap-3 ${
+            className={`mb-4 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm font-medium shadow-md border flex items-center justify-between gap-3 ${
               toast.level === "success"
                 ? "bg-emerald-50 border-emerald-200 text-emerald-900"
                 : toast.level === "error"
@@ -816,122 +845,125 @@ export default function WebNfcTesterPage() {
                 : "bg-sky-50 border-sky-200 text-sky-900"
             }`}
           >
-            <span>{toast.text}</span>
+            <span className="break-words">{toast.text}</span>
             <button
               type="button"
               onClick={() => setToast(null)}
-              className="text-xs opacity-70 hover:opacity-100"
+              className="text-xs opacity-70 hover:opacity-100 shrink-0"
             >
               Dismiss
             </button>
           </div>
         )}
 
-        {/* Environment Diagnostics Card */}
-        <div className="bg-white rounded-2xl shadow-md p-4 sm:p-5 mb-6 border border-gray-100">
-          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-gray-500">
-              Browser &amp; Environment Check
-            </h2>
-            {env.checked && (
-              <span className="text-xs text-gray-500">{env.userAgentHint}</span>
-            )}
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-            <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2.5">
-              <div className="text-[11px] text-gray-500">NDEFReader API</div>
-              <div
-                className={`text-sm font-semibold mt-0.5 ${
-                  !env.checked
-                    ? "text-gray-400"
-                    : env.hasNDEFReader
-                    ? "text-emerald-700"
-                    : "text-rose-600"
-                }`}
-              >
-                {!env.checked
-                  ? "Checking..."
-                  : env.hasNDEFReader
-                  ? "Supported"
-                  : "Not Supported"}
-              </div>
-            </div>
-
-            <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2.5">
-              <div className="text-[11px] text-gray-500">Secure Context</div>
-              <div
-                className={`text-sm font-semibold mt-0.5 ${
-                  !env.checked
-                    ? "text-gray-400"
-                    : env.isSecureContext
-                    ? "text-emerald-700"
-                    : "text-rose-600"
-                }`}
-              >
-                {!env.checked
-                  ? "Checking..."
-                  : env.isSecureContext
-                  ? "HTTPS / Localhost"
-                  : "Insecure HTTP"}
-              </div>
-            </div>
-
-            <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2.5">
-              <div className="text-[11px] text-gray-500">Top-Level Frame</div>
-              <div
-                className={`text-sm font-semibold mt-0.5 ${
-                  !env.checked
-                    ? "text-gray-400"
-                    : env.isTopLevel
-                    ? "text-emerald-700"
-                    : "text-amber-600"
-                }`}
-              >
-                {!env.checked
-                  ? "Checking..."
-                  : env.isTopLevel
-                  ? "Yes"
-                  : "Embedded Iframe"}
-              </div>
-            </div>
-
-            <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2.5">
-              <div className="text-[11px] text-gray-500">NFC Permission</div>
-              <div className="text-sm font-semibold mt-0.5 text-gray-800 capitalize">
-                {env.permission}
-              </div>
-            </div>
-          </div>
-
-          {env.checked && !canUseHardwareNfc && (
-            <div className="mt-3 rounded-xl bg-amber-50 border border-amber-200 p-3 text-xs sm:text-sm text-amber-900">
-              <strong>Hardware Web NFC is unavailable here.</strong>{" "}
-              {!env.hasNDEFReader ? (
-                <>
-                  The Web NFC API is currently supported in{" "}
-                  <strong>Chrome for Android (89+)</strong>, Edge, Opera, and
-                  Samsung Internet on Android over HTTPS — not on desktop
-                  browsers or iOS Safari. You can still test decoding and payload
-                  building using the <strong>Simulate Tag</strong> buttons below.
-                </>
-              ) : !env.isSecureContext ? (
-                <>
-                  Web NFC requires a secure context (<strong>HTTPS</strong> or{" "}
-                  <code>localhost</code>).
-                </>
-              ) : (
-                <>
-                  Web NFC only runs in a top-level browser tab (not inside an
-                  iframe).
-                </>
+        {/* Environment Diagnostics Card (collapsed to header pill when Web NFC is ready) */}
+        {(!canUseHardwareNfc || envDetailsOpen) && (
+          <div className="bg-white rounded-2xl shadow-md p-4 sm:p-5 mb-4 sm:mb-6 border border-gray-100">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h2 className="text-xs font-semibold uppercase tracking-wider text-gray-500">
+                Browser &amp; Environment Check
+              </h2>
+              {env.checked && (
+                <span className="text-xs text-gray-500">{env.userAgentHint}</span>
               )}
             </div>
-          )}
-        </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2">
+                <div className="text-[11px] text-gray-500">NDEFReader API</div>
+                <div
+                  className={`text-sm font-semibold mt-0.5 ${
+                    !env.checked
+                      ? "text-gray-400"
+                      : env.hasNDEFReader
+                      ? "text-emerald-700"
+                      : "text-rose-600"
+                  }`}
+                >
+                  {!env.checked
+                    ? "Checking..."
+                    : env.hasNDEFReader
+                    ? "Supported"
+                    : "Not Supported"}
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2">
+                <div className="text-[11px] text-gray-500">Secure Context</div>
+                <div
+                  className={`text-sm font-semibold mt-0.5 ${
+                    !env.checked
+                      ? "text-gray-400"
+                      : env.isSecureContext
+                      ? "text-emerald-700"
+                      : "text-rose-600"
+                  }`}
+                >
+                  {!env.checked
+                    ? "Checking..."
+                    : env.isSecureContext
+                    ? "HTTPS / Localhost"
+                    : "Insecure HTTP"}
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2">
+                <div className="text-[11px] text-gray-500">Top-Level Frame</div>
+                <div
+                  className={`text-sm font-semibold mt-0.5 ${
+                    !env.checked
+                      ? "text-gray-400"
+                      : env.isTopLevel
+                      ? "text-emerald-700"
+                      : "text-amber-600"
+                  }`}
+                >
+                  {!env.checked
+                    ? "Checking..."
+                    : env.isTopLevel
+                    ? "Yes"
+                    : "Embedded Iframe"}
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-gray-100 bg-gray-50 px-3 py-2">
+                <div className="text-[11px] text-gray-500">NFC Permission</div>
+                <div className="text-sm font-semibold mt-0.5 text-gray-800 capitalize">
+                  {env.permission}
+                </div>
+              </div>
+            </div>
+
+            {env.checked && !canUseHardwareNfc && (
+              <div className="mt-3 rounded-xl bg-amber-50 border border-amber-200 p-3 text-xs sm:text-sm text-amber-900">
+                <strong>Hardware Web NFC is unavailable here.</strong>{" "}
+                {!env.hasNDEFReader ? (
+                  <>
+                    The Web NFC API is currently supported in{" "}
+                    <strong>Chrome for Android (89+)</strong>, Edge, Opera, and
+                    Samsung Internet on Android over HTTPS — not on desktop
+                    browsers or iOS Safari. You can still test decoding and
+                    payload building using the <strong>Simulate Tag</strong>{" "}
+                    buttons below.
+                  </>
+                ) : !env.isSecureContext ? (
+                  <>
+                    Web NFC requires a secure context (<strong>HTTPS</strong> or{" "}
+                    <code>localhost</code>).
+                  </>
+                ) : (
+                  <>
+                    Web NFC only runs in a top-level browser tab (not inside an
+                    iframe).
+                  </>
+                )}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Mode Tabs */}
-        <div className="flex rounded-2xl bg-white p-1.5 shadow-md mb-6 border border-gray-100">
+        <div className="flex rounded-2xl bg-white p-1.5 shadow-md mb-4 sm:mb-6 border border-gray-100">
           {(
             [
               { id: "read", label: "Read & Inspect" },
@@ -943,7 +975,7 @@ export default function WebNfcTesterPage() {
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id)}
-              className={`flex-1 py-2.5 px-3 rounded-xl text-sm font-semibold transition-all ${
+              className={`flex-1 py-2 px-2.5 sm:py-2.5 sm:px-3 rounded-xl text-xs sm:text-sm font-semibold transition-all ${
                 activeTab === tab.id
                   ? "bg-gradient-to-r from-cyan-600 to-indigo-600 text-white shadow-sm"
                   : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"
@@ -956,26 +988,35 @@ export default function WebNfcTesterPage() {
 
         {/* TAB 1: READ & INSPECT */}
         {activeTab === "read" && (
-          <div className="space-y-6">
-            {/* Scanner Controls */}
-            <div className="bg-white rounded-2xl shadow-xl p-5 sm:p-6">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <h2 className="text-xl font-bold text-gray-800">
-                    NFC Tag Scanner
-                  </h2>
-                  <p className="text-sm text-gray-500 mt-0.5">
-                    Start scanning and hold an NDEF-formatted tag against the
-                    back of your Android device.
-                  </p>
+          <div className="space-y-4 sm:space-y-6">
+            {/* Compact Scanner Controls */}
+            <div className="bg-white rounded-2xl shadow-xl p-4 sm:p-5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="flex items-center justify-between gap-3">
+                  <div>
+                    <h2 className="text-base sm:text-xl font-bold text-gray-800">
+                      NFC Tag Scanner
+                    </h2>
+                    <p className="text-xs sm:text-sm text-gray-500">
+                      {isScanning
+                        ? "Hold a tag steady near your phone's NFC antenna."
+                        : "Tap Start Scanning, then hold a tag to your device."}
+                    </p>
+                  </div>
+                  {isScanning && (
+                    <span className="relative flex h-3.5 w-3.5 shrink-0 sm:hidden">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
+                      <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-cyan-600" />
+                    </span>
+                  )}
                 </div>
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2.5">
                   {!isScanning ? (
                     <button
                       type="button"
                       onClick={startScan}
                       disabled={!canUseHardwareNfc}
-                      className="w-full sm:w-auto px-6 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-cyan-600 to-indigo-600 hover:from-cyan-700 hover:to-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed shadow-md transition-all"
+                      className="w-full sm:w-auto px-5 py-2.5 sm:py-3 rounded-xl font-semibold text-sm sm:text-base text-white bg-gradient-to-r from-cyan-600 to-indigo-600 hover:from-cyan-700 hover:to-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed shadow-md transition-all"
                     >
                       Start Scanning
                     </button>
@@ -983,56 +1024,58 @@ export default function WebNfcTesterPage() {
                     <button
                       type="button"
                       onClick={stopScan}
-                      className="w-full sm:w-auto px-6 py-3 rounded-xl font-semibold text-white bg-rose-600 hover:bg-rose-700 shadow-md transition-all"
+                      className="w-full sm:w-auto px-5 py-2.5 sm:py-3 rounded-xl font-semibold text-sm sm:text-base text-white bg-rose-600 hover:bg-rose-700 shadow-md transition-all inline-flex items-center justify-center gap-2"
                     >
-                      Stop Scanning
+                      <span className="relative hidden sm:flex h-2.5 w-2.5">
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-white" />
+                      </span>
+                      <span>Stop Scanning</span>
                     </button>
                   )}
                 </div>
               </div>
 
-              {isScanning && (
-                <div className="mt-4 rounded-xl bg-cyan-50 border border-cyan-200 p-4 flex items-center gap-3">
-                  <span className="relative flex h-3.5 w-3.5 shrink-0">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
-                    <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-cyan-600" />
+              {/* Simulated Tags Bar (expanded automatically when hardware NFC is unavailable, toggleable when ready) */}
+              <div className="mt-3 pt-3 border-t border-gray-100">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-gray-500">
+                    Simulate a Tag Read
                   </span>
-                  <div className="text-sm text-cyan-900">
-                    <strong>Listening for NFC tags...</strong> Hold a tag steady
-                    near your phone&apos;s NFC antenna.
-                  </div>
-                </div>
-              )}
-
-              {/* Simulated Tags Bar */}
-              <div className="mt-5 pt-4 border-t border-gray-100">
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-                  <span className="text-xs font-semibold uppercase tracking-wider text-gray-500">
-                    Simulate a Tag Read (Works on Any Browser)
-                  </span>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {SIMULATED_TAGS.map((sample) => (
+                  {canUseHardwareNfc && (
                     <button
-                      key={sample.id}
                       type="button"
-                      onClick={() => simulateTag(sample.id)}
-                      className="px-3 py-1.5 rounded-lg text-xs font-medium bg-gray-100 hover:bg-cyan-50 hover:text-cyan-800 hover:border-cyan-200 border border-transparent text-gray-700 transition-colors"
-                      title={sample.summary}
+                      onClick={() => setShowSimulate((v) => !v)}
+                      className="text-xs font-medium text-cyan-700 hover:text-cyan-900"
                     >
-                      {sample.name}
+                      {showSimulate ? "Hide samples ▴" : "Show samples ▾"}
                     </button>
-                  ))}
+                  )}
                 </div>
+                {(!canUseHardwareNfc || showSimulate) && (
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {SIMULATED_TAGS.map((sample) => (
+                      <button
+                        key={sample.id}
+                        type="button"
+                        onClick={() => simulateTag(sample.id)}
+                        className="px-3 py-1.5 rounded-lg text-xs font-medium bg-gray-100 hover:bg-cyan-50 hover:text-cyan-800 hover:border-cyan-200 border border-transparent text-gray-700 transition-colors"
+                        title={sample.summary}
+                      >
+                        {sample.name}
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
 
             {/* Inspector + History Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
               {/* Tag Inspector */}
-              <div className="lg:col-span-2 bg-white rounded-2xl shadow-xl p-5 sm:p-6">
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-                  <h2 className="text-lg font-bold text-gray-800">
+              <div className="lg:col-span-2 bg-white rounded-2xl shadow-xl p-4 sm:p-6">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
+                  <h2 className="text-base sm:text-lg font-bold text-gray-800">
                     Tag Inspector
                   </h2>
                   {selectedTag && (
@@ -1043,21 +1086,21 @@ export default function WebNfcTesterPage() {
                 </div>
 
                 {!selectedTag ? (
-                  <div className="rounded-xl border-2 border-dashed border-gray-200 p-10 text-center">
+                  <div className="rounded-xl border-2 border-dashed border-gray-200 p-6 sm:p-10 text-center">
                     <p className="text-gray-600 font-medium mb-1">
                       No tag scanned yet
                     </p>
-                    <p className="text-sm text-gray-400">
-                      Tap <strong>Start Scanning</strong> on Android Chrome or
-                      click one of the <strong>Simulate a Tag Read</strong>{" "}
-                      samples above to inspect NDEF records.
+                    <p className="text-xs sm:text-sm text-gray-400">
+                      {canUseHardwareNfc
+                        ? "Tap Start Scanning above and hold an NFC tag against the back of your phone."
+                        : "Click one of the Simulate a Tag Read samples above to inspect NDEF records."}
                     </p>
                   </div>
                 ) : (
                   <div>
-                    {/* Tag Metadata */}
-                    <div className="rounded-xl bg-gradient-to-r from-slate-50 to-cyan-50/50 border border-gray-200 p-4 mb-4">
-                      <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    {/* Tag Metadata + Decoded UID Info */}
+                    <div className="rounded-xl bg-gradient-to-r from-slate-50 to-cyan-50/50 border border-gray-200 p-3.5 sm:p-4 mb-4">
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                         <div className="flex items-center gap-2">
                           <span className="text-xs font-semibold uppercase tracking-wider text-gray-500">
                             Serial Number (UID)
@@ -1081,7 +1124,31 @@ export default function WebNfcTesterPage() {
                       <p className="font-mono text-base sm:text-lg font-bold text-gray-900 break-all">
                         {selectedTag.serialNumber}
                       </p>
-                      <div className="mt-2 flex flex-wrap gap-4 text-xs text-gray-600">
+
+                      {selectedTag.uidInfo && (
+                        <div className="mt-2 space-y-1.5">
+                          <div className="flex flex-wrap gap-1.5">
+                            <span className="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-semibold bg-cyan-100/80 text-cyan-900 border border-cyan-200">
+                              {selectedTag.uidInfo.uidClass}
+                            </span>
+                            {selectedTag.uidInfo.manufacturer && (
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-semibold bg-indigo-100/80 text-indigo-900 border border-indigo-200">
+                                {selectedTag.uidInfo.manufacturer} ({selectedTag.uidInfo.manufacturerCode})
+                              </span>
+                            )}
+                            {selectedTag.uidInfo.isRandom && (
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-semibold bg-amber-100 text-amber-900 border border-amber-200">
+                                Random UID (0x08)
+                              </span>
+                            )}
+                          </div>
+                          <p className="text-xs text-gray-600">
+                            {selectedTag.uidInfo.chipHint}
+                          </p>
+                        </div>
+                      )}
+
+                      <div className="mt-2.5 pt-2 border-t border-gray-200/70 flex flex-wrap gap-4 text-xs text-gray-600">
                         <span>
                           Records:{" "}
                           <strong className="text-gray-900">

@@ -80,10 +80,21 @@ export interface DecodedNDEFRecord {
   decodeNote?: string;
 }
 
+export interface NfcUidInfo {
+  normalized: string;
+  byteLength: number;
+  uidClass: string;
+  manufacturer?: string;
+  manufacturerCode?: string;
+  chipHint: string;
+  isRandom?: boolean;
+}
+
 export interface ScannedTag {
   id: string;
   timestamp: string;
   serialNumber: string;
+  uidInfo: NfcUidInfo | null;
   records: DecodedNDEFRecord[];
   totalBytes: number;
   simulated?: boolean;
@@ -384,6 +395,126 @@ export function decodeNDEFRecord(
   return decoded;
 }
 
+const ISO7816_MANUFACTURERS: Record<number, string> = {
+  0x01: "Motorola",
+  0x02: "STMicroelectronics",
+  0x03: "Hitachi",
+  0x04: "NXP Semiconductors",
+  0x05: "Infineon Technologies",
+  0x06: "Cylink",
+  0x07: "Texas Instruments",
+  0x08: "Fujitsu",
+  0x09: "Matsushita",
+  0x0a: "NEC",
+  0x0b: "Oki Electric",
+  0x0c: "Toshiba",
+  0x0d: "Mitsubishi Electric",
+  0x0e: "Samsung Electronics",
+  0x0f: "Hynix",
+  0x10: "LG Semiconductors",
+  0x16: "EM Microelectronic",
+  0x1d: "Hitachi",
+  0x2b: "Maxim Integrated",
+  0x2e: "Sony",
+  0x37: "Melexis",
+  0x44: "Gentag",
+  0x50: "Broadcom",
+  0x57: "Fudan Microelectronics",
+};
+
+export function parseNfcUid(serialNumber: string): NfcUidInfo | null {
+  const trimmed = (serialNumber || "").trim();
+  if (!trimmed) return null;
+  const cleaned = trimmed.replace(/0x/gi, "").replace(/[:\-\s]+/g, "");
+  if (!cleaned || cleaned.length % 2 !== 0 || /[^0-9a-f]/i.test(cleaned)) {
+    return null;
+  }
+
+  const bytes: number[] = [];
+  for (let i = 0; i < cleaned.length; i += 2) {
+    bytes.push(parseInt(cleaned.slice(i, i + 2), 16));
+  }
+  const normalized = bytes
+    .map((b) => b.toString(16).toUpperCase().padStart(2, "0"))
+    .join(":");
+
+  const byteLength = bytes.length;
+
+  if (byteLength === 4) {
+    const isRandom = bytes[0] === 0x08;
+    return {
+      normalized,
+      byteLength,
+      uidClass: "4-byte single-size UID",
+      isRandom,
+      chipHint: isRandom
+        ? "ISO 14443-A random UID (often smartphone HCE or secure element)"
+        : "ISO 14443-A (commonly MIFARE Classic or access/transit card/fob)",
+    };
+  }
+
+  if (byteLength === 7) {
+    const mfgByte = bytes[0];
+    const manufacturer = ISO7816_MANUFACTURERS[mfgByte];
+    const manufacturerCode = `0x${mfgByte
+      .toString(16)
+      .toUpperCase()
+      .padStart(2, "0")}`;
+    return {
+      normalized,
+      byteLength,
+      uidClass: "7-byte double-size UID",
+      manufacturer,
+      manufacturerCode,
+      chipHint:
+        mfgByte === 0x04
+          ? "ISO 14443-A (likely NTAG21x, MIFARE Ultralight, or DESFire)"
+          : "ISO 14443-A double-size UID (NFC Forum Type 2/4)",
+    };
+  }
+
+  if (byteLength === 8 && bytes[0] === 0xe0) {
+    const mfgByte = bytes[1];
+    const manufacturer = ISO7816_MANUFACTURERS[mfgByte];
+    const manufacturerCode = `0x${mfgByte
+      .toString(16)
+      .toUpperCase()
+      .padStart(2, "0")}`;
+    return {
+      normalized,
+      byteLength,
+      uidClass: "8-byte ISO 15693 UID",
+      manufacturer,
+      manufacturerCode,
+      chipHint: "ISO 15693 / NFC-V (vicinity tag, e.g. ICODE SLIX / ST25TV)",
+    };
+  }
+
+  if (byteLength === 10) {
+    const mfgByte = bytes[0];
+    const manufacturer = ISO7816_MANUFACTURERS[mfgByte];
+    const manufacturerCode = `0x${mfgByte
+      .toString(16)
+      .toUpperCase()
+      .padStart(2, "0")}`;
+    return {
+      normalized,
+      byteLength,
+      uidClass: "10-byte triple-size UID",
+      manufacturer,
+      manufacturerCode,
+      chipHint: "ISO 14443-A triple-size UID",
+    };
+  }
+
+  return {
+    normalized,
+    byteLength,
+    uidClass: `${byteLength}-byte UID`,
+    chipHint: "NFC tag identifier",
+  };
+}
+
 export function decodeNDEFMessage(
   serialNumber: string,
   message: WebNDEFMessage,
@@ -393,10 +524,12 @@ export function decodeNDEFMessage(
     decodeNDEFRecord(rec, idx, 0)
   );
   const totalBytes = records.reduce((sum, r) => sum + r.byteLength, 0);
+  const uidInfo = parseNfcUid(serialNumber);
   return {
     id: `scan-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
     timestamp: new Date().toISOString(),
-    serialNumber: serialNumber || "(unavailable)",
+    serialNumber: uidInfo?.normalized || serialNumber || "(unavailable)",
+    uidInfo,
     records,
     totalBytes,
     simulated: opts?.simulated,

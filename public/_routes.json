@@ -3,7 +3,6 @@
   "include": ["/*"],
   "exclude": [
     "/_next/*",
-    "/batteries/audio/*",
     "/llms.txt",
     "/robots.txt",
     "/sitemap.xml",
