@@ -63,7 +63,7 @@ export const COURSES: Course[] = [
     id: "materials-analysis",
     route: "/batteries/materials-analysis",
     label: "Materials Analysis for Batteries",
-    blurb: "Probe–interaction–detection, TGA, DTA/DSC, thermal runaway, DMA, the thermal analysis seminar, and X-ray and neutron diffraction: Bragg, indexing and Rietveld.",
+    blurb: "Probe–interaction–detection, TGA, DTA/DSC, thermal runaway, DMA, X-ray and neutron diffraction (Bragg, indexing, Rietveld), and infrared spectroscopy from Beer–Lambert to operando SEI.",
     narration: materialsAnalysis as Narration,
   },
 ];

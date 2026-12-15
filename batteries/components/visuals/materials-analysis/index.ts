@@ -10,6 +10,8 @@ import SeminarVisual from "./SeminarVisual";
 import XrdVisual from "./XrdVisual";
 import IndexingVisual from "./IndexingVisual";
 import RietveldVisual from "./RietveldVisual";
+import IrVisual from "./IrVisual";
+import IrBatteriesVisual from "./IrBatteriesVisual";
 import OutroVisual from "./OutroVisual";
 
 /** Chapter id -> visual for the materials analysis for batteries course. */
@@ -25,5 +27,7 @@ export const visuals: Record<string, ComponentType<{ visual: string }>> = {
   xrd: XrdVisual,
   indexing: IndexingVisual,
   rietveld: RietveldVisual,
+  ir: IrVisual,
+  "ir-batteries": IrBatteriesVisual,
   outro: OutroVisual,
 };
