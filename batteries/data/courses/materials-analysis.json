@@ -1,7 +1,7 @@
 {
   "title": "Materials Analysis for Batteries — Explainer",
   "course": "1KB732 Materials Analysis for Batteries, Uppsala University",
-  "examSource": "Built from lectures F1 (course introduction), F2 (thermal and thermomechanical analysis) and the two diffraction lectures, with the thermal analysis seminar problems, 2026; no past exam mapped yet.",
+  "examSource": "Built from lectures F1 (course introduction), F2 (thermal and thermomechanical analysis), the thermal analysis seminar, the two diffraction lectures and the vibrational spectroscopy (IR) lecture, 2026; no past exam mapped yet.",
   "chapters": [
     {
       "id": "intro",
@@ -381,6 +381,90 @@
       ]
     },
     {
+      "id": "ir",
+      "title": "Infrared Spectroscopy: the Basics",
+      "exam": [],
+      "steps": [
+        {
+          "id": "light",
+          "visual": "light",
+          "equation": "I_0 = I_r + I_a + I_s + I_t \\qquad E = h\\nu = \\frac{hc}{\\lambda} = hc\\tilde{\\nu}",
+          "text": "When light hits a sample, the incident intensity splits into four parts: reflected, absorbed, scattered and transmitted. That is why a green laser passes through a green gummy bear but is absorbed by a red one. Light is a transverse electromagnetic wave travelling at the speed of light, and its photons carry energy E equals h nu, or h c times the wavenumber in inverse centimetres. Across the spectrum, high energy X-rays break bonds, UV and visible light excite electrons, microwaves rotate molecules, and infrared light sits right in between, matching molecular vibrations."
+        },
+        {
+          "id": "levels",
+          "visual": "levels",
+          "equation": "E_{\\mathrm{tot}} = E_{\\mathrm{elec}} + E_{\\mathrm{vib}} + E_{\\mathrm{rot}} + E_{\\mathrm{trans}}",
+          "text": "Spectroscopy studies how matter absorbs or emits light between quantised energy levels. In the nineteenth century, Uppsala's Anders Ångström measured the sharp emission lines of hydrogen, where electrons drop between discrete levels to give the ultraviolet Lyman, visible Balmer and infrared Paschen series. A molecule's total energy adds electronic, vibrational, rotational and translational parts. Electronic jumps are the largest, vibrational steps sit in the infrared, and rotational steps are the smallest."
+        },
+        {
+          "id": "spectrometer",
+          "visual": "spectrometer",
+          "text": "Infrared spectroscopy measures absorption, emission or reflection of infrared light against wavenumber. Older dispersive instruments used a prism or grating to step through one wavelength at a time, either before or after the sample. Modern instruments, like Uppsala's Bruker Vertex 70 v, are Fourier transform spectrometers: a Michelson interferometer sends all infrared wavelengths through the sample at once and reconstructs the spectrum mathematically."
+        },
+        {
+          "id": "beer-lambert",
+          "visual": "beer-lambert",
+          "equation": "T = \\frac{I}{I_0} \\qquad A = -\\log_{10} T = \\varepsilon c l",
+          "text": "To make IR quantitative, define transmittance T as the transmitted intensity divided by the incident intensity, often written as a percentage. Absorbance A is minus log base ten of T. By the Beer Lambert law, absorbance equals the molar absorption coefficient epsilon, times concentration c, times optical path length l. Because absorbance is linear in concentration, IR spectroscopy can measure how much of an absorbing species is present."
+        },
+        {
+          "id": "modes",
+          "visual": "modes",
+          "equation": "\\Delta E_{\\mathrm{vib}} = hc\\tilde{\\nu}",
+          "text": "Molecules vibrate by stretching, symmetrically or asymmetrically, and by bending: scissoring, rocking, twisting and wagging. Not every mode absorbs infrared light. Two rules must hold: the photon energy must match the vibrational step, and the vibration must change the molecule's dipole moment so the light's electric field can push on it. In carbon dioxide, the symmetric stretch keeps zero dipole and is IR inactive, whereas the asymmetric stretch and bend are IR active. Homonuclear diatomics like hydrogen, nitrogen and oxygen have no dipole at all and are completely IR inactive, which is why nitrogen is used to purge an FTIR chamber."
+        },
+        {
+          "id": "hooke",
+          "visual": "hooke",
+          "equation": "\\tilde{\\nu} = \\frac{1}{2\\pi c}\\sqrt{\\frac{k}{\\mu}} \\qquad \\mu = \\frac{m_1 m_2}{m_1 + m_2}",
+          "text": "Picture a chemical bond as two balls on a spring obeying Hooke's law. Its vibrational wavenumber rises with the square root of the bond stiffness k and falls with the square root of the reduced mass mu. Stronger, shorter bonds vibrate faster: carbon single, double and triple bonds absorb around 1100, 1650 and 2300 inverse centimetres. Bonds to light atoms vibrate faster too: C H sits near 3000 inverse centimetres, while C O is near 1150 and heavy C Br drops to 600."
+        },
+        {
+          "id": "isotopes",
+          "visual": "isotopes",
+          "text": "A mixture of ordinary water and heavy water, D₂O, proves the mass rule directly. Swapping hydrogen for deuterium leaves the bond stiffness untouched while almost doubling the reduced mass. The broad O H stretch at 3371 inverse centimetres shifts down to 2489 for O D, roughly a factor of root two, and the bending peak splits cleanly into H O H, H O D and D O D."
+        }
+      ]
+    },
+    {
+      "id": "ir-batteries",
+      "title": "IR Spectroscopy for Batteries",
+      "exam": [],
+      "steps": [
+        {
+          "id": "regions",
+          "visual": "regions",
+          "text": "IR spectra are plotted from high wavenumber on the left to low on the right, and split into two regions. The functional group region, from 3600 to 1200 inverse centimetres, reveals which groups are present: ethanol shows a broad O H stretch between 3230 and 3500, while acetone shows a sharp carbonyl stretch between 1700 and 1725. Below about 1500 down to 400 or 500 inverse centimetres lies the fingerprint region, where single bond and skeletal motions form a pattern unique to each molecule."
+        },
+        {
+          "id": "solvation",
+          "visual": "solvation",
+          "text": "In a liquid battery electrolyte, IR resolves the lithium solvation shell. Take LiPF₆ dissolved in diethyl carbonate, DEC. When a lithium ion coordinates to the carbonyl oxygen of DEC, it pulls electron density from the C double bond O and shifts that stretch to lower wavenumber, while the O C O asymmetric stretch shifts higher. Integrating the coordinated band against the free DEC band across salt concentrations yields an average coordination number of about 3.3 DEC molecules per lithium ion."
+        },
+        {
+          "id": "libob",
+          "visual": "libob",
+          "text": "IR also tracks SEI formation. Lithium bis(oxalato)borate, LiBOB, introduced in 1999, is an alternative lithium salt: thermally stable, fluorine free, anodically stable up to 4.3 V versus lithium, and able to form a protective SEI and CEI. Literature placed its reduction between 1.8 and 1.0 V, with some claiming the 1.8 V process came only from impurities. Operando IR can test what really reduces, and when."
+        },
+        {
+          "id": "operando-cell",
+          "visual": "operando-cell",
+          "text": "In an operando ATR IR cell, the infrared beam bounces inside a crystal pressed against a glassy carbon mesh electrode, separated by Celgard from a lithium iron phosphate counter electrode. The electrolyte is 0.2 molar lithium perchlorate in monoglyme, DME, with 50 millimolar LiBOB and 5% ethylene carbonate. DME leaves a clean window above 1500 inverse centimetres where the BOB anion shows sharp carbonyl peaks at 1807 and 1780 inverse centimetres. A linear potential sweep scans from open circuit, near 2.5 V, down to 0.5 V while spectra are collected continuously."
+        },
+        {
+          "id": "difference",
+          "visual": "difference",
+          "text": "Look at the raw operando spectra and they barely seem to change, because the bulk electrolyte drowns out the nanometre thin SEI. The fix is difference spectra: subtract the initial open circuit spectrum from every later scan. Now negative peaks show species being consumed, and positive peaks show new products forming. Comparing those peaks with reference spectra identifies BOB being consumed while lithium oxalate, lithium carbonate and an unknown species appear."
+        },
+        {
+          "id": "sei-mechanism",
+          "visual": "sei-mechanism",
+          "text": "Plotting each peak's intensity against potential settles the debate. Right at 1.8 V versus lithium, the BOB peaks at 1807 and 1780 inverse centimetres drop, while lithium oxalate peaks at 1664, 1326 and 782 inverse centimetres grow. Alongside them, unknown peaks appear at 1760, 1233 and 1170. So BOB genuinely reduces from 1.8 V, building a protective SEI dominated by lithium oxalate that suppresses water and ethylene carbonate reduction. Reduced BOB also reacts chemically with EC, releasing carbon dioxide and forming oligomeric boron containing semicarbonates and oxalatoborates."
+        }
+      ]
+    },
+    {
       "id": "outro",
       "title": "Recap",
       "exam": [],
@@ -388,7 +472,7 @@
         {
           "id": "recap",
           "visual": "recap",
-          "text": "To recap: a battery is many materials and interfaces, and every technique is a probe, an interaction and a detector. TGA weighs, DTA and DSC measure heat, and theoretical mass losses and enthalpies identify each event. The charged cathode drives thermal runaway, and DMA links a polymer's stiffness to its temperature. X-ray diffraction reads d spacings through Bragg's law, indexing and Rietveld refinement turn them into cells and structures, and neutrons find the light atoms, like lithium, that X-rays miss."
+          "text": "To recap: a battery is many materials and interfaces, and every technique is a probe, an interaction and a detector. TGA weighs, DTA and DSC measure heat, and theoretical mass losses and enthalpies identify each event. The charged cathode drives thermal runaway, and DMA links a polymer's stiffness to its temperature. X-ray diffraction reads d spacings through Bragg's law, indexing and Rietveld refinement turn them into cells and structures, and neutrons find light atoms like lithium. Finally, infrared spectroscopy probes dipole active vibrations via Beer Lambert and Hooke's law, revealing electrolyte solvation and operando SEI formation."
         }
       ]
     }
