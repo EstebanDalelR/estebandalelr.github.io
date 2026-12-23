@@ -51,9 +51,13 @@ export default function SmartVisual({ visual }: { visual: string }) {
           </Label>
         ))}
         <rect x={s.sx(0)} y={box.y} width={s.sx(5.5) - s.sx(0)} height={box.h} fill={C.lithium} opacity={0.12} />
+        <rect x={s.sx(10.5)} y={box.y} width={s.sx(15.5) - s.sx(10.5)} height={box.h} fill={C.lithium} opacity={0.12} />
         <rect x={s.sx(22.5)} y={box.y} width={s.sx(24) - s.sx(22.5)} height={box.h} fill={C.lithium} opacity={0.12} />
         <DrawPath d={s.path(PRICE)} show={is("price")} color={C.electron} />
         <Label x={s.sx(2.7)} y={box.y + 24} size={13} color={C.lithium} weight={700}>
+          charge here
+        </Label>
+        <Label x={s.sx(13)} y={box.y + 24} size={13} color={C.lithium} weight={700}>
           charge here
         </Label>
         <Label x={s.sx(18.5)} y={s.sy(1.0) - 10} size={13} color={C.hot} weight={700}>
